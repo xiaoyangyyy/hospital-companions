@@ -1,0 +1,2069 @@
+10/2731	ok	Germany	Gemeinschaftskrankenhaus Herdecke	2
+12/2731	ok	Germany	Hospital Lindenbrunn	1
+15/2731	ok	Germany	Klinikum Fürth	2
+16/2731	ok	Germany	Gemeinschaftskrankenhaus Bonn	1
+18/2731	ok	United States	Rush University Medical Center	4
+19/2731	ok	Austria	St. Josef Krankenhaus, Vienna	3
+21/2731	ok	Germany	Q1564121	2
+25/2731	ok	United Kingdom	Gloucestershire Royal Hospital	5
+27/2731	ok	France	Hôpital Saint-Louis	2
+29/2731	ok	Austria	Klinik Landstraße	6
+33/2731	ok	Germany	Heilig-Geist-Hospital Bingen	2
+34/2731	ok	Germany	Mathilden-Hospital	1
+36/2731	ok	Germany	University Hospital Erlangen	1
+49/2731	ok	Germany	Q1596354	1
+50/2731	no_quote	France	Hôpital Fernand-Widal	0
+55/2731	ok	Austria	Orthopaedic Hospital Speising	2
+60/2731	ok	Germany	Waldklinikum Gera	2
+63/2731	ok	Germany	Städtische Kliniken Dortmund	1
+68/2731	ok	Germany	Theresienkrankenhaus und St. Hedwig-Klinik	2
+70/2731	ok	Germany	Q1686084	4
+73/2731	ok	Germany	Hospitals in Bad Hersfeld	1
+75/2731	ok	Germany	Josefinum	4
+81/2731	ok	Germany	Städtisches Krankenhaus Kiel	3
+85/2731	ok	Germany	Q1714455	4
+86/2731	ok	Switzerland	Kantonsspital St. Gallen	2
+88/2731	ok	United States	Joslin Diabetes Center	1
+90/2731	ok	Switzerland	Hospital Graubünden	1
+93/2731	ok	Switzerland	Kantonsspital Baden	6
+94/2731	ok	United States	Kings County Hospital Center	1
+100/2731	ok	Germany	Pfeiffersche Stiftungen	1
+103/2731	ok	Germany	Q1741832	1
+111/2731	ok	Austria	Krankenhaus Göttlicher Heiland	2
+118/2731	ok	Germany	Klinik Hohemark	1
+121/2731	ok	Germany	Q1774611	3
+122/2731	ok	Germany	Klinikum Dritter Orden	2
+123/2731	ok	Germany	Klinikum Ernst von Bergmann	3
+124/2731	ok	Germany	Klinikum Bremerhaven-Reinkenheide	2
+125/2731	no_quote	Germany	Klinikum Chemnitz	0
+127/2731	ok	Germany	Klinikum Frankfurt Höchst	3
+129/2731	ok	Germany	Klinikum Bremen-Nord	6
+130/2731	ok	Germany	Klinikum Bremen-Ost	6
+131/2731	ok	Germany	Klinikum Friedrichshafen	1
+132/2731	ok	Germany	Herford Hospital	1
+133/2731	ok	Austria	Landeskrankenhaus Klagenfurt	3
+134/2731	ok	Austria	Landeskrankenhaus Klagenfurt	3
+135/2731	ok	Germany	Q1774615	1
+136/2731	ok	Germany	Q1774627	1
+137/2731	ok	Germany	Klinikum Kassel	1
+145/2731	ok	Germany	Klinikum Ingolstadt	2
+149/2731	ok	Germany	Berufsgenossenschaftliches Universitätsklinikum Bergmannsheil	2
+150/2731	no_quote	Germany	University Medical Center Freiburg	0
+155/2731	ok	United States	Massachusetts General Hospital	10
+157/2731	ok	Germany	Klinikum Links der Weser	6
+158/2731	ok	Austria	Vienna General Hospital	4
+159/2731	ok	Germany	Klinikum Lippe GmbH	3
+161/2731	ok	Turkey	Başkent University Medical and Research Center of Alanya	4
+175/2731	no_quote	Germany	Bethesda Krankenhaus Wuppertal	0
+179/2731	ok	Germany	Agaplesion Bethanien Krankenhaus Heidelberg	2
+183/2731	ok	Switzerland	University Hospital Zurich	2
+184/2731	ok	France	American Hospital of Paris	1
+188/2731	ok	Japan	Wakkanai City Hospital	1
+193/2731	ok	United Kingdom	King Edward VII's Hospital	1
+194/2731	ok	France	Hôpital Paul-Brousse	1
+200/2731	no_quote	Germany	Colditz Castle	0
+217/2731	ok	Germany	German Center for Pediatric and Adolescent Rheumatology	1
+224/2731	ok	Jordan	Arab Medical Center	1
+225/2731	home_failed	United States	Abrazo Arizona Heart Hospital	0
+239/2731	ok	Germany	Vivantes Auguste-Viktoria-Klinikum	1
+248/2731	ok	Philippines	Asian Hospital and Medical Center	2
+250/2731	no_quote	Canada	Athabasca Healthcare Centre	0
+251/2731	ok	United States	Atascadero State Hospital	3
+257/2731	ok	Netherlands	Refaja Ziekenhuis	1
+258/2731	ok	United States	AtlantiCare Regional Medical Center Mainland Division	1
+259/2731	ok	United States	AtlantiCare Regional Medical Center City Division	1
+265/2731	ok	New Zealand	Auckland City Hospital	1
+268/2731	ok	Australia	Austin Hospital, Melbourne	11
+272/2731	ok	Canada	B.C. Women's Hospital & Health Centre	5
+275/2731	no_quote	United States	Bakersfield Heart Hospital	0
+286/2731	ok	United Kingdom	Balfour Hospital	1
+300/2731	home_failed	United States	Saint Thomas Midtown Hospital	0
+303/2731	ok	United States	Barrow Neurological Institute	4
+308/2731	ok	United States	Baptist Memorial Hospital-Golden Triangle	3
+309/2731	ok	Australia	Barwon Health	5
+320/2731	ok	Germany	Klinikum St. Marien Amberg	3
+323/2731	ok	Austria	Klinikum Wels-Grieskirchen	3
+325/2731	home_failed	Austria	Krankenhaus Nord, Vienna	0
+326/2731	ok	Austria	Krankenhaus Dornbirn	1
+328/2731	ok	Germany	Nuremberg Hospital	3
+332/2731	ok	Germany	Krankenhaus Bad Arolsen	1
+335/2731	ok	Austria	Elisabethinen Graz	2
+337/2731	ok	Germany	Hospital Barmherzige Brüder	2
+343/2731	ok	Germany	LWL-Klinik Hemer	2
+344/2731	ok	Austria	Hietzing hospital	5
+350/2731	ok	Austria	Landeskrankenhaus Bregenz	1
+351/2731	ok	United States	Memorial Sloan Kettering Cancer Center	12
+352/2731	ok	Austria	Hospital Bludenz	1
+353/2731	ok	Austria	Hospital Feldkirch	2
+359/2731	ok	Germany	Leopoldina-Krankenhaus Schweinfurt	4
+364/2731	ok	Netherlands	Antonius Ziekenhuis (Sneek)	7
+366/2731	ok	Germany	Ludwig Noll hospital	1
+373/2731	ok	Germany	Marien Hospital Osnabrück	1
+375/2731	ok	Germany	Luisenhospital Aachen	1
+377/2731	ok	Germany	Marienkrankenhaus Hamburg	5
+380/2731	ok	Netherlands	HMC Antoniushove	3
+382/2731	ok	Germany	Marienhospital Gelsenkirchen	3
+399/2731	ok	Netherlands	BovenIJ Ziekenhuis	2
+400/2731	no_quote	Latvia	Pauls Stradins Clinical University Hospital	0
+405/2731	ok	Germany	Olgäle	1
+408/2731	ok	Germany	Bezirkskliniken Schwaben	3
+410/2731	ok	Netherlands	Laurentius Hospital	4
+413/2731	ok	Germany	Bezirkskrankenhaus Augsburg	5
+420/2731	ok	Germany	Hannover Medical School	7
+421/2731	ok	Austria	Hospital Lienz	2
+424/2731	ok	Austria	Narrenturm	1
+425/2731	home_failed	Canada	Centracare	0
+428/2731	ok	Germany	Klinikum Worms	3
+432/2731	ok	Germany	Hannover Medical School	5
+437/2731	ok	Germany	Klinikum Mutterhaus der Borromäerinnen	4
+444/2731	ok	Germany	Q1036327	1
+450/2731	no_quote	Italy	ISMETT	0
+451/2731	ok	Germany	Carl-Thiem-Klinikum Cottbus	1
+452/2731	ok	France	Hôpital Cochin	1
+475/2731	no_quote	Germany	Diakonie-Krankenhaus Harz	0
+480/2731	ok	Germany	Agaplesion Diakonieklinikum Rotenburg	1
+481/2731	ok	Germany	Sana Klinikum Hameln-Pyrmont	4
+493/2731	ok	Germany	Diakonissenkrankenhaus Leipzig	2
+495/2731	ok	Hungary	Péterfy Sándor Utcai Hospital-Clinic and Trauma Centre	4
+499/2731	ok	Germany	Campus Virchow-Klinikum	1
+500/2731	no_quote	Belgium	Erasmus Hospital	0
+501/2731	ok	Germany	Rotes Kreuz Krankenhaus	3
+504/2731	ok	United States	UCLA Ronald Reagan Medical Center	1
+505/2731	ok	Netherlands	Deventer Hospital	2
+507/2731	ok	Netherlands	Alrijne Ziekenhuis Leiderdorp	20
+508/2731	ok	Germany	Q2143132	4
+509/2731	ok	Germany	Zentralklinikum Suhl	4
+513/2731	ok	Netherlands	Maasziekenhuis Pantein	4
+518/2731	ok	Germany	Q2221900	1
+519/2731	ok	Netherlands	Röpcke-Zweers Ziekenhuis	2
+521/2731	ok	Switzerland	Sonnenhof AG Bern	1
+524/2731	ok	Belgium	Mariaziekenhuis	1
+525/2731	no_quote	Netherlands	Q2299669	0
+531/2731	ok	Germany	St.-Antonius-Hospital Eschweiler	1
+534/2731	ok	Germany	St.-Antonius-Hospital Eschweiler	1
+538/2731	ok	Germany	Q2316282	2
+540/2731	ok	Austria	Kaiser-Franz-Joseph-Spital	4
+544/2731	ok	Germany	St. Marien-Hospital	1
+546/2731	ok	Germany	St. Franziskus-Hospital Münster	2
+550/2731	ok	Germany	St. Vincenz-Krankenhaus Paderborn	1
+562/2731	ok	Netherlands	Máxima Medisch Centrum	3
+568/2731	ok	Netherlands	University Medical Center Utrecht	1
+569/2731	ok	Netherlands	Onze Lieve Vrouwe Gasthuis	13
+572/2731	ok	Austria	Q2493157	1
+573/2731	ok	Netherlands	University Medical Center Utrecht	2
+575/2731	ok	Austria	Q2493163	1
+585/2731	ok	Switzerland	Q2495952	1
+600/2731	no_quote	Spain	Hospital Universitario de Burgos	0
+624/2731	ok	United Kingdom	Horton General Hospital	4
+625/2731	home_failed	United States	Hospital Oncológico Andrés Grillasca	0
+633/2731	ok	Malaysia	Pantai Hospital Penang	1
+650/2731	no_quote	United States	Hospital of the University of Pennsylvania	0
+652/2731	ok	Brazil	Instituto de Assistência Médica ao Servidor Público Estadual	6
+663/2731	ok	United States	Hughes Spalding Children's Hospital	2
+666/2731	ok	United Kingdom	Hospital for Tropical Diseases	8
+675/2731	home_failed	United States	Huron Valley-Sinai Hospital	0
+683/2731	ok	United States	Hunt Regional Medical Center	10
+690/2731	ok	New Zealand	Christchurch Hospital	1
+691/2731	ok	France	Hôtel-Dieu de Paris	1
+699/2731	ok	Germany	Krankenhaus Am Urban	1
+700/2731	no_quote	Italy	Ente Ospedaliero Ospedali Galliera	0
+702/2731	ok	Germany	Elbe Klinikum Stade	2
+707/2731	ok	Germany	Katharinenhospital Stuttgart	1
+708/2731	ok	Germany	Q1346279	1
+709/2731	ok	Germany	Department for Dermatology, Allergy and Venereology at the Hannover Medical School	7
+711/2731	ok	Germany	Fachklinik Hornheide	1
+714/2731	ok	Germany	Gesundheit Nordhessen Holding	1
+721/2731	ok	Germany	Q1374794	1
+725/2731	no_quote	Germany	Schön Klinik Bad Bramstedt	0
+728/2731	ok	Germany	Euregio-Klinik Grafschaft Bentheim	2
+731/2731	ok	Germany	Evangelisches Klinikum Bethel	1
+734/2731	ok	Germany	Q1381350	1
+736/2731	ok	Germany	Vincentinum	1
+739/2731	ok	Germany	Filderklinik	2
+746/2731	ok	Austria	Protestant Hospital, Vienna	2
+747/2731	ok	Germany	Klinikum Görlitz	1
+750/2731	home_failed	Germany	Sisters of Charity of Saint Vincent de Paul of Hildesheim	0
+754/2731	ok	Germany	Medinos	1
+755/2731	ok	Germany	Franziskushospital	1
+758/2731	ok	Germany	Friedrich-Ebert-Krankenhaus	2
+763/2731	ok	United States	Baylor University Medical Center at Dallas	4
+769/2731	ok	United States	Bay Area Medical Center	1
+771/2731	ok	United Kingdom	Bassetlaw Hospital	3
+773/2731	ok	United Kingdom	Battle Hospital	1
+775/2731	home_failed	People's Republic of China	Beijing New Century International Hospital for Children	0
+778/2731	ok	United Kingdom	Beckenham Beacon	1
+784/2731	ok	Australia	Bendigo Base Hospital	3
+790/2731	ok	United Kingdom	Belford Hospital	1
+794/2731	ok	United Kingdom	Birmingham Children's Hospital	2
+800/2731	ok	United States	Bethesda North Hospital	12
+805/2731	ok	United Kingdom	Belfast City Hospital	3
+813/2731	ok	United Kingdom	Bodmin Hospital	5
+817/2731	ok	United Kingdom	Blaenavon Hospital	2
+824/2731	ok	United States	Boulder City Hospital	8
+825/2731	no_quote	United States	Brattleboro Retreat	0
+827/2731	ok	Australia	Box Hill Hospital	12
+829/2731	ok	New Zealand	Braemar Hospital	6
+833/2731	ok	United States	Boston Medical Center	8
+835/2731	ok	United States	Brenner Children's Hospital	1
+836/2731	ok	Canada	British Columbia's Children's Hospital	4
+839/2731	ok	Canada	Hennick Bridgepoint Hospital	2
+847/2731	ok	United Kingdom	Bristol Royal Hospital for Children	3
+848/2731	ok	United States	Broughton Hospital	1
+849/2731	ok	United Kingdom	Bristol Royal Infirmary	3
+850/2731	no_quote	United Kingdom	Broomfield Hospital	0
+852/2731	ok	United States	Bryn Mawr Hospital	3
+855/2731	ok	United States	Buffalo Hospital	6
+856/2731	ok	Germany	Q2521228	1
+861/2731	ok	Netherlands	Antoni van Leeuwenhoekziekenhuis	2
+862/2731	ok	Germany	Vinzenz von Paul Hospital Rottweil	2
+863/2731	ok	Germany	Vivantes Humboldt-Klinikum	1
+865/2731	ok	Germany	Vivantes Klinikum Neukölln	1
+867/2731	ok	Netherlands	St. Elisabeth Hospital	7
+870/2731	ok	Netherlands	Wilhelmina Ziekenhuis Assen	6
+872/2731	ok	Israel	Tel Aviv Sourasky Medical Center	3
+874/2731	ok	People's Republic of China	Beijing United Family Hospital	1
+875/2731	no_quote	Netherlands	Franciscus Gasthuis & Vlietland	0
+880/2731	ok	Austria	JKU Med Campus III	1
+882/2731	ok	Netherlands	Sophia Children's Hospital	20
+883/2731	ok	Netherlands	Sophia Children's Hospital	10
+887/2731	ok	Netherlands	Bronovo Hospital	3
+889/2731	ok	Germany	Q2565415	2
+891/2731	ok	Netherlands	Zaans Medisch Centrum	4
+894/2731	ok	Netherlands	Alrijne Ziekenhuis Leiden	20
+896/2731	ok	Netherlands	Red Cross Hospital	4
+897/2731	ok	United Kingdom	Epsom General Hospital	2
+900/2731	no_quote	Israel	Hillel Yaffe Medical Center	0
+907/2731	ok	United Kingdom	Stoke Mandeville Hospital	6
+910/2731	ok	United States	Bellevue Hospital Center	3
+925/2731	no_quote	Monaco	Cardio-thoracic center of Monaco	0
+926/2731	ok	Canada	Centre for Addiction and Mental Health	4
+931/2731	ok	Belgium	Maria Middelares General Hospital	7
+950/2731	no_quote	South Korea	Sahmyook Medical Center	0
+966/2731	ok	United States	Loma Linda University Medical Center	5
+968/2731	ok	United States	Levine Children's Hospital	19
+970/2731	ok	United States	Kettering Medical Center	2
+971/2731	ok	United States	Lima Memorial Health System	2
+972/2731	ok	Pakistan	Liaquat National Hospital	1
+973/2731	ok	United States	Lexington Medical Center	1
+974/2731	ok	United States	Lincoln Hospital	2
+975/2731	no_quote	Serbia	Military Medical Academy (Serbia)	0
+994/2731	ok	United States	Little Company of Mary Hospital	3
+1000/2731	home_failed	Thailand	Naresuan University Hospital	0
+1002/2731	ok	United States	Little Company of Mary Hospital	3
+1007/2731	ok	United States	Loyola University Medical Center	6
+1010/2731	ok	United States	Louis A. Weiss Memorial Hospital	17
+1011/2731	ok	United States	Guthrie Lourdes Hospital	5
+1012/2731	ok	United Kingdom	London Bridge Hospital	1
+1013/2731	ok	United States	Lucile Packard Children's Hospital	13
+1016/2731	ok	United Kingdom	Lymington New Forest Hospital	1
+1017/2731	ok	United States	Ann & Robert H. Lurie Children's Hospital of Chicago	1
+1022/2731	ok	Macau	Macau University of Science and Technology Hospital	1
+1025/2731	home_failed	Australia	Macquarie University Hospital	0
+1031/2731	ok	United Kingdom	Mackinnon Memorial Hospital	1
+1040/2731	ok	Canada	Mackenzie Richmond Hill Hospital	1
+1043/2731	ok	United Kingdom	Maidstone Hospital	3
+1045/2731	ok	India	Madras Institute of Orthopaedics and Traumatology	8
+1050/2731	ok	United States	Maimonides Medical Center	8
+1057/2731	ok	United Kingdom	Maindiff Court Hospital	2
+1065/2731	ok	Canada	Hôtel-Dieu Grace Healthcare	1
+1067/2731	ok	Maldives	Indira Gandhi Memorial Hospital	1
+1070/2731	ok	Turkey	Eşrefpaşa Hospital	5
+1071/2731	ok	United States	Ingalls Memorial Hospital	2
+1075/2731	no_quote	Greece	Interbalkan Medical Center	0
+1079/2731	ok	United States	Inova Fairfax Hospital	1
+1080/2731	ok	United States	Indu and Raj Soin Medical Center	2
+1085/2731	ok	India	Institute of Liver and Biliary Sciences	1
+1100/2731	no_quote	United Kingdom	Inverclyde Royal Hospital	0
+1101/2731	ok	India	Jaslok Hospital	2
+1109/2731	ok	United Kingdom	James Cook University Hospital	1
+1111/2731	ok	United States	Jersey Community Hospital	2
+1119/2731	ok	United States	Cook County Hospital	1
+1120/2731	ok	United States	John F. Kennedy Medical Center	4
+1125/2731	home_failed	United States	Jersey City Medical Center	0
+1126/2731	ok	United States	John Sealy Hospital	2
+1133/2731	ok	Singapore	KK Women's and Children's Hospital	7
+1137/2731	ok	United States	Kapiolani Medical Center for Women and Children	2
+1138/2731	ok	United States	Kapiolani Medical Center at Pali Momi	2
+1150/2731	no_quote	Belgium	Q2946033	0
+1153/2731	ok	Canada	Juravinski Cancer Centre	3
+1157/2731	ok	Netherlands	Medisch Spectrum Twente	1
+1159/2731	ok	United States	Kennedy Krieger Institute	11
+1165/2731	ok	United Kingdom	Kettering General Hospital	12
+1175/2731	home_failed	Netherlands	IJsselland Ziekenhuis	0
+1177/2731	ok	United States	Denver Health Medical Center	1
+1182/2731	ok	France	hôpital Ambroise-Paré	1
+1188/2731	ok	Netherlands	Catharina Ziekenhuis	9
+1191/2731	ok	France	Hôpital Bretonneau	1
+1193/2731	ok	Canada	Hospital for Sick Children	10
+1197/2731	ok	France	hôpital Corentin-Celton	1
+1200/2731	no_quote	France	Hôpital Georges-Clemenceau	0
+1215/2731	ok	France	hôpital René-Muret-Bigottini	1
+1217/2731	ok	France	Saint-Antoine Hospital	1
+1218/2731	ok	United States	Henry Ford Hospital	1
+1220/2731	ok	France	Hôpital Sainte-Périne AP-HP	1
+1225/2731	no_quote	France	Saint-Joseph hospital	0
+1226/2731	ok	France	Tenon Hospital	1
+1228/2731	ok	France	Hôpital Vaugirard	1
+1245/2731	ok	United States	Adventist Health Clear Lake	1
+1250/2731	ok	Canada	St. Michael's Hospital	1
+1255/2731	ok	Canada	The Ottawa Hospital	1
+1256/2731	ok	Canada	Burnaby Hospital	2
+1266/2731	ok	United States	Butler Hospital	1
+1275/2731	no_quote	United States	California Hospital Medical Center	0
+1279/2731	ok	United States	CHRISTUS St. Vincent Regional Medical Center	5
+1281/2731	ok	United Kingdom	Caithness General Hospital	1
+1289/2731	ok	United States	Cambridge Medical Center	7
+1300/2731	ok	United States	Cambridge Hospital	1
+1320/2731	ok	United States	Carrier Clinic	3
+1322/2731	ok	Ireland	Cappagh National Orthopaedic Hospital	4
+1325/2731	ok	United States	Canonsburg Hospital	3
+1332/2731	ok	United States	Northwestern Medicine McHenry Hospital	2
+1336/2731	ok	United Kingdom	Cefn Coed Hospital	5
+1342/2731	ok	United States	Centinela Freeman Regional Medical Center, Centinela Campus	2
+1348/2731	ok	United States	Central DuPage Hospital	1
+1350/2731	ok	United States	CentraState Medical Center	12
+1355/2731	ok	United States	Central Maine Medical Center	6
+1358/2731	ok	Singapore	Changi General Hospital	3
+1360/2731	ok	United Kingdom	Central Middlesex Hospital	2
+1369/2731	ok	Canada	Seven Oaks General Hospital	2
+1375/2731	home_failed	People's Republic of China	Sheng Jing Hospital	0
+1376/2731	ok	United States	Sharp Grossmont Hospital	5
+1377/2731	ok	United States	Shepherd Center	1
+1378/2731	ok	United States	Sharp Chula Vista Medical Center	13
+1393/2731	ok	United States	Shore Medical Center	5
+1396/2731	ok	Singapore	Singapore General Hospital	1
+1400/2731	ok	India	Sir Ganga Ram Hospital	1
+1403/2731	ok	United Kingdom	Singleton Hospital	5
+1413/2731	ok	Australia	Sir Charles Gairdner Hospital	4
+1414/2731	ok	United States	Sherman Oaks Hospital	6
+1418/2731	ok	United States	Sisters of Charity Hospital	1
+1425/2731	home_failed	United States	Southern Hills Hospital & Medical Center	0
+1432/2731	ok	United States	Southampton Hospital	12
+1442/2731	ok	United States	Southwestern Vermont Medical Center	1
+1444/2731	ok	United Kingdom	Q7569131	2
+1445/2731	ok	United States	South County Hospital	2
+1449/2731	ok	United States	Southview Medical Center	2
+1450/2731	ok	United States	St. Anthony Hospital	6
+1469/2731	ok	United Kingdom	King Edward VII Orthopaedic Hospital, Sheffield	3
+1471/2731	ok	Australia	King Edward Memorial Hospital	6
+1475/2731	no_quote	Canada	Kirkland and District Hospital	0
+1482/2731	ok	United States	Kirklin Clinic	1
+1490/2731	ok	Singapore	Kwong Wai Shiu Hospital	1
+1500/2731	no_quote	France	Hôpital Émile-Roux	0
+1509/2731	ok	Canada	Montreal Neurological Institute and Hospital	3
+1512/2731	ok	Canada	Montreal Neurological Institute and Hospital	3
+1525/2731	no_quote	India	Aravind Eye Hospital	0
+1528/2731	ok	Netherlands	OLVG West	14
+1532/2731	ok	Netherlands	OLVG West	14
+1550/2731	no_quote	United Kingdom	St George's Hospital	0
+1551/2731	ok	Philippines	Makati Medical Center	5
+1555/2731	ok	Belgium	AZ Sint-Lucas	2
+1569/2731	ok	United Kingdom	University College Hospital	8
+1575/2731	no_quote	Italy	Ospedale Gaetano Pini	0
+1589/2731	ok	United States	St. John's Hospital	5
+1590/2731	ok	Ireland	St. James's Hospital	1
+1600/2731	home_failed	United States	St. Joseph's Regional Medical Center	0
+1601/2731	ok	United States	St. Joseph's Hospital and Medical Center	2
+1602/2731	ok	Canada	St. Joseph's Healthcare Hamilton	5
+1603/2731	ok	Canada	St. John's Rehab Hospital	5
+1608/2731	ok	United States	St. Francis Medical Center	8
+1610/2731	ok	Ireland	St. Joseph's Hospital, Dublin	2
+1619/2731	ok	Japan	St. Luke's International Hospital	7
+1625/2731	no_quote	United States	St. Mary's Hospital	0
+1627/2731	ok	United States	St. Jude Medical Center	5
+1629/2731	ok	United States	St. Joseph's Medical Center	10
+1634/2731	ok	Canada	St. Mary's General Hospital	6
+1635/2731	ok	United States	St. Mary's Hospital	8
+1637/2731	ok	United Kingdom	St. Michael's Hospital, Bristol	2
+1638/2731	ok	United States	UCSF Health St. Mary's Hospital	1
+1639/2731	ok	Ireland	St. Patrick's University Hospital	1
+1640/2731	ok	United States	St. Mary Medical Center	3
+1644/2731	ok	Canada	St. Paul's Hospital	1
+1646/2731	ok	Canada	St. Paul's Hospital	12
+1650/2731	ok	United States	St. Mary's Hospital	15
+1652/2731	ok	United States	St. Rose Dominican Hospital – San Martín Campus	1
+1653/2731	ok	United States	St. Rose Dominican Hospital – Siena Campus	7
+1654/2731	ok	United States	St. Rose Dominican Hospital – Rose de Lima Campus	1
+1668/2731	ok	United States	St. Vincent's Medical Center	1
+1675/2731	no_quote	Palestine	St John Eye Hospital Group	0
+1682/2731	ok	United Kingdom	St Cadoc's Hospital	2
+1684/2731	ok	United Kingdom	St John's Hospital, Livingston	1
+1687/2731	ok	United Kingdom	St Helier Hospital	2
+1690/2731	ok	United Kingdom	St Ann's Hospital, Dorset	2
+1700/2731	home_failed	Slovenia	Ljubljana University Medical Centre	0
+1715/2731	ok	United States	Lankenau Medical Center	3
+1718/2731	ok	United States	La Palma Intercommunity Hospital	4
+1720/2731	ok	United States	Larkin Community Hospital	3
+1724/2731	ok	United States	Landmark Medical Center	7
+1725/2731	home_failed	Brazil	Hospital Escola São Francisco de Assis	0
+1726/2731	ok	United States	Le Bonheur Children's Hospital	2
+1729/2731	ok	Brazil	Felício Rocho Hospital	5
+1750/2731	home_failed	Brazil	Q10298472	0
+1775/2731	no_quote	Portugal	Hospital de Egas Moniz	0
+1791/2731	ok	Brazil	Walter Cantídio University Hospital	6
+1792/2731	ok	Brazil	Instituto de Infectologia Emilio Ribas	3
+1800/2731	home_failed	Brazil	Q10302953	0
+1817/2731	ok	Sweden	Q10411783	2
+1822/2731	ok	Brazil	Maternidade de Campinas	11
+1825/2731	home_failed	Italy	Q3886611	0
+1827/2731	ok	Sweden	Q10444910	1
+1850/2731	no_quote	Italy	Q3886661	0
+1861/2731	ok	Netherlands	ETZ TweeSteden	7
+1875/2731	ok	India	Bhaktivedanta Hospital	1
+1877/2731	ok	Russia	Yaroslavl Regional "Solovyov NV Clinical Emergency Hospital"	1
+1900/2731	home_failed	Russia	Clinical Hospital No31, Saint Petersburg	0
+1925/2731	no_quote	United States	Martin Luther King, Jr. Multi-Service Ambulatory Care Center	0
+1936/2731	ok	United States	Massachusetts Eye and Ear Infirmary	10
+1942/2731	ok	Australia	Mater Women's and Children's Hospital	5
+1945/2731	ok	People's Republic of China	Matilda International Hospital	4
+1949/2731	ok	Ireland	Mater Private Hospital	2
+1950/2731	home_failed	United States	Mat-Su Regional Medical Center	0
+1969/2731	ok	Japan	Saiseikai Otaru Hospital	2
+1975/2731	no_quote	People's Republic of China	With the Coal Group General Hospital	0
+2000/2731	home_failed	Taiwan	Catholic Cardinal Tien Medical Foundation	0
+2025/2731	no_quote	People's Republic of China	Guangdong Province Women and Children Hospital	0
+2050/2731	home_failed	Romania	Floreasca Hospital	0
+2060/2731	ok	United States	Florida State Hospital	4
+2069/2731	ok	Australia	Fiona Stanley Hospital	2
+2073/2731	ok	United States	Floyd Medical Center	8
+2075/2731	home_failed	Argentina	Hospital Ramos Mejía	0
+2077/2731	ok	United Kingdom	Forth Valley Royal Hospital	2
+2080/2731	ok	United States	Fox Chase Cancer Center	4
+2090/2731	ok	Australia	Frankston Hospital	3
+2094/2731	ok	Afghanistan	French Medical Institute for Children	1
+2097/2731	ok	Australia	Fremantle Hospital	2
+2100/2731	no_quote	United States	Garfield Medical Center	0
+2104/2731	ok	United States	Gaston Memorial Hospital	2
+2113/2731	ok	United States	Genesis Health System	6
+2125/2731	no_quote	United States	Gillette Children's	0
+2127/2731	ok	United States	Gerald Champion Regional Medical Center	4
+2128/2731	ok	United Kingdom	Gilbert Bain Hospital	3
+2130/2731	ok	Canada	Glenrose Rehabilitation Hospital	2
+2150/2731	no_quote	United Kingdom	Golden Jubilee National Hospital	0
+2156/2731	ok	United States	McKenzie-Willamette Medical Center	2
+2159/2731	ok	United States	Good Samaritan Hospital	12
+2160/2731	ok	United States	MedStar Franklin Square Medical Center	13
+2162/2731	ok	United States	MedStar Union Memorial Hospital	7
+2163/2731	ok	United States	MedStar Good Samaritan Hospital	7
+2168/2731	ok	India	Medical Trust Hospital	1
+2169/2731	ok	United States	Atrium Health Navicent The Medical Center	12
+2173/2731	ok	United States	Memorial Hospital of Rhode Island	3
+2174/2731	ok	United States	Memorial Hospital	3
+2175/2731	no_quote	United States	Mendota Mental Health Institute	0
+2179/2731	ok	Canada	McMaster Children's Hospital	5
+2189/2731	ok	United States	Mercy Hospital	6
+2191/2731	ok	United States	Mercy General Hospital	4
+2197/2731	ok	United States	Mercy Medical Center	8
+2199/2731	ok	United States	Metropolitan State Hospital	4
+2200/2731	ok	United States	Mercy San Juan Medical Center	6
+2214/2731	ok	New Zealand	Middlemore Hospital	6
+2218/2731	ok	United States	Mid Coast Hospital	7
+2225/2731	no_quote	United States	Mid-Valley Hospital	0
+2228/2731	ok	United States	Milford Regional Medical Center	1
+2229/2731	ok	United Kingdom	Mile End Hospital	5
+2235/2731	ok	Canada	Misericordia Community Hospital	1
+2237/2731	ok	United States	St. Charles Medical Center – Redmond	12
+2241/2731	ok	United States	Milton Hospital	3
+2250/2731	home_failed	United States	Grace Hospital	0
+2252/2731	ok	United Kingdom	Milton Keynes University Hospital	2
+2254/2731	ok	United States	Gracie Square Hospital	1
+2256/2731	ok	United States	Grady Memorial Hospital	2
+2267/2731	ok	Canada	Grey Nuns Community Hospital	1
+2268/2731	ok	United States	Grandview Medical Center	2
+2272/2731	ok	United States	Grace Cottage Hospital	1
+2275/2731	home_failed	India	Guru Gobind Singh Medical College and Hospital	0
+2277/2731	ok	United States	Good Samaritan Regional Medical Center	2
+2286/2731	ok	United States	Grinnell Regional Medical Center	5
+2292/2731	ok	United States	Hahnemann Hospital	3
+2300/2731	home_failed	United States	Harper University Hospital	0
+2304/2731	ok	United States	Hackensack University Medical Center	5
+2325/2731	no_quote	Iran	Firuzabadi Hospital	0
+2330/2731	ok	United Kingdom	Hertford County Hospital	1
+2334/2731	ok	United States	Hillcrest Hospital	4
+2343/2731	ok	United Kingdom	Hillingdon Hospital	4
+2345/2731	ok	United States	Highland Hospital	12
+2350/2731	home_failed	Peru	British American Hospital	0
+2351/2731	ok	United States	McLean Hospital	10
+2358/2731	ok	Russia	Neurosurgery Institute named after Polenov	1
+2374/2731	ok	Japan	Okinawa Airakuen	7
+2375/2731	home_failed	People's Republic of China	Hospital Conde S. Januário	0
+2379/2731	ok	Vietnam	108 Military Central Hospital	2
+2391/2731	ok	Japan	Oku Kōmyōen Sanatorium	1
+2392/2731	ok	Japan	Suruga Sanatorium	1
+2400/2731	home_failed	South Africa	Aberdeen Provincial Hospital	0
+2401/2731	ok	Japan	Hoshizuka Keiaien Sanatorium	1
+2406/2731	ok	Japan	Miyako Nanseien Sanatorium	10
+2425/2731	no_quote	Greece	Agios Pavlos General Hospital	0
+2426/2731	ok	United Kingdom	Norfolk and Norwich University Hospital	1
+2431/2731	ok	United States	Advocate Lutheran General Hospital	7
+2435/2731	ok	United States	Advocate Good Samaritan Hospital	6
+2438/2731	ok	United States	Akron Children's Hospital	13
+2440/2731	ok	United States	Nemours Children's Hospital, Delaware	4
+2450/2731	home_failed	Australia	Hollywood Private Hospital	0
+2455/2731	ok	United States	Hollywood Presbyterian Medical Center	1
+2456/2731	ok	United States	Hoag Hospital Newport Beach	5
+2461/2731	ok	Canada	Holland Bloorview Kids Rehabilitation Hospital	8
+2472/2731	ok	United States	Penn State Health Holy Spirit Medical Center	2
+2475/2731	no_quote	Colombia	Q5902602	0
+2500/2731	no_quote	Spain	Q5902797	0
+2525/2731	home_failed	United States	Monroe Carell Jr. Children's Hospital at Vanderbilt	0
+2532/2731	ok	Canada	The Moncton Hospital	1
+2540/2731	ok	United States	Mount Auburn Hospital	3
+2544/2731	ok	United States	Morton Hospital and Medical Center	6
+2550/2731	home_failed	United States	MountainView Hospital, Las Vegas	0
+2554/2731	ok	United States	Mt. Ascutney Hospital and Health Center	2
+2556/2731	ok	Singapore	Mount Alvernia Hospital and Medical Centre	2
+2562/2731	ok	United States	Mountain West Medical Center	2
+2565/2731	ok	United States	Mount Nittany Medical Center	5
+2566/2731	ok	United States	Montclair Hospital Medical Center	14
+2567/2731	ok	United Kingdom	Morriston Hospital	5
+2568/2731	ok	United States	MultiCare Mary Bridge Children's Hospital & Health Center	8
+2573/2731	ok	Ireland	Naas General Hospital	2
+2574/2731	ok	United Kingdom	Mount Vernon Hospital	3
+2575/2731	no_quote	India	Nalanda Medical College	0
+2583/2731	ok	United States	NYU Langone Health	12
+2586/2731	ok	Singapore	National Heart Centre Singapore	5
+2587/2731	ok	United States	NEA Baptist Memorial Hospital	4
+2588/2731	ok	Singapore	National Heart Centre Singapore	5
+2591/2731	ok	United Kingdom	Musgrove Park Hospital	1
+2593/2731	ok	United States	Nassau University Medical Center	1
+2595/2731	ok	United States	Nationwide Children's Hospital	4
+2598/2731	ok	United States	National Rehabilitation Hospital	7
+2600/2731	home_failed	Australia	Nepean Hospital	0
+2602/2731	ok	United States	New England Hospital for Women and Children	1
+2605/2731	ok	United States	New Ulm Medical Center	6
+2609/2731	ok	United Kingdom	Neath Port Talbot Hospital	5
+2610/2731	ok	United States	Niagara Falls Memorial Medical Center	1
+2616/2731	ok	Canada	Niagara Health System	7
+2619/2731	ok	United Kingdom	Newham University Hospital	6
+2620/2731	ok	United States	Nicholas H Noyes Memorial Hospital	2
+2625/2731	home_failed	Malta	St Philip's Hospital	0
+2628/2731	ok	Singapore	St Luke's Hospital, Singapore	2
+2635/2731	ok	United Kingdom	St Mary's Hospital	1
+2641/2731	ok	United States	Stanford Hospital and Clinics	2
+2642/2731	ok	United States	Stanford University Medical Center	2
+2643/2731	ok	United Kingdom	St Woolos Hospital	3
+2644/2731	ok	United States	Stony Brook University Hospital	1
+2650/2731	home_failed	Malaysia	Sultan Abdul Halim Hospital	0
+2652/2731	ok	United States	Straub Clinic & Hospital	3
+2659/2731	ok	United Kingdom	Stracathro Hospital	3
+2663/2731	ok	Canada	Sunnybrook Health Sciences Centre	5
+2671/2731	ok	United States	Strong Memorial Hospital	6
+2675/2731	no_quote	Ghana	Tamale Teaching Hospital	0
+2677/2731	ok	United States	Swedish Medical Center	4
+2683/2731	ok	Ireland	Tallaght Hospital	4
+2691/2731	ok	United States	Texas Children's Cancer Center	14
+2692/2731	ok	United States	Texas Children's Hospital	14
+2700/2731	home_failed	Sri Lanka	Teaching Hospital, Kandy	0
+2703/2731	ok	Australia	The Alfred Hospital	9
+2705/2731	ok	United States	The Christ Hospital	7
+2710/2731	ok	United States	The Outer Banks Hospital	1
+2716/2731	ok	United States	The Research Institute at Nationwide Children's Hospital	4
+2725/2731	ok	Canada	Scarborough Health Network	3
+2727/2731	ok	United Kingdom	The Heart Hospital	7
+2728/2731	ok	Czech Republic	Maternal hospital in Podolí	3
+12/7318	ok	Japan	Chiba Rosai Hospital	1
+14/7318	ok	Japan	Chiba Cerebral and Cardiovascular Center	10
+16/7318	ok	Japan	Kitasato Institute Hospital	1
+19/7318	ok	Japan	Chiba-Nishi General Hospital	1
+21/7318	ok	Japan	Chiba Aoba Municipal Hospital	1
+24/7318	ok	Japan	Minamisoma City General Hospital	2
+25/7318	no_quote	Japan	Nagoya Central Hospital	0
+26/7318	ok	Japan	Minamisoma City General Hospital	2
+30/7318	ok	Japan	Harasanshin Hospital	6
+32/7318	ok	Japan	Ekisaikai Hospital	4
+33/7318	ok	Japan	Nagoya City University Midori-municipal Hospital	3
+35/7318	ok	Japan	Nagoya Memorial Hospital	1
+36/7318	ok	Japan	Japanese Red Cross Nagoya Daini Hospital	2
+37/7318	ok	Japan	The Fraternity Memorial Hospital	5
+40/7318	ok	Japan	Nagoya University Hospital	8
+46/7318	ok	Japan	Hidaka General Hospital	3
+47/7318	ok	Japan	Meitetsu Hospital	4
+48/7318	ok	Japan	Matsudo City General Hospital	4
+50/7318	no_quote	Japan	Nagashima Aiseien Sanatorium	0
+51/7318	ok	Japan	Kureha General Hospital	3
+55/7318	ok	Japan	Kure Kyosai Hospital	1
+57/7318	ok	Japan	Mita Hospital	2
+60/7318	ok	Japan	Fujiyoshida Municipal Hospital	4
+66/7318	ok	Japan	Yamato Municipal Hospital	4
+67/7318	ok	Japan	Ogaki Municipal Hospital	1
+70/7318	ok	Japan	Saiseikai Kazo Hospital	5
+72/7318	ok	Japan	Ogaki Municipal Hospital	1
+75/7318	ok	Japan	Ohyachi Hospital	2
+77/7318	ok	Japan	Oita Red Cross Hospital	2
+83/7318	ok	Japan	Otsuki Municipal Central Hospital	4
+86/7318	ok	Japan	Osaka University Hospital	6
+88/7318	ok	Japan	Shironishi Hospital	6
+97/7318	ok	Japan	Saiseikai Ibaraki Hospital	3
+98/7318	ok	Japan	Osaka Prefectural Medical Center	1
+100/7318	home_failed	People's Republic of China	Wuhan Union Hospital	0
+103/7318	ok	Japan	Osaka Women's and Children's Hospital	1
+116/7318	ok	Japan	Saiseikai Suita Hospital	10
+118/7318	ok	People's Republic of China	Second Hospital of Hebei Medical University	2
+125/7318	home_failed	People's Republic of China	Shenzhen Second People's Hospital	0
+136/7318	ok	Japan	KKR Sapporo Medical Center	2
+137/7318	ok	Japan	Matsuyama Madonna Hospital	1
+138/7318	ok	Japan	Keiyu Hospital	1
+141/7318	ok	Japan	Kumamoto Shinto General Hospital	5
+142/7318	ok	Japan	The Cancer Institute Hospital	6
+145/7318	ok	Japan	Odate Municipal Ougita Hospital	2
+148/7318	ok	Japan	Ama Municipal Hospital	5
+150/7318	ok	Japan	Ohta Hospital	2
+152/7318	ok	Japan	Ube-Kosan Central Hospital	1
+154/7318	ok	Japan	Uwajima Tokushukai Hospital	1
+159/7318	ok	Japan	Nara Prefecture Seiwa Medical Center	3
+161/7318	ok	Japan	Uji Tokushukai Hospital	4
+162/7318	ok	Japan	Fujinomiya City General Hospital	1
+164/7318	ok	Japan	Azumino Red Cross Hospital	2
+168/7318	ok	Japan	Fuji City General Hospital	9
+169/7318	ok	Japan	Toyama City Hospital	3
+175/7318	no_quote	Japan	Kokura Memorial Hospital	0
+177/7318	ok	Japan	Azumi Hospital	2
+178/7318	ok	Japan	Asama Nanroku Komoro Medical Center	1
+185/7318	ok	Japan	Odawara Municipal Hospital	3
+188/7318	ok	Japan	Yamagata Prefectural Central Hospital	4
+189/7318	ok	Japan	Yamaguchi Red Cross Hospital	4
+190/7318	ok	Japan	Yamagata City Hospital Saiseikan	1
+192/7318	ok	Japan	Yamanashi Prefectural Central Hospital	3
+195/7318	ok	Japan	Gihoku Kousei Hospital	2
+196/7318	ok	Japan	Gihoku Kousei Hospital	2
+197/7318	ok	Japan	Gifu University Hospital	2
+198/7318	ok	Japan	Gifu Municipal Hospital	2
+200/7318	no_quote	Japan	Okayama Rosai Hospital	0
+204/7318	ok	Japan	Gifu Prefectural Tajimi Hospital	4
+205/7318	ok	Japan	Gifu Prefectural Gero Hospital	4
+206/7318	ok	Japan	JCHO Kani Tohno Hospital	2
+207/7318	ok	Japan	Yamaguchi Grand Medical Center	3
+210/7318	ok	Japan	Okayama Saiseikai General Hospital	2
+211/7318	ok	Japan	Okazaki City Hospital	7
+213/7318	ok	Japan	Iwamizawa Municipal General Hospital	6
+215/7318	ok	Japan	Shimane Prefectural Central Hospital	5
+216/7318	ok	Japan	Okayama Municipal Senoo Hospital	4
+220/7318	ok	Japan	Kawasaki Municipal Hospital	6
+222/7318	ok	Japan	Shimane University Hospital	3
+224/7318	ok	Japan	Sakai City Medical Center	11
+225/7318	no_quote	Japan	Hakodate Municipal Hospital	0
+227/7318	ok	Japan	Iwate Prefectural Miyako Hospital	6
+228/7318	ok	Japan	Yokkaichi Municipal Hospital	7
+231/7318	ok	Japan	Nara City Hospital	3
+237/7318	ok	Japan	Kishiwada City Hospital	1
+239/7318	ok	Japan	Shimada General Medical Center	3
+240/7318	ok	Japan	Ashiya Municipal Hospital	1
+241/7318	ok	Japan	Kushiro City General Hospital	2
+242/7318	ok	Japan	Tonami General Hospital	4
+246/7318	ok	Japan	Teikyo University Hospital	2
+248/7318	ok	Japan	Toyonaka Municipal Hospital	1
+250/7318	no_quote	France	Hospital of Ville-Évrard	0
+255/7318	ok	France	Georges Pompidou European Hospital	1
+267/7318	ok	Finland	Niuvanniemi Hospital	2
+269/7318	ok	United States	North Carolina Specialty Hospital	9
+275/7318	ok	United States	North Kansas City Hospital	1
+277/7318	ok	United States	North Memorial Medical Center	13
+282/7318	ok	United States	North Shore Medical Center	10
+283/7318	ok	Canada	Norfolk General Hospital	5
+292/7318	ok	United Kingdom	Basingstoke and North Hampshire Hospital	2
+295/7318	ok	United States	North Vista Hospital	2
+296/7318	ok	Japan	National Hospital Organization Kagoshima Medical Center	7
+297/7318	ok	Japan	University of the Ryukyus University Hospital	3
+298/7318	ok	United Kingdom	Northern General Hospital	3
+299/7318	ok	Japan	Nissan Tamagawa Hospital	2
+300/7318	no_quote	Japan	Morioka Red Cross Hospital	0
+301/7318	ok	United Kingdom	North Tyneside General Hospital	3
+302/7318	ok	Japan	Hospital of the University of Occupational and Environmental Health Japan	2
+303/7318	ok	United States	Northridge Hospital Medical Center	4
+308/7318	ok	Japan	Imabari daiichi hospital	3
+312/7318	ok	Japan	Ishikawa Prefectural Central Hospital	2
+315/7318	ok	Japan	Sunagawa City Medical Center	1
+318/7318	ok	Japan	Social Insurance Gunma Chuo General Hospital	2
+322/7318	ok	Japan	Iwata City Hospital	3
+324/7318	ok	Japan	Kanagawa Cardiovascular and Respiratory Center	3
+325/7318	home_failed	Japan	University of Fukui Hospital	0
+326/7318	ok	Japan	Japanese Red Cross Kobe Hospital	1
+328/7318	ok	Japan	Kanagawa Cancer Center	7
+329/7318	ok	Japan	Kobe City Medical Center West Hospital	2
+333/7318	ok	Japan	Kobe Rosai Hospital	1
+336/7318	ok	Japan	Saiseikai Yahata General Hospital	1
+337/7318	ok	Japan	Fukushima Medical University Hospital	4
+339/7318	ok	Japan	Fukuoka University Hospital	3
+341/7318	ok	Japan	Japanese Red Cross Fukuoka Hospital	1
+342/7318	ok	Japan	Akita Rosai Hospital	5
+345/7318	ok	Japan	Akita University Hospital	1
+350/7318	ok	Japan	Japanese Red Cross Hadano Hospital	3
+351/7318	ok	Japan	Akita Red Cross Hospital	3
+353/7318	ok	Japan	Kyorin University Suginami Hospital	2
+355/7318	ok	Japan	University of Tsukuba Hospital	1
+356/7318	ok	Japan	Kaisei Hospital	3
+357/7318	ok	Japan	University of Tsukuba Hospital	5
+358/7318	ok	Japan	Daiyukai General Hospital	2
+360/7318	ok	Japan	Ochiai Hospital	3
+361/7318	ok	Japan	Asahi Hospital	2
+362/7318	ok	Japan	Shinonoi General Hospital	3
+364/7318	ok	Japan	Saiseikai Maebashi Hospital	5
+365/7318	ok	Japan	Gunma University Hospital	3
+366/7318	ok	Japan	Tamano City Hospital	1
+369/7318	ok	Japan	Gunma Cardiovascular Center	7
+372/7318	ok	Japan	Nerima General Hospital	1
+375/7318	ok	Japan	Ibaraki Prefectural University of Health Sciences Hospital	2
+377/7318	ok	Japan	Jichi Medical University Hospital	2
+378/7318	ok	Japan	Funabashi Municipal Medical Center	1
+379/7318	ok	Japan	St. Barnabas' Hospital	9
+381/7318	ok	Japan	Banbuntane Hotokukai Hospital	5
+382/7318	ok	Japan	Fujisawa City Hospital	5
+383/7318	ok	Japan	Fujita Health University Hospital	1
+386/7318	ok	Japan	Toranomon Hospital	5
+388/7318	ok	Japan	Steel Memorial Yawata Hospital	8
+392/7318	ok	Japan	Gyoda General Hospital	9
+393/7318	ok	Japan	Omi Medical Center	3
+396/7318	ok	Japan	Q11484335	4
+398/7318	ok	United States	The Valley Hospital	1
+399/7318	ok	Japan	Ogikubo Hospital	9
+400/7318	no_quote	Japan	Hiroshima General Hospital of West Japan Railway Company	0
+403/7318	ok	Japan	Hiratsuka City Hospital	3
+407/7318	ok	Japan	Shobara Redcross Hospital	1
+409/7318	ok	Japan	Hiroshima Red Cross Hospital & Atomic Bomb Survivors Hospital	2
+415/7318	ok	Japan	Ehime University Hospital	1
+416/7318	ok	Japan	Keiyukai Sapporo Hospital	3
+417/7318	ok	Japan	Ehime Prefectural Central Hospital	5
+421/7318	ok	Japan	Keio University Hospital	1
+422/7318	ok	Japan	Toda Chuo General Hospital	6
+423/7318	ok	Japan	Japanese Red Cross Narita Hospital	4
+425/7318	home_failed	Japan	ShinKokura Hospital	0
+426/7318	ok	Japan	Toda Chuo General Hospital	6
+428/7318	ok	Japan	Shin Beppu Hospital	3
+430/7318	ok	Japan	Teine Keijinkai Hospital	3
+438/7318	ok	Japan	Saiseikai Sanjo Hospital	2
+441/7318	ok	Japan	Japanese Red Cross Wakayama Medical Center	1
+442/7318	ok	Japan	Hitachi General Hospital	1
+443/7318	ok	Japan	Japanese Red Cross Medical Center	7
+444/7318	ok	Japan	Asahi Rosai Hospital	2
+445/7318	ok	Japan	Asahikawa Medical University Hospital	1
+450/7318	ok	Japan	Asahikawa-Kosei General Hospital	4
+455/7318	ok	Japan	Kasugai Municipal Hospital	1
+456/7318	ok	Japan	Star General Hospital	1
+458/7318	ok	Japan	Nikko Memorial Hospital	1
+464/7318	ok	Japan	Uonuma Kikan Hospital	4
+469/7318	ok	Japan	Sapporo Medical University Hospital	3
+475/7318	ok	Japan	Tokyo Women's Medical University Yachiyo Medical Center	6
+476/7318	ok	Japan	Tokyo Medical University Hachioji Medical Center	1
+480/7318	ok	Japan	The Jikei University Kashiwa Hospital	2
+481/7318	ok	Japan	Tokyo Women's Medical University Hospital	2
+482/7318	ok	Japan	Tama Northern Medical Center	1
+483/7318	ok	Japan	Tokyo Metropolitan Ohkubo Hospital	1
+484/7318	ok	Japan	Ebara Hospital	2
+486/7318	ok	Japan	Tokyo Teishin Hospital	2
+489/7318	ok	Japan	Tokyo Metropolitan Hiroo General Hospital	2
+490/7318	ok	Japan	Tokyo Metropolitan Ohtsuka Hospital	4
+491/7318	ok	Japan	Taito Hospital	1
+495/7318	ok	Japan	Tokyo Metropolitan Cancer and Infectious diseases Center Komagome Hospital	1
+496/7318	ok	Japan	Tokyo Bay Urayasu Ichikawa Medical Center	4
+497/7318	ok	Japan	Tokyo Bay Urayasu Ichikawa Medical Center	4
+500/7318	home_failed	United States	Timpanogos Regional Hospital	0
+503/7318	ok	Japan	Saiseikai Central Hospital	1
+512/7318	ok	United States	Trans-Allegheny Lunatic Asylum	2
+514/7318	ok	United States	Tillamook County General Hospital	1
+516/7318	ok	United Kingdom	Torbay Hospital	1
+519/7318	ok	United States	Three Rivers Hospital	4
+525/7318	no_quote	United States	Tri-City Medical Center	0
+529/7318	ok	United States	Tucson Medical Center	3
+539/7318	ok	United States	UAB Hospital	1
+543/7318	ok	United Kingdom	Tunbridge Wells Hospital	3
+545/7318	ok	United States	UCLA Santa Monica Medical Center	5
+550/7318	home_failed	South Africa	Uitenhage Provincial Hospital	0
+552/7318	ok	United Kingdom	UCH Macmillan Cancer Centre	8
+567/7318	ok	United States	Q14706292	9
+573/7318	ok	United States	Ukiah Valley Medical Center	2
+575/7318	ok	United Kingdom	Uist and Barra Hospital	6
+577/7318	ok	United States	Nantucket Cottage Hospital	10
+582/7318	ok	United States	Newton-Wellesley Hospital	10
+584/7318	ok	Netherlands	Ruwaard van Putten Ziekenhuis	2
+594/7318	ok	United States	MetroHealth	9
+595/7318	ok	United States	New England Baptist Hospital	1
+597/7318	ok	United States	Sparrow Hospital	1
+598/7318	ok	Canada	Waypoint Centre for Mental Health Care	4
+600/7318	no_quote	Canada	Grace Hospital	0
+601/7318	ok	Canada	Health Sciences Centre (Winnipeg)	1
+602/7318	ok	Canada	Joseph Brant Memorial Hospital	2
+603/7318	ok	Canada	Saint John Regional Hospital	2
+608/7318	ok	Czech Republic	Na Homolce Hospital	2
+620/7318	ok	United States	Lancaster Community Hospital	6
+625/7318	no_quote	United Kingdom	Ludlow Community Hospital	0
+627/7318	ok	Australia	Mater Hospital Pimlico	5
+632/7318	ok	United Kingdom	James Paget Hospital	1
+634/7318	ok	United Kingdom	Ipswich Hospital	5
+636/7318	ok	United Kingdom	University Hospital Lewisham	1
+641/7318	ok	United States	Newport Hospital	3
+650/7318	home_failed	United Kingdom	Ysbyty Ystrad Fawr	0
+655/7318	ok	Ireland	Leopardstown Park Hospital	1
+656/7318	ok	Japan	Higashiosaka City Medical Center	3
+657/7318	ok	Japan	Tohoku University Hospital	2
+659/7318	ok	Japan	Tokyu Hospital	2
+662/7318	ok	Japan	Tokai University Hachioji Hospital	1
+663/7318	ok	Japan	Tokai University Hospital	3
+664/7318	ok	Japan	Tokyo Shinagawa Hospital	4
+670/7318	ok	United Kingdom	Llanfrechfa Grange Hospital	2
+672/7318	ok	United Kingdom	Arrowe Park Hospital	3
+674/7318	ok	Japan	Matsue City Hospital	1
+675/7318	no_quote	Japan	Hirakata Kohsai Hospital	0
+679/7318	ok	Japan	Itabashi Chuo Medical Center	6
+680/7318	ok	Japan	Matsumoto Kyoritsu Hospital	3
+681/7318	ok	United Kingdom	Clatterbridge Hospital	2
+682/7318	ok	Japan	Matsue Red Cross Hospital	2
+683/7318	ok	Japan	Moriyama Hospital	1
+684/7318	ok	Japan	Sakakibara Memorial Hospital	2
+685/7318	ok	Japan	Yokohama Minami Kyousai Hospital	3
+686/7318	ok	Japan	Haibara General Hospital	2
+687/7318	ok	Japan	Yokohama Rosai Hospital	1
+688/7318	ok	Japan	Saiseikai Utsunomiya Hospital	1
+692/7318	ok	Japan	Yokohama Municipal Citizen's Hospital	2
+700/7318	home_failed	Japan	Edogawa Hospital	0
+703/7318	ok	Japan	Ebetsu City Hospital	5
+704/7318	ok	Japan	Yokosuka Kyosai Hospital	8
+705/7318	ok	Japan	Koto Hospital	2
+707/7318	ok	Japan	Okinawa Prefectural Yaeyama Hospital	9
+711/7318	ok	Japan	Yokohama Asahi Chuo General Hospital Association and the Medical Corporation Akira Yoshi	1
+713/7318	ok	Japan	Numazu City Hospital	2
+715/7318	ok	Japan	Rakuwakai Otowa Hospital	2
+716/7318	ok	Japan	Ebina General Hospital	1
+717/7318	ok	Japan	Hamamatsu Medical Center	2
+720/7318	ok	Japan	Yodogawa Christian Hospital	9
+725/7318	ok	Singapore	Ren Ci Hospital and Medicare Centre	12
+748/7318	ok	Switzerland	Hirslanden Clinic Aarau	2
+750/7318	home_failed	Singapore	Singapore Gamma Knife Centre	0
+756/7318	ok	Germany	Nordwest-Krankenhaus Sanderbusch	2
+770/7318	ok	Japan	Asahikawa City Hospital	1
+774/7318	ok	Japan	Fukuoka Tokushukai Hospital	5
+775/7318	no_quote	Japan	Chikamori Hospital	0
+777/7318	ok	Japan	Uwajima City Hospital	3
+778/7318	ok	Japan	Gunma Children's Medical Center	1
+780/7318	ok	Japan	Hokkaido Spinal Cord Injury Center	7
+781/7318	ok	United Kingdom	Aberdeen Health Village	2
+782/7318	ok	Japan	Suita Tokushukai Hospital	1
+783/7318	ok	Japan	National Hospital Organization Morioka Medical Center	1
+784/7318	ok	Japan	Soma General Hospital	3
+790/7318	ok	Japan	Tokyo-Nishi Tokushukai Hospital	10
+793/7318	ok	Japan	Aki General hospital	1
+800/7318	home_failed	Denmark	Q17312478	0
+801/7318	ok	Germany	Katholisches Klinikum Essen	1
+815/7318	ok	Germany	Q14956893	2
+825/7318	home_failed	United States	Martin Luther King, Jr. Community Hospital	0
+826/7318	ok	Germany	Q14956892	2
+829/7318	ok	Germany	Q15056633	1
+830/7318	ok	Germany	Evangelisches Waldkrankenhaus Spandau	1
+831/7318	ok	Germany	Q15110568	1
+834/7318	ok	Germany	GPR Klinikum	3
+837/7318	ok	Germany	Klinik Blankenstein	2
+839/7318	ok	Germany	Harzklinikum Dorothea Christiane Erxleben	1
+840/7318	ok	United States	Henry Ford Providence Novi Hospital	2
+842/7318	ok	Germany	Q15116418	2
+850/7318	no_quote	Romania	Victor Babeș Infectious Diseases Hospital	0
+852/7318	ok	Germany	Roland-Klinik	1
+853/7318	ok	Germany	Q15129114	2
+855/7318	ok	Germany	Q15119418	2
+856/7318	ok	Germany	St.-Antonius-Hospital Gronau	2
+857/7318	ok	Germany	Marienkrankenhaus Schwerte	2
+861/7318	ok	Germany	St. Katharinen-Hospital Frechen	1
+866/7318	ok	Germany	Q15129272	2
+867/7318	ok	Germany	St Josef Hospital	2
+875/7318	home_failed	United States	Mercy Hospital (Portland, Maine)	0
+884/7318	ok	United Kingdom	Montagu Hospital	3
+893/7318	ok	Germany	Q15715321	4
+900/7318	no_quote	Germany	Facharztklinik Hamburg	0
+903/7318	ok	Germany	Q15843621	1
+904/7318	ok	Germany	Krankenhaus Porz am Rhein	1
+905/7318	ok	Germany	Krankenhaus Maria Hilf	3
+906/7318	ok	Germany	Krankenhaus Porz am Rhein	1
+907/7318	ok	Sweden	Ersta sjukhus	1
+918/7318	ok	Sweden	Skaraborgs sjukhus Skövde	1
+923/7318	ok	Japan	Seikeikai Hospital	2
+925/7318	no_quote	Japan	Saiseikai Wakakusa Hospital	0
+926/7318	ok	Japan	Atsumi Hospital	6
+927/7318	ok	Japan	Saiseikai Kumamoto Hospital	4
+931/7318	ok	Japan	Saiseikai Kanagawa Prefecture hospital	1
+933/7318	ok	Japan	Shonan Fujisawa General Hospital	4
+934/7318	ok	Japan	Kumamoto University Hospital	3
+937/7318	ok	Japan	Kumamotorosaibyoin	1
+939/7318	ok	Japan	Kumamoto Chuo Hospital	3
+950/7318	no_quote	Japan	Inuyama Chuo General Hospital	0
+975/7318	no_quote	Ukraine	Oleksandrivsk Clinical Hospital	0
+983/7318	ok	United Kingdom	Queen Elizabeth Hospital Birmingham	7
+1000/7318	home_failed	Denmark	Q12333112	0
+1025/7318	no_quote	Indonesia	Q12509060	0
+1050/7318	no_quote	South Korea	National Rehabilitation Center	0
+1056/7318	ok	Germany	Klinikum Kempten	1
+1064/7318	ok	Netherlands	Streekziekenhuis Koningin Beatrix	4
+1065/7318	ok	Belgium	ZOL Hospital	6
+1066/7318	ok	Belgium	Saint-Francis Hospital	2
+1075/7318	home_failed	People's Republic of China	The First People’s Hospital of Lianyungang	0
+1100/7318	home_failed	Taiwan	Xinying Hospital	0
+1125/7318	home_failed	Taiwan	Taipei City Hospital Zhongxing Branch	0
+1144/7318	ok	South Korea	Q16094479	1
+1150/7318	no_quote	South Korea	Daerim St. Mary's Hospital	0
+1159/7318	ok	United States	Bayhealth Medical Center	5
+1163/7318	ok	United States	Alice Peck Day Hospital	1
+1175/7318	home_failed	Dominican Republic	Q17634860	0
+1178/7318	ok	United States	Atrium Health Cabarrus	20
+1180/7318	ok	United States	Carolinas Medical Center	16
+1192/7318	ok	Germany	Klinikum Bamberg	1
+1200/7318	home_failed	United States	St. Vincent Charity Medical Center	0
+1211/7318	ok	United Kingdom	Nairn Town and County Hospital	1
+1213/7318	ok	United States	Santiam Hospital	2
+1216/7318	ok	United Kingdom	Lorn and Islands Hospital	1
+1224/7318	ok	Japan	NewHeart Watanabe Institute	5
+1225/7318	home_failed	Sweden	Ågrenska Foundation	0
+1227/7318	ok	Japan	Sapporo City General Hospital	5
+1232/7318	ok	Japan	Higashi Saitama General Hospital	2
+1250/7318	home_failed	Chile	Sótero del Río Hospital	0
+1259/7318	ok	Nigeria	St. Nicholas Hospital, Lagos	1
+1266/7318	ok	South Korea	Green Hospital	5
+1275/7318	home_failed	Malaysia	Hospital Bentong	0
+1300/7318	ok	Malaysia	National Heart Institute of Malaysia	3
+1321/7318	ok	Turkey	Ankara Bilkent City Hospital	1
+1325/7318	home_failed	Thailand	Sisaket Hospital	0
+1350/7318	no_quote	South Korea	Gangwon-do Yeongwol Medical Center	0
+1357/7318	ok	South Korea	Incheon Metropolitan Medical Center	1
+1375/7318	home_failed	Israel	Hadassah University Hospital, Mt. Scopus	0
+1400/7318	home_failed	South Korea	Jeju Special Self-governing Jeju Medical Center	0
+1406/7318	ok	Cambodia	Children's Surgical Centre	1
+1408/7318	ok	Germany	Passau hospital	2
+1425/7318	home_failed	Thailand	Ratchaburi Hospital	0
+1449/7318	ok	Sweden	Skellefteå sjukhus	2
+1450/7318	home_failed	Vietnam	Q10743516	0
+1464/7318	ok	Greece	Attica Psychiatric Hospital "Dromokaiteio"	1
+1465/7318	ok	Greece	Henry Dunant Hospital Center	4
+1475/7318	no_quote	Greece	Pammakaristos Hospital	0
+1479/7318	ok	Greece	Thriasio General Hospital of Elefsina	2
+1482/7318	ok	Greece	Tzaneio Hospital	1
+1484/7318	ok	Greece	Volos General Hospital "Achillopouleio"	1
+1488/7318	ok	Greece	University Hospital of Heraklion	1
+1490/7318	ok	Greece	General Hospital Georgios Genimatas, Thessaloniki	1
+1495/7318	ok	Greece	Kilkis General Hospital	1
+1496/7318	ok	Greece	General Hospital of Heraklion "Venizeleio-Pananio"	4
+1500/7318	home_failed	Greece	Creta InterClinic	0
+1504/7318	ok	Greece	General Hospital of Drama	9
+1511/7318	ok	Greece	Icaria General Hospital - Health Center	2
+1512/7318	ok	Greece	Patras Olympian Hospital	2
+1514/7318	ok	Greece	Bodosakeio General Hospital of Ptolemaida	1
+1518/7318	ok	Greece	Agrinio General Hospital	2
+1521/7318	ok	Greece	Corinth General Hospital	1
+1524/7318	ok	Greece	Corfu General Hospital "Agia Irini"	1
+1525/7318	no_quote	Greece	Syros General Hospital "Vardakeio & Proio"	0
+1530/7318	ok	Japan	Chutoen General Medical Center	10
+1537/7318	ok	Greece	Zakynthos General Hospital "Agios Dionysios"	1
+1541/7318	ok	Greece	Preveza General Hospital	1
+1550/7318	home_failed	United States	Lakeland Health	0
+1575/7318	no_quote	United States	Beacon Clinical Research	0
+1577/7318	ok	United States	Brooks Rehabilitation Clinical Research Center	4
+1578/7318	ok	United States	St. John's Episcopal Hospital	6
+1589/7318	ok	United States	Providence Seaside Hospital	5
+1600/7318	no_quote	Serbia	Zemun Hospital	0
+1615/7318	ok	France	Centre Hospitalier de Fougères	1
+1617/7318	ok	United States	Children's Hospital of Illinois	1
+1625/7318	home_failed	Denmark	Private Hospital & Heart Center Varde	0
+1630/7318	ok	Germany	Evangelische Krankenhaus Kalk	2
+1650/7318	no_quote	Spain	Hospital Laboral Solimat	0
+1675/7318	home_failed	India	Narayana Multispeciality Hospital, Jaipur	0
+1678/7318	ok	Australia	Underground Hospital, Mount Isa	1
+1685/7318	ok	United States	St. Mary-Corwin Medical Center	6
+1689/7318	ok	Australia	Angliss Hospital	12
+1690/7318	ok	Germany	Maingau Clinic of the Red Cross	1
+1692/7318	ok	United States	Unity Hospital	13
+1693/7318	ok	United States	Clifton Springs Hospital & Clinic	13
+1694/7318	ok	United States	Rochester General Hospital	13
+1695/7318	ok	United States	United Memorial Medical Center	14
+1698/7318	ok	United Kingdom	Highgate Private Hospital	2
+1700/7318	no_quote	Nigeria	Federal Neuro Psychiatric Hospital Lagos	0
+1709/7318	ok	United Kingdom	South West Acute Hospital	4
+1725/7318	no_quote	United States	St. Mary's Hospital Medical Center	0
+1734/7318	ok	Japan	Sapporo Kojinkai Memorial Hospital	1
+1735/7318	ok	Japan	Sapporo Teishinkai Hospital	2
+1737/7318	ok	Japan	Sapporo Hokuyu Hospital	1
+1739/7318	ok	Japan	Kin-ikyo Chuo Hospital	6
+1744/7318	ok	Japan	Asahikawa Keisenkai Hospital	4
+1750/7318	no_quote	Brazil	Hospital São Lucas	0
+1755/7318	ok	Japan	Kyoto Miniren Chuo Hospital	2
+1756/7318	ok	Japan	Yonezawa City Hospital	4
+1757/7318	ok	Japan	Q28684274	2
+1762/7318	ok	Japan	Tochigi Prefectural Okamotodai Hospital	2
+1766/7318	ok	Colombia	Q16576130	2
+1775/7318	home_failed	Brazil	Q28680588	0
+1791/7318	ok	Russia	City hospital № 1 named after N.A. Semashko	1
+1798/7318	ok	Germany	Weiden Clinic	2
+1800/7318	home_failed	Ukraine	Q16693755	0
+1825/7318	no_quote	United States	UC San Diego Health East Campus Medical Center	0
+1827/7318	ok	United States	Gateway Regional Medical Center	9
+1831/7318	ok	Switzerland	Schweizer Paraplegiker-Zentrum	2
+1841/7318	ok	United States	Longmont United Hospital	4
+1849/7318	ok	India	Sir H. N. Reliance Foundation Hospital	2
+1850/7318	home_failed	Australia	Queanbeyan District Hospital	0
+1852/7318	ok	Sri Lanka	Neville Fernando Teaching Hospital	1
+1854/7318	ok	United States	Guam Memorial Hospital	7
+1859/7318	ok	United States	Saint Thomas More Hospital	5
+1872/7318	ok	United States	Providence Milwaukie Hospital	2
+1874/7318	ok	Australia	Royal Victorian Eye and Ear Hospital	2
+1875/7318	home_failed	India	M.V. Hospital for Diabetes and Diabetes Research Centre	0
+1883/7318	ok	India	Kamineni Hospitals	2
+1884/7318	ok	United States	Lawrence General Hospital	3
+1897/7318	ok	United States	Barbara Bush Children’s Hospital	6
+1900/7318	ok	United States	Bon Secours Mary Immaculate Hospital	5
+1908/7318	ok	New Zealand	Mercy Integrated Hospital	2
+1912/7318	ok	United States	Oklahoma Heart Hospital	2
+1925/7318	home_failed	Taiwan	Paochien Hospital	0
+1934/7318	ok	Japan	Ozone Hospital	2
+1935/7318	ok	United States	RML Specialty Hospital	1
+1937/7318	ok	Germany	Pius Hospital Oldenburg	2
+1940/7318	ok	Japan	Sagae City Hospital	2
+1942/7318	ok	Japan	Okitama Public General Hospital	7
+1946/7318	ok	Japan	Koma-Kyoritsu hospital	3
+1950/7318	ok	Japan	Nanto Municipal Hospital	7
+1960/7318	ok	Germany	BG Klinik Tübingen	5
+1964/7318	ok	Switzerland	Q28828053	1
+1966/7318	ok	Switzerland	Daler Hospital	2
+1969/7318	ok	Switzerland	Daler Hospital	4
+1974/7318	ok	Bangladesh	Evercare Hospital Dhaka	1
+1975/7318	no_quote	Switzerland	Tiefenauspital	0
+1985/7318	ok	Japan	Sapporo Toho Hospital	2
+1991/7318	ok	Germany	Siloah St. Trudpert Klinikum	2
+2000/7318	home_failed	People's Republic of China	Shandong Jiaotong Hospital	0
+2009/7318	ok	Hungary	Szent Borbála Kórház	3
+2024/7318	ok	Ireland	St. Johns Hospital	2
+2025/7318	no_quote	People's Republic of China	The Third People's Hospital of Chengdu	0
+2037/7318	ok	Germany	Vinzenz-Pallotti-Hospital Bensberg	2
+2050/7318	no_quote	India	Mahatma Gandhi Mission Medical College and Hospital	0
+2059/7318	ok	Austria	Universitätsklinikum Tulln	3
+2075/7318	no_quote	Austria	Krankenhaus Oberndorf	0
+2076/7318	ok	United Kingdom	Southampton Children's Hospital	1
+2088/7318	ok	South Korea	Seoul Metropolitan Dongbu Hospital	2
+2094/7318	ok	United States	The Surgery Center at Doral	1
+2097/7318	ok	India	Midnapore Homoeopathic Medical College and Hospital	1
+2100/7318	home_failed	Finland	Turku City Hospital	0
+2104/7318	ok	United States	Children's Healthcare of Atlanta	2
+2125/7318	no_quote	Switzerland	Q23783977	0
+2131/7318	ok	Germany	Rudolf-Virchow-Klinikum Glauchau	1
+2137/7318	ok	Austria	Q23719151	3
+2146/7318	ok	Singapore	Jurong Community Hospital	1
+2150/7318	no_quote	Suriname	Academic Hospital Paramaribo	0
+2151/7318	ok	Suriname	Sint Vincentius Hospital	1
+2152/7318	ok	Canada	Whitehorse General Hospital	1
+2153/7318	ok	United Kingdom	Northumbria Specialist Emergency Care Hospital	5
+2169/7318	ok	United States	Centinela Hospital Medical Center	2
+2172/7318	ok	Nigeria	Olabisi Onabanjo University Teaching Hospital	1
+2174/7318	ok	Germany	Q23979529	1
+2175/7318	no_quote	Japan	Oida Hospital	0
+2182/7318	ok	Germany	Q23933734	1
+2184/7318	ok	United Kingdom	Andover War Memorial Hospital	2
+2188/7318	ok	United States	Children's Health	14
+2200/7318	home_failed	India	Christian Institute of Health Sciences and Research Hospital	0
+2215/7318	ok	India	Artemis Hospitals	1
+2220/7318	ok	Sweden	Kungälvs sjukhus	1
+2225/7318	home_failed	Sweden	Södra Älvsborg Hospital	0
+2228/7318	ok	India	Frontier Lifeline Hospital	4
+2250/7318	home_failed	People's Republic of China	Guangdong Provincial Family Planning Hospital	0
+2275/7318	home_failed	People's Republic of China	Zhejiang Taizhou Hospital	0
+2282/7318	ok	Japan	Koga Hospital	3
+2283/7318	ok	Japan	Kudanzaka Hospital	1
+2295/7318	ok	United Kingdom	Queen Elizabeth the Queen Mother Hospital	8
+2299/7318	ok	United States	Glenbrook Hospital	1
+2300/7318	no_quote	India	Rajendra Hospital	0
+2304/7318	ok	United Kingdom	Glanrhyd Hospital	5
+2316/7318	ok	United Kingdom	Barnsley Hospital	4
+2317/7318	ok	Japan	Shinkoga Hospital	2
+2319/7318	ok	Japan	Shinmatsudo Central General Hospital	1
+2320/7318	ok	Japan	Shinrakuen Hospital	1
+2322/7318	ok	United States	Rapid City Regional Hospital	6
+2323/7318	ok	Japan	Shirasagi Hospital	1
+2325/7318	home_failed	Finland	Lapland Central Hospital	0
+2329/7318	ok	Australia	Latrobe Regional Health	2
+2344/7318	ok	United States	Rehabilitation Hospital of Indiana	2
+2349/7318	ok	Switzerland	Lindenhof hospital	1
+2350/7318	no_quote	United States	Sioux Valley Hospital	0
+2352/7318	ok	Japan	Mitsubishi Kyoto Hospital	1
+2353/7318	ok	Japan	Miyata Eye Hospital	2
+2355/7318	ok	Japan	Miyake Eye Hospital	4
+2359/7318	ok	Canada	Regina General Hospital	12
+2364/7318	ok	United States	Guthrie Robert Packer Hospital	6
+2365/7318	ok	Turkey	Sivas State Hospital	6
+2375/7318	home_failed	Uganda	Rushere Community Hospital	0
+2378/7318	ok	Japan	Morinomiya Hospital	2
+2390/7318	ok	Japan	Otaru Ekisaikai Hospital	7
+2398/7318	ok	Japan	Okinawa Nanbu Habilitation and Medical Center	1
+2400/7318	no_quote	Japan	Jichi Medical University Saitama Medical Center	0
+2405/7318	ok	United States	Methodist Hospital	14
+2406/7318	ok	Japan	Ishinomaki Municipal Hospital	4
+2410/7318	ok	Japan	Yasukawa Hospital	7
+2411/7318	ok	Japan	Imizu Municipal Hospital	2
+2418/7318	ok	Syria	Children's University Hospital - Damascus	1
+2425/7318	home_failed	India	Sunrise Hospital Kochi	0
+2433/7318	ok	Poland	Zawiercie County Hospital	11
+2438/7318	ok	India	Dayanand Medical College & Hospital	1
+2450/7318	no_quote	Poland	Sue Ryder in Bydgoszcz	0
+2464/7318	ok	United States	Candler Hospital	2
+2465/7318	ok	United States	USC Eye Institute	11
+2472/7318	ok	United States	Methodist Women's Hospital	15
+2475/7318	home_failed	United States	Mayo Clinic Hospital	0
+2477/7318	ok	United Kingdom	Darent Valley Hospital	4
+2484/7318	ok	United Kingdom	Guildford Hospital	4
+2489/7318	ok	Greece	LETO Maternity Hospital	1
+2500/7318	no_quote	United Kingdom	Walkergate Park Hospital	0
+2525/7318	ok	Canada	Cambridge Memorial Hospital	5
+2545/7318	ok	Japan	Ichikawa City Rehabilitation Hospital	2
+2550/7318	ok	Germany	Klinik Preetz	3
+2551/7318	ok	Japan	Hokkaido Orthopedic Surgery Memorial Hospital	3
+2554/7318	ok	Germany	Ostalb-Klinikum Aalen	1
+2555/7318	ok	United States	Jersey Shore University Medical Center	3
+2557/7318	ok	Japan	Mitsuwadai General Hospital	4
+2558/7318	ok	Japan	Yawata Medical Center	1
+2560/7318	ok	Japan	Hikone Central Hospital	3
+2565/7318	ok	Japan	Uji Hospital	2
+2569/7318	ok	Hungary	Borsod-Abaúj-Zemplén County Hospital and University Hospital	6
+2575/7318	no_quote	United States	Louisiana State University Hospital	0
+2580/7318	ok	Japan	Niigata Prefectural Shibata Hospital	1
+2582/7318	ok	United States	Morristown Hamblen Hospital Foundation	4
+2583/7318	ok	United States	MacNeal Hospital	6
+2598/7318	ok	Japan	Nishida Hospital	3
+2600/7318	home_failed	United States	Mammoth Hospital	0
+2604/7318	ok	United States	Skokie Hospital	1
+2605/7318	ok	Japan	Nagoya Kyouritsu Hospital	1
+2606/7318	ok	United States	Rush Children's Hospital	4
+2616/7318	ok	Japan	Nakadōri General Hospital	8
+2618/7318	ok	United States	St Joseph's Hospital Health Center	12
+2625/7318	no_quote	Canada	St Martha's Regional Hospital	0
+2631/7318	ok	United Kingdom	Walsall Manor Hospital	2
+2634/7318	ok	United States	Henry Ford St. John Hospital	1
+2637/7318	ok	United States	Mattel Children's Hospital	3
+2638/7318	ok	Japan	Saiseikai Shimonoseki General Hospital	1
+2642/7318	ok	Australia	Mater Adult Hospital	3
+2649/7318	ok	Australia	Mater Mothers' Hospital	3
+2650/7318	ok	Australia	Mater Private Hospital	3
+2654/7318	ok	Czech Republic	Nemocnice Šternberk	1
+2661/7318	ok	Japan	Kunitachi Sakura Hospital	1
+2666/7318	ok	Canada	St. Joseph's Hospital	1
+2672/7318	ok	Japan	Takano Hospital	3
+2675/7318	home_failed	United States	St. Joseph Hospital	0
+2695/7318	ok	People's Republic of China	First Affiliated Hospital of Xiamen University	2
+2700/7318	home_failed	People's Republic of China	Second Hospital of Tianjin Medical University	0
+2718/7318	ok	United States	University of Virginia Children's Hospital	1
+2720/7318	ok	Nigeria	University of Ilorin Teaching Hospital	1
+2725/7318	no_quote	Nigeria	University of Benin Teaching Hospital	0
+2750/7318	no_quote	Spain	Hospital Ruber Internacional	0
+2753/7318	ok	Turkey	Acıbadem Adana Hospital	1
+2755/7318	ok	Turkey	Acıbadem Dr. Şinasi Can Hospital	1
+2765/7318	ok	United States	Advocate Illinois Masonic Medical Center	3
+2766/7318	ok	United States	Advocate Christ Medical Center	8
+2771/7318	ok	United States	Crouse Hospital	2
+2775/7318	no_quote	Spain	Hospital San Pedro de Alcántara	0
+2779/7318	ok	Japan	Cardiovascular Institute Hospital	2
+2800/7318	home_failed	People's Republic of China	Shanghai Changning Maternity and Infant Health Hospital	0
+2805/7318	ok	Kenya	Kijabe Hospital	1
+2806/7318	ok	United States	Spaulding Hospital	10
+2818/7318	ok	United States	Onslow Memorial Hospital	9
+2821/7318	ok	Japan	Tenshi Hospital	1
+2825/7318	home_failed	Italy	Villa Maria Cecilia Hospital	0
+2827/7318	ok	United States	Waterbury Hospital	8
+2832/7318	ok	United States	UMass Memorial Medical Center	1
+2842/7318	ok	Japan	KKR Tohoku Kosai Hospital	2
+2850/7318	home_failed	United States	William S. Middleton Memorial Veterans Hospital	0
+2858/7318	ok	Japan	Tominaga hospital	2
+2861/7318	ok	United Kingdom	Upton Hospital	3
+2864/7318	ok	Japan	Toujinkai Hospital	1
+2870/7318	ok	United States	Park Nicollet Methodist Hospital	5
+2875/7318	home_failed	United States	Wisconsin Heart Hospital	0
+2883/7318	ok	Japan	Yokufukai Hospital	3
+2890/7318	ok	United States	Christus Trinity Mother Frances Health System	4
+2900/7318	home_failed	India	Fortis Hospital	0
+2913/7318	ok	Czech Republic	Vítkovice hospital	2
+2918/7318	ok	Greece	General Hospital of Athens Elpis	3
+2925/7318	home_failed	Japan	Yoichi Kyokai Hospital	0
+2944/7318	ok	Netherlands	Anna hospital	8
+2946/7318	ok	Netherlands	Admiraal De Ruyter Ziekenhuis (Flushing)	2
+2950/7318	no_quote	Germany	Paulinen Krankenhaus	0
+2955/7318	ok	Czech Republic	České Budějovice Hospital	1
+2961/7318	ok	Japan	Tsuchiura Kyodo General Hospital	5
+2970/7318	ok	Japan	Tsukuba Memorial Hospital	3
+2971/7318	ok	United States	NYU Langone Orthopedic Hospital	13
+2975/7318	no_quote	Colombia	Hospital Universitario del Valle ESE	0
+2987/7318	ok	Isle of Man	Noble's Hospital	5
+3000/7318	no_quote	India	Dr Shroff Charity Eye Hospital	0
+3003/7318	ok	Turkey	Akdeniz University Hospital	1
+3005/7318	ok	Japan	Fukushimura Hospital	2
+3011/7318	ok	United States	El Paso Children's Hospital	6
+3013/7318	ok	Australia	Caulfield Hospital	9
+3025/7318	home_failed	People's Republic of China	Fourth People's Hospital of Changzhou	0
+3050/7318	no_quote	People's Republic of China	Jiangjin Central Hospital	0
+3075/7318	home_failed	People's Republic of China	Hainan Medical College Hospital	0
+3095/7318	ok	United States	Cleveland Clinic Florida	6
+3100/7318	home_failed	Czech Republic	Revmatologický ústav	0
+3113/7318	ok	Turkey	Istanbul Eye Hospital	1
+3125/7318	home_failed	United Kingdom	Sunderland Eye Infirmary	0
+3128/7318	ok	Germany	Klinikum Ludwigsburg	1
+3130/7318	ok	United States	Lahey Medical Center	1
+3137/7318	ok	Japan	Toyohashi Heart Center	6
+3142/7318	ok	United States	Nemours Children's Clinic	4
+3150/7318	home_failed	United States	Blanchfield Army Community Hospital	0
+3153/7318	ok	United States	Park Nicollet Clinic	4
+3175/7318	home_failed	United States	Golisano Children's Hospital of Southwest Florida	0
+3176/7318	ok	United States	Brookhaven Memorial Hospital Medical Center	12
+3178/7318	ok	United States	Joe DiMaggio Children's Hospital	7
+3188/7318	ok	United States	Allegheny Valley Hospital	3
+3194/7318	ok	United States	CHRISTUS St. Patrick Hospital	4
+3195/7318	ok	Japan	Sado General Hospital	1
+3200/7318	home_failed	People's Republic of China	Fourth Affiliated Hospital of Anhui Medical University	0
+3225/7318	home_failed	People's Republic of China	Third Hospital of Nanchang	0
+3250/7318	no_quote	Brazil	Hospital São Vicente de Paulo	0
+3253/7318	ok	United States	Bishop Veterinary Hospital	1
+3273/7318	ok	United Arab Emirates	Healthpoint	1
+3275/7318	home_failed	United States	All Saints Hospital	0
+3277/7318	ok	Australia	Hawkesbury District Health Service	1
+3279/7318	ok	India	Bhatia Hospital	2
+3280/7318	ok	Bangladesh	National Institute of Neuroscience	2
+3290/7318	ok	Luxembourg	Kirchberg Hospital	1
+3293/7318	ok	Suriname	Saint Vincent hospital	1
+3294/7318	ok	Germany	Altonaer Kinderkrankenhaus	4
+3296/7318	ok	United Kingdom	Essex County Hospital	4
+3297/7318	ok	Germany	Heinrich Sengelmann Kliniken	1
+3300/7318	ok	Germany	Donauklinik	1
+3301/7318	ok	Greece	KAT Attica General Hospital	1
+3302/7318	ok	Japan	Aioiyama Hospital	2
+3310/7318	ok	Czech Republic	Nemocnice Tišnov	1
+3314/7318	ok	Czech Republic	Military Hospital Brno	2
+3317/7318	ok	Japan	Akita Prefectural Center for Rehabilitation and Psychiatric Medicine	4
+3320/7318	ok	Czech Republic	Hospital of the Merciful Brothers	1
+3321/7318	ok	Japan	Watari Hospital	1
+3322/7318	ok	Japan	Aomori Kyoritsu Hospital	2
+3325/7318	home_failed	Czech Republic	Trauma Hospital of Brno	0
+3331/7318	ok	Japan	Red Cross Hospital Hakodate	1
+3338/7318	ok	Germany	Klinikum Prenzlauer Berg	1
+3342/7318	ok	United States	Hospital for Sick Children	6
+3348/7318	ok	Germany	Klinikum Hanau	1
+3350/7318	home_failed	Belgium	Jolimont Hospital	0
+3360/7318	ok	People's Republic of China	CUHK Medical Centre	1
+3366/7318	ok	Belgium	AZ Sint-Maarten	9
+3372/7318	ok	United States	Island Hospital	1
+3375/7318	home_failed	Russia	Samara City N.I. Pirogov Clinical Hospital №1	0
+3396/7318	ok	United States	Bay Area Hospital	7
+3400/7318	home_failed	Greece	404 General Military Hospital	0
+3402/7318	ok	United States	Arkansas Heart Hospital	1
+3403/7318	ok	United States	CHRISTUS St. Frances Cabrini Hospital	4
+3423/7318	ok	United States	Baptist Memorial Hospital for Women	5
+3425/7318	no_quote	Italy	Moriggia Pelascini Hospital	0
+3432/7318	ok	United States	Duke Raleigh Hospital	12
+3437/7318	ok	United States	Doctors Hospital at Renaissance	3
+3442/7318	ok	United States	Good Samaritan Hospital	3
+3450/7318	no_quote	Spain	Hospital de Sant Joan Despí Moisès Broggi	0
+3475/7318	no_quote	United States	Hattiesburg Clinic	0
+3492/7318	ok	United States	Kadlec Clinic	4
+3493/7318	ok	United States	Henry Ford Macomb Hospital	1
+3494/7318	ok	United States	Forbes Hospital	3
+3495/7318	ok	United States	Houston Methodist Sugar Land Hospital	2
+3496/7318	ok	United States	Iowa Lutheran Hospital	4
+3499/7318	ok	South Korea	Maeumsarang Hospital	1
+3500/7318	no_quote	United States	Columbia St. Mary's Hospital Ozaukee	0
+3503/7318	ok	United States	Jackson-Madison County General Hospital	3
+3505/7318	ok	United States	Knox Community Hospital	9
+3515/7318	ok	United States	Lakeview Hospital	4
+3516/7318	ok	United States	Methodist West Hospital	4
+3525/7318	no_quote	Ireland	Merrion Fertility Clinic	0
+3538/7318	ok	United States	OhioHealth Mansfield Hospital	1
+3539/7318	ok	United States	Noran Neurological Clinic	4
+3541/7318	ok	United States	Ocean Medical Center	3
+3542/7318	ok	Japan	SOUSEIKAI Global Clinical Research Center	1
+3546/7318	ok	United States	Jefferson Hospital	3
+3549/7318	ok	United States	Saint Alphonsus Medical Center - Nampa	4
+3550/7318	no_quote	United States	Portsmouth Regional Hospital	0
+3551/7318	ok	United States	St. Catherine Hospital	5
+3556/7318	ok	Japan	Sapporo Higashi Tokushukai Hospital	1
+3561/7318	ok	United States	St. Agnes Hospital	2
+3570/7318	ok	United States	Presbyterian Kaseman Hospital	12
+3575/7318	home_failed	Taiwan	Taitung Hospital	0
+3585/7318	ok	United States	Mount Carmel West	3
+3586/7318	ok	United States	Day Kimball Hospital	12
+3600/7318	no_quote	Malaysia	Mount Miriam Cancer Hospital	0
+3606/7318	ok	Argentina	Instituto Cardiovascular de Rosario	1
+3622/7318	ok	United States	The Hospital of Central Connecticut	3
+3625/7318	no_quote	Ukraine	Vinnytsya Regional Psychoneurological Hospital named after. Academician O.I. Yushchenko	0
+3626/7318	ok	Russia	Regional Public Health Care Institution "City Hospital No. 5, Barnaul"	1
+3630/7318	ok	Russia	City Hospital № 1 named after. ON. Semashko	1
+3636/7318	ok	Russia	Arkhangelsk Children's Clinical Hospital named P.G.Vyzhletsova	1
+3650/7318	home_failed	Russia	Kursk Regional Clinical Oncology Center	0
+3660/7318	ok	United States	Nemours Children's Clinic	4
+3663/7318	ok	United States	Nemours Children’s Clinic	4
+3671/7318	ok	United States	St. Luke's Children's Hospital	2
+3673/7318	ok	United States	Floyd Memorial Hospital and Health Services	1
+3675/7318	no_quote	United States	La Clinica de La Raza	0
+3680/7318	ok	United States	Lady of the Sea General Hospital	7
+3684/7318	ok	United States	Jewish Hospital and St. Mary's HealthCare	1
+3693/7318	ok	United States	Johnston Memorial Hospital	13
+3700/7318	home_failed	United States	University of North Carolina Hospitals	0
+3701/7318	ok	United States	Renown Children's Hospital	1
+3702/7318	ok	United States	Covenant Children's Hospital	2
+3705/7318	ok	United States	Goryeb Children's Hospital	13
+3710/7318	ok	United States	St Peter's Hospital	13
+3716/7318	ok	United States	University of Virginia Hospital	5
+3718/7318	ok	United States	St. Nicholas Hospital	3
+3723/7318	ok	United States	St. Joseph’s Candler Hospital	3
+3724/7318	ok	Australia	Sydney Children's Hospitals Network	3
+3725/7318	home_failed	United States	Daniel Drake Center	0
+3733/7318	ok	United States	St. Vincent Hospital	5
+3735/7318	ok	United States	South Shore Hospital	12
+3736/7318	ok	United States	St. Francis Hospital	9
+3739/7318	ok	United States	MidHudson Regional Hospital of Westchester Medical Center	2
+3742/7318	ok	United States	Ohio State University Hospital	1
+3750/7318	no_quote	United Kingdom	St Helens Hospital	0
+3751/7318	ok	United States	Advocate Trinity Hospital	10
+3752/7318	ok	United States	Advocate South Suburban Hospital	7
+3754/7318	ok	United States	National Children’s’ Cardiac Hospital	6
+3755/7318	ok	United States Virgin Islands	Governor Juan F. Luis Hospital & Medical Center	6
+3756/7318	ok	United States	Nazareth Hospital	12
+3764/7318	ok	United States	United Hospital Center	1
+3772/7318	ok	United States	Wilkes-Barre General Hospital	5
+3775/7318	home_failed	United States	Sutter Davis Hospital	0
+3780/7318	ok	United States	Riddle Hospital	3
+3782/7318	ok	United Kingdom	Minehead Community Hospital	1
+3794/7318	ok	United States	St. Peter's Hospital	11
+3797/7318	ok	Australia	Redcliffe Hospital	3
+3800/7318	ok	United States	Southern Ocean Medical Center	3
+3805/7318	ok	Ireland	Sports Surgery Clinic	1
+3825/7318	home_failed	People's Republic of China	Yulin Orthopedics Hospital of Chinese and Western Medicine	0
+3830/7318	ok	United States	West Suburban Medical Center	8
+3841/7318	ok	United States	Suburban Community Hospital	2
+3850/7318	home_failed	Germany	Helios Klinikum Emil von Behring	0
+3857/7318	ok	Germany	Agaplesion Markus Hospital	1
+3860/7318	ok	Germany	Lahntalklinik	1
+3865/7318	ok	Russia	Hospital of Directorate of President of Russia	3
+3866/7318	ok	Germany	Ophthalmology Clinic	4
+3868/7318	ok	Japan	Q30924522	3
+3871/7318	ok	Japan	Iga City General Hospital	1
+3874/7318	ok	Japan	Tochigi Medical Center Shimotsuga	1
+3875/7318	no_quote	Japan	Yamagata Sakuracho Hospital	0
+3877/7318	ok	Japan	Kaminoyama Hospital	1
+3878/7318	ok	Japan	Miyukikai Hospital	3
+3880/7318	ok	Japan	Shonai Amarume Hospital	1
+3881/7318	ok	Japan	Shiseido General Hospital	3
+3884/7318	ok	Japan	NHO Shibukawa Medical Center	1
+3890/7318	ok	Japan	Sendai Tokushukai Hospital	9
+3893/7318	ok	France	Q30739541	1
+3900/7318	home_failed	South Korea	Busan Veterans Hospital	0
+3925/7318	no_quote	Faroe Islands	Suðuroyar Sjúkrahús	0
+3936/7318	ok	Switzerland	Bethesda Spital	2
+3950/7318	no_quote	Czech Republic	GEP Clinic	0
+3952/7318	ok	Germany	Bezirkskrankenhaus Kempten	3
+3953/7318	ok	Jordan	Q35544273	1
+3964/7318	ok	Russia	Moscow City Hospital No 29	1
+3968/7318	ok	Germany	Q56721930	1
+3975/7318	home_failed	Brazil	Hospital Regional do Câncer	0
+3978/7318	ok	Austria	Pyhrn-Eisenwurzen Klinikum Steyr	1
+3983/7318	ok	Czech Republic	Nemocnice Jihlava	1
+3984/7318	ok	Czech Republic	Nemocnice ve Frýdku-Místku, příspěvková organizace	4
+3987/7318	ok	Germany	Q57401191	2
+3990/7318	ok	Czech Republic	Uherskohradišťská nemocnice	1
+4000/7318	ok	Czech Republic	Nemocnice TGM Hodonín, příspěvková organizace	2
+4006/7318	ok	Czech Republic	Nemocnice Strakonice, a.s.	1
+4007/7318	ok	Czech Republic	Psychiatrická léčebna Šternberk	1
+4009/7318	ok	Czech Republic	Nemocnice Rudolfa a Stefanie Benešov	12
+4013/7318	ok	Czech Republic	Odborný léčebný ústav Paseka, příspěvková organizace	1
+4017/7318	ok	Czech Republic	Karvinská hornická nemocnice a.s.	2
+4023/7318	ok	Czech Republic	Nemocnice Tanvald, s.r.o.	2
+4025/7318	ok	Czech Republic	Nemocnice Vrchlabí	2
+4027/7318	ok	Czech Republic	Nemocnice Boskovice s.r.o.	1
+4028/7318	ok	Czech Republic	Nemocnice Valtice s.r.o.	1
+4029/7318	ok	Austria	State Hospital Villach	4
+4038/7318	ok	Canada	Saint-Vincent Hospital	12
+4050/7318	home_failed	Anguilla	Princess Alexandra Hospital, Anguilla	0
+4059/7318	ok	Germany	Q60423219	1
+4074/7318	ok	United Kingdom	Newton Abbot Community Hospital	1
+4075/7318	ok	United Kingdom	Ross on Wye Hospital	1
+4078/7318	ok	United Kingdom	Chalfonts and Gerrards Cross Hospital	6
+4079/7318	ok	United Kingdom	Samuel Johnson Community Hospital	8
+4080/7318	ok	United Kingdom	Chard Community Hospital	1
+4083/7318	ok	United Kingdom	Orpington Hospital	1
+4091/7318	ok	United Kingdom	Sir Robert Peel Community Hospital	8
+4094/7318	ok	United Kingdom	Shepton Mallet Community Hospital	1
+4097/7318	ok	United Kingdom	Bexhill Hospital	2
+4099/7318	ok	United Kingdom	South Petherton Community Hospital	1
+4100/7318	no_quote	United Kingdom	Bridgnorth Community Hospital	0
+4105/7318	ok	United Kingdom	Crewkerne Community Hospital	1
+4106/7318	ok	United Kingdom	Dawlish Hospital	1
+4107/7318	ok	United Kingdom	Hexham General Hospital	3
+4108/7318	ok	United Kingdom	Blyth Community Hospital	3
+4110/7318	ok	United Kingdom	Teignmouth Hospital	1
+4113/7318	ok	United Kingdom	Bridgwater Community Hospital	1
+4117/7318	ok	United Kingdom	Brixham Community Hospital	1
+4118/7318	ok	United Kingdom	Thame Community Hospital	6
+4121/7318	ok	United Kingdom	Buckland Hospital	4
+4122/7318	ok	United Kingdom	Bromyard Community Hospital	1
+4125/7318	home_failed	United Kingdom	Carter Bequest Primary Care Hospital	0
+4126/7318	ok	United Kingdom	Buckingham Community Hospital	7
+4127/7318	ok	United Kingdom	Erith and District Hospital	1
+4128/7318	ok	United Kingdom	Burnham on Sea War Memorial Hospital	1
+4129/7318	ok	United Kingdom	Helston Community Hospital	4
+4130/7318	ok	United Kingdom	Totnes Community Hospital	1
+4132/7318	ok	United Kingdom	West Mendip Community Hospital	1
+4134/7318	ok	Germany	Schön Klinik München Schwabing	3
+4135/7318	ok	United Kingdom	Wincanton Community Hospital	1
+4138/7318	ok	United Kingdom	Lewes Victoria Hospital	2
+4139/7318	ok	Germany	Klinik König-Ludwig Haus	1
+4140/7318	ok	United Kingdom	Cannock Chase Hospital	2
+4141/7318	ok	United Kingdom	Leominster community hospital	1
+4142/7318	ok	United Kingdom	Frome Community Hospital	1
+4143/7318	ok	Bangladesh	Square Hospital	1
+4144/7318	ok	Germany	Neurologisches Fachkrankenhaus für Bewegungsstörungen/Parkinson	2
+4146/7318	ok	Germany	Krankenhaus Agatharied	1
+4149/7318	ok	Germany	Sana Klinikum Lichtenberg	1
+4150/7318	no_quote	Germany	University Clinic for Nephrology and Hypertension, Diabetology and Endocrinology	0
+4158/7318	ok	Germany	Evangelisches Krankenhaus Oldenburg	1
+4168/7318	ok	United States	Barrett Hospital & HealthCare	2
+4172/7318	ok	Germany	St. Vinzenz Klinik	2
+4175/7318	home_failed	United States	Syosset Hospital	0
+4178/7318	ok	United States	Canton-Potsdam Hospital	12
+4183/7318	ok	United States	Monadnock Community Hospital	3
+4190/7318	ok	France	Centre Hospitalier de Saint-Quentin	1
+4200/7318	no_quote	Bulgaria	University Specialized Hospital for Active Treatment of Endocrinology	0
+4203/7318	ok	Germany	Lungenfachklinik Immenhausen	1
+4208/7318	ok	United States	St. James Mercy Hospital	4
+4217/7318	ok	Germany	Klinikum am Plattenwald	1
+4218/7318	ok	Czech Republic	Blansko Hospital	2
+4222/7318	ok	Czech Republic	Nemocnice Břeclav	2
+4223/7318	ok	Czech Republic	Havlíčkův Brod Hospital	5
+4225/7318	no_quote	Czech Republic	Nemocnice Sokolov	0
+4226/7318	ok	Czech Republic	Městská Nemocnice Čáslav	2
+4227/7318	ok	Czech Republic	Oblastní nemocnice Kladno	1
+4232/7318	ok	Japan	Q41587116	2
+4235/7318	ok	Czech Republic	Znojmo Hospital	1
+4237/7318	ok	Japan	Japan Community Health care Organization Noboribetsu Hospital	4
+4240/7318	ok	Czech Republic	Nemocnice Vyškov	4
+4247/7318	ok	Belarus	6th City Clinical Hospital	1
+4250/7318	home_failed	Czech Republic	Městská Nemocnice Ostrava	0
+4254/7318	ok	Estonia	Q42900897	2
+4257/7318	ok	United States	UCSD Moores Cancer Center	5
+4261/7318	ok	United States	Saint Elizabeth Community Hospital	4
+4262/7318	ok	Japan	Okhotsk Kai Hospital	6
+4275/7318	home_failed	Italy	Vito Fazzi Medical Center	0
+4279/7318	ok	Turkey	Acıbadem Atakent Hospital	2
+4281/7318	ok	Algeria	Centre Hospitalo-Universitaire Bab El Oued	1
+4282/7318	ok	United States	Adventist Health Mendocino Coast	1
+4295/7318	ok	Japan	International University Of Health And Welfare Atami Hospital	1
+4300/7318	no_quote	Colombia	Los Comuneros Hospital Universitario de Bucaramanga	0
+4322/7318	ok	United States	William P. Clements Jr. University Hospital	8
+4325/7318	home_failed	Spain	Q87761725	0
+4327/7318	ok	Spain	Hospital Quirónsalud Campo de Gibraltar	1
+4330/7318	ok	Spain	Hospital Santa María del Puerto	1
+4350/7318	no_quote	Spain	Q87762109	0
+4375/7318	no_quote	Spain	Q87762246	0
+4387/7318	ok	Spain	Q87762431	1
+4400/7318	ok	France	Centre hospitalier de Limoux	1
+4402/7318	ok	France	Centre hospitalier de Quillan	1
+4406/7318	ok	United Kingdom	King Edward VII Hospital	2
+4410/7318	ok	United Kingdom	St Mark's Hospital	3
+4411/7318	ok	United States	St. Vincent Fishers Hospital	4
+4425/7318	home_failed	United States	The Women's Hospital	0
+4438/7318	ok	United States	Richmond State Hospital	2
+4444/7318	ok	United States	William N. Wishard Memorial Hospital	6
+4450/7318	home_failed	United States	Kindred Hospital Northern Indiana	0
+4453/7318	ok	United States	Unity Medical and Surgical Hospital	4
+4459/7318	ok	United States	Central Indiana AMG Specialty Hospital	1
+4465/7318	ok	United States	Sycamore Springs	1
+4467/7318	ok	United States	Assurance Health Psychiatric Hospital	3
+4468/7318	ok	United States	Assurance Health Indianapolis	3
+4470/7318	ok	United States	Pulaski Memorial Hospital	2
+4475/7318	no_quote	United States	Hamilton Center	0
+4476/7318	ok	United States	St. Vincent Jennings Hospital	4
+4480/7318	ok	United States	Evansville State Hospital	1
+4481/7318	ok	United States	Parkview Ortho Hospital	2
+4482/7318	ok	United States	Parkview Lagrange Hospital	2
+4488/7318	ok	United States	Parkview Noble Hospital	2
+4492/7318	ok	United States	Parkview Huntington Hospital	2
+4500/7318	ok	United States	Parkview Wabash Hospital	2
+4508/7318	ok	United States	Ascension St. Vincent Anderson	4
+4516/7318	ok	United States	Greene County General Hospital	6
+4524/7318	ok	United Kingdom	Harrogate District Hospital	2
+4525/7318	no_quote	United States	Shriners Hospitals for Children - Boston	0
+4530/7318	ok	United States	Evanston Hospital	12
+4532/7318	ok	United Kingdom	Southend University Hospital	1
+4537/7318	ok	United Kingdom	Kingston Hospital	4
+4550/7318	home_failed	India	Shree O.H. Nazar Ayurved College Shree Swami Atmanand Saraswati Ayurved Hospital	0
+4551/7318	ok	United Kingdom	Yeovil Hospital	1
+4554/7318	ok	Czech Republic	Military hospital Olomouc	2
+4559/7318	ok	United Kingdom	West Suffolk Hospital	3
+4560/7318	ok	United Kingdom	Liverpool Heart and Chest Hospital	2
+4575/7318	home_failed	India	Chaithanya Eye Hospital and Research Institute	0
+4596/7318	ok	India	KG Hospital	10
+4600/7318	home_failed	India	Sooriya Hospital	0
+4609/7318	ok	India	Doctor Levine Memorial Hospital	1
+4613/7318	ok	Germany	St. Theresien Hospital Nuremberg	2
+4625/7318	no_quote	Bulgaria	Specialized Hospital for Active Treatment of Children's Diseases	0
+4632/7318	ok	United States	Herrin Hospital	2
+4639/7318	ok	United States	USC Norris Cancer Hospital	11
+4640/7318	ok	Russia	Clinical Hospital No 122 named after. L.G.Sokolova	1
+4650/7318	no_quote	Japan	Q46544713	0
+4664/7318	ok	United States	Highland Park Hospital	12
+4669/7318	ok	Germany	Evangelisches Krankenhaus Oberhausen	5
+4671/7318	ok	Lebanon	Lebanese Hospital Geitaoui	4
+4675/7318	home_failed	Thailand	Chakri Naruebodindra Medical Institute	0
+4681/7318	ok	Germany	Evangelisches Krankenhaus Bethesda zu Duisburg	1
+4684/7318	ok	Japan	Osaka Dental University Hospital	1
+4685/7318	ok	Japan	Osaka Dental University Hospital	4
+4691/7318	ok	Germany	St. Vinzenz-Krankenhaus	1
+4692/7318	ok	India	Artemis Hospital	1
+4696/7318	ok	Hungary	Semmelweis Hospital of Borsod-Abaúj-Zemplén County Central Hospital and University Teaching Hospital	4
+4698/7318	ok	Austria	Tauernklinikum Zell am See	3
+4700/7318	no_quote	Lebanon	Bahman Hospital	0
+4707/7318	ok	Canada	Scarborough General Hospital	3
+4718/7318	ok	United Kingdom	Omagh Hospital and Primary Care Complex	4
+4720/7318	ok	United States	Cooley Dickinson Hospital	10
+4725/7318	home_failed	Guinea-Bissau	Q65170254	0
+4730/7318	ok	Japan	Hyogo Prefectural Tamba Medical Center	1
+4732/7318	ok	United Kingdom	Holywell Community Hospital	3
+4733/7318	ok	Poland	Q65169849	1
+4736/7318	ok	Japan	Seiyo Municipal Hospital	18
+4738/7318	ok	Japan	Q65281723	9
+4740/7318	ok	India	Belle Vue Clinic, Kolkata	4
+4744/7318	ok	United States	Zale Lipshy University Hospital	2
+4747/7318	ok	Japan	Shimizu Red Cross Hospital	2
+4750/7318	no_quote	Cyprus	Evangelistria Medical Centre	0
+4754/7318	ok	Japan	Niigata Tokamachi Hospital	2
+4755/7318	ok	United States	Holy Cross Medical Center	12
+4759/7318	ok	Australia	Maldon District Hospital	2
+4765/7318	ok	Japan	Saiseikai Futsukaichi Hospital	6
+4769/7318	ok	Czech Republic	Nemocnice Český Těšín	1
+4773/7318	ok	Japan	Fukuoka Neurosurgical Hospital	4
+4775/7318	no_quote	United States	Jefferson Einstein Montgomery Hospital	0
+4791/7318	ok	United States	Presbyterian Santa Fe Medical Center	12
+4793/7318	ok	Canada	Chicoutimi hospital	1
+4795/7318	ok	Germany	Elisabeth-Krankenhaus Recklinghausen	2
+4796/7318	ok	United States	The Aroostook Medical Center	1
+4800/7318	no_quote	Mexico	Torres Médicas Angelópolis	0
+4802/7318	ok	Kuwait	Al-Shifa Hospital	3
+4805/7318	ok	Kuwait	Al-Shifa Hospital	3
+4813/7318	ok	United States	Windham Hospital	2
+4817/7318	ok	Germany	Klinikum Nordfriesland	6
+4825/7318	home_failed	Italy	Saint Ottone Frangipane Hospital	0
+4827/7318	ok	Japan	Kansai Medical University Kuzuha Hospital	2
+4828/7318	ok	United Kingdom	Pontefract Hospital	5
+4831/7318	ok	India	Parvathy Hospital	1
+4832/7318	ok	Japan	Q55523430	6
+4839/7318	ok	United States	Hudson Regional Hospital	6
+4850/7318	ok	Germany	LMU Klinikum	3
+4866/7318	ok	Germany	Städtisches Klinikum Wolfenbüttel	3
+4875/7318	no_quote	United States	Baptist Health	0
+4879/7318	ok	Canada	Stevenson Memorial Hospital	2
+4881/7318	ok	Japan	Nanbu Tokushukai Hospital	9
+4883/7318	ok	Japan	Q56354244	4
+4897/7318	ok	Hungary	National Institute of Neurosurgery	2
+4900/7318	home_failed	Germany	Krankenhaus Cuxhaven	0
+4911/7318	ok	Hungary	South-Pest Central Hospital – National Institute of Hematology and Infectious Diseases	1
+4912/7318	ok	Hungary	Saint Ladislaus Hospital	1
+4913/7318	ok	Hungary	Saint Margaret Hospital	2
+4919/7318	ok	Germany	Krankenhaus Bad Cannstatt	1
+4920/7318	ok	Australia	Kilcoy Hospital	4
+4925/7318	no_quote	France	Hôpital de la Miséricorde d'Ajaccio	0
+4931/7318	ok	Japan	Hakui General Hospital	1
+4935/7318	ok	Japan	Akabira City Hospital	14
+4937/7318	ok	Australia	Caboolture Hospital	4
+4940/7318	ok	Japan	Eastern Chiba Medical Center	1
+4945/7318	ok	Japan	Japanese Red Cross Masuda Hospital	3
+4950/7318	home_failed	Thailand	Phra Nakhon Si Ayutthaya Hospital	0
+4953/7318	ok	United States	Lower Bucks Hospital	7
+4954/7318	ok	New Zealand	Thames Hospital	2
+4957/7318	ok	United States	Ira Davenport Memorial Hospital	2
+4966/7318	ok	France	Polyclinique Médipôle Saint-Roch	1
+4975/7318	no_quote	Spain	Valencia al Mar Hospital	0
+4977/7318	ok	Spain	Hospital Quirónsalud Valencia	1
+5000/7318	home_failed	South Korea	Onnuri Smile Eye Clinic	0
+5003/7318	ok	South Korea	Hyoja Geriatric Hospital	1
+5005/7318	ok	United States	Woodlawn Hospital	2
+5023/7318	ok	United States	Henry Community Health	2
+5025/7318	no_quote	United States	St. Joseph Hospital & Health Center	0
+5029/7318	ok	United States	Parkview Whitley Hospital	2
+5036/7318	ok	United States	Park Center	4
+5045/7318	ok	Germany	Ortenau Klinikum Lahr-Ettenheim	3
+5050/7318	no_quote	Germany	Q89039351	0
+5059/7318	ok	Netherlands	Jeroen Bosch Ziekenhuis ('s Hertogenbosch)	11
+5064/7318	ok	Netherlands	Bravis hospital (Bergen op Zoom)	2
+5075/7318	no_quote		Q90008612	0
+5077/7318	ok	Turkey	Kudret International Hospital	3
+5084/7318	ok	Germany	Q60504071	2
+5092/7318	ok	Czech Republic	Psychiatrická nemocnice Bohnice	3
+5093/7318	ok	Germany	Q60504086	2
+5094/7318	ok	India	All India Institute of Medical Sciences, Nagpur	1
+5096/7318	ok	United States	Baylor Scott & White Medical Center – Plano	4
+5100/7318	ok	Jersey	Jersey General Hospital	2
+5103/7318	ok	United Kingdom	Christie Hospital	1
+5104/7318	ok	United States	Shriners Hospital for Children	3
+5117/7318	ok	Japan	Kouseiren Namerikawa Hospital	1
+5125/7318	ok	Japan	Shin-yurigaoka General Hospital	7
+5126/7318	ok	Japan	Yamagata Royal Hospital	8
+5130/7318	ok	Japan	Konan Medical Center	6
+5131/7318	ok	Japan	Fukushima Daiichi Hospital	1
+5136/7318	ok	Brazil	Santa Casa de Misericórdia de Juiz de Fora	10
+5150/7318	home_failed	United States	Piedmont Columbus Regional Hospital	0
+5153/7318	ok	Japan	Fujita Health University Okazaki Medical Center	4
+5156/7318	ok	United States	Bernard A. Mitchell Hospital	1
+5158/7318	ok	Malaysia	Kempas Medical Centre	2
+5161/7318	ok		Vivantes Ida Wolff Hospital for Geriatric Medicine	1
+5169/7318	ok	United States	Baptist Health Floyd Hospital	1
+5173/7318	ok	United States	Sycamore Medical Center	2
+5175/7318	no_quote	Netherlands	Rijnstate Zevenaar	0
+5176/7318	ok	Netherlands	Admiral De Ruyter Hospital	2
+5180/7318	ok	Netherlands	Alrijne Ziekenhuis Alphen aan den Rijn	20
+5185/7318	ok	Netherlands	ETZ Waalwijk	7
+5196/7318	ok	United States	South Shore Hospital	15
+5200/7318	no_quote	Italy	Q96479345	0
+5204/7318	ok	Netherlands	St. Antonius Woerden	2
+5205/7318	ok	Canada	Mount Saint Joseph Hospital	14
+5208/7318	ok	Netherlands	St. Jans Gasthuis Weert	3
+5213/7318	ok	Netherlands	Het Van Weel-Bethesda Ziekenhuis	2
+5215/7318	ok	Netherlands	St. Antonius Ziekenhuis Nieuwegein	2
+5218/7318	ok	Netherlands	St Jansdal Ziekenhuis Harderwijk	6
+5219/7318	ok	United States	Roseland Community Hospital	1
+5220/7318	ok	Netherlands	St. Antonius Ziekenhuis Utrecht	2
+5225/7318	no_quote	Japan	Jyoban Hospital	0
+5229/7318	ok	Malaysia	Regency Specialist Hospital	1
+5231/7318	ok	Germany	Clinic St. Hedwig	2
+5242/7318	ok	Netherlands	Amphia Ziekenhuis Langendijk	6
+5244/7318	ok	Netherlands	Amphia Ziekenhuis Molengracht	6
+5250/7318	no_quote	Romania	Emergency Clinical Hospital “Prof. Dr. Nicolae Oblu”	0
+5257/7318	ok	Japan	Q97162189	8
+5260/7318	ok	Japan	Osaka Kaisei Hospital	3
+5263/7318	ok	Japan	Q97169690	1
+5264/7318	ok	Japan	Saijo Central Hospital	1
+5266/7318	ok	Germany	Clinics Dr. Erler	1
+5272/7318	ok	Japan	Q97175465	1
+5274/7318	ok	Japan	Fujishiro Kensei Hospital	1
+5275/7318	no_quote	Japan	Hikawa Seikyo Hospital	0
+5276/7318	ok	Japan	Q97175728	3
+5279/7318	ok	Japan	Seikyou Saeki Hospital	1
+5283/7318	ok	Japan	Q97178046	3
+5285/7318	ok	Japan	Kawakubo Hospital	4
+5286/7318	ok	Japan	Q97178819	1
+5289/7318	ok	Japan	Maebashi Kyouritsu Hospital	1
+5290/7318	ok	Japan	Co-op rehabilitation Hospital	3
+5295/7318	ok	Japan	Toyama Kyoritu Hospital	4
+5296/7318	ok	Japan	Kofu-Kyoritsu Hospital	5
+5297/7318	ok	Japan	Q97181432	4
+5300/7318	ok	Japan	Q97184138	3
+5304/7318	ok	Japan	Q97184955	2
+5307/7318	ok	Japan	Yame General Hospital	4
+5308/7318	ok	Japan	Akishima Sogo Hospital	5
+5309/7318	ok	Japan	Q97184495	1
+5311/7318	ok	Japan	Saitama Cooperative Hospital	9
+5313/7318	ok	Japan	Saitama Nishi Kyodo Hospital	4
+5317/7318	ok	Japan	MisatoKenwa Hospital	1
+5318/7318	ok	Japan	Kyoto Kyoritsu Hospital	2
+5319/7318	ok	Japan	Kamitomachi Hospital	1
+5323/7318	ok	Japan	Nomura Hospital	3
+5325/7318	no_quote	Japan	Q97191924	0
+5326/7318	ok	Japan	Izumo Shimin Byo-in	6
+5327/7318	ok	Japan	Q97193555	3
+5330/7318	ok	Japan	Chidoribashi Hospital	2
+5333/7318	ok	Japan	Okatani Hospital	1
+5336/7318	ok	Japan	Johoku Hospital	12
+5337/7318	ok	Japan	Johoku Hospital	12
+5339/7318	ok	Japan	Q97199619	3
+5340/7318	ok	Japan	Matsue Seikyo General Hospital	8
+5345/7318	ok	Japan	Q97276401	2
+5347/7318	ok	Japan	Q97275221	3
+5350/7318	no_quote	Serbia	General hospital in Pirot	0
+5355/7318	ok	United States	Jamaica Hospital Medical Center	12
+5356/7318	ok	Japan	Q97208066	4
+5357/7318	ok	Japan	Isawa-Kyoritsu hospital	4
+5359/7318	ok	South Korea	Dong-Eui Hospital	2
+5360/7318	ok	Japan	Kagawa Rosai Hospital	2
+5362/7318	ok	Japan	Yamaguchi Rosai Hospital	1
+5364/7318	ok	Poland	Hospital in Biała	1
+5365/7318	ok	Netherlands	Willem-Alexander Kinderziekenhuis	1
+5368/7318	ok	United States	Advocate Christ Medical Center	8
+5370/7318	ok	Netherlands	Albert Schweitzer Ziekenhuis Zwijndrecht	5
+5371/7318	ok	Netherlands	Albert Schweitzer Ziekenhuis Sliedrecht	5
+5375/7318	ok	Netherlands	Máxima Medisch Centrum Eindhoven	3
+5379/7318	ok	Netherlands	Erasmus Medisch Centrum Kanker Instituut	20
+5384/7318	ok	South Korea	Hallym Hospital	1
+5385/7318	ok	Netherlands	MC Ziekenhuis St. Jansdal Lelystad	6
+5391/7318	ok	United Kingdom	Camogli Hospital	1
+5400/7318	ok	Netherlands	Amphia Ziekenhuis Oosterhout	6
+5416/7318	ok	United States	Mercy Medical Center - Aurora	7
+5420/7318	ok	Poland	Holy Family Specialist Hospital in Warsaw	1
+5422/7318	ok	Czech Republic	Q99477034	1
+5425/7318	ok	New Zealand	Hillmorton Hospital	2
+5427/7318	ok	United States	Seattle Children's Bellevue Clinic and Surgery Center	8
+5429/7318	ok	New Zealand	Nelson Hospital	2
+5430/7318	ok	New Zealand	Whangarei Hospital	3
+5443/7318	ok	Peru	Q99906701	2
+5450/7318	home_failed		Newark Beth Israel Medical Center's Heart Transplant Program	0
+5474/7318	ok	Austria	Q99943055	3
+5475/7318	home_failed	Comoros	El Marouf Hospital	0
+5476/7318	ok	United States	UCLA Resnick Neuropsychiatric Hospital	3
+5481/7318	ok	Germany	Q105724330	1
+5488/7318	ok	Poland	Centralny Szpital Kliniczny MSWiA w Warszawie	2
+5494/7318	ok	Turkey	İzmit Seka Devlet Hastanesi	4
+5500/7318	ok	United States	St. Mary's Children's Hospital	4
+5502/7318	ok	Czech Republic	Q106783426	1
+5509/7318	ok	Cayman Islands	Cayman Islands Hospital	10
+5513/7318	ok	Finland	Turku University Main Hospital	1
+5514/7318	ok	United States	Salem Hospital	10
+5518/7318	ok	United States	Inspira Medical Center Mullica Hill	2
+5519/7318	ok	Germany	Hufeland Klinikum	1
+5522/7318	ok	United States	Kenmore Mercy Hospital	2
+5525/7318	no_quote	Spain	Centro de Humanización de la Salud	0
+5526/7318	ok	United States	Baptist Medical Center South	12
+5528/7318	ok	Germany	Q107125487	1
+5531/7318	ok	Japan	Itoigawa General Hospital	1
+5533/7318	ok	United States	MedStar Southern Maryland Hospital Center	12
+5534/7318	ok	United States	MercyOne Clinton Medical Center	6
+5536/7318	ok	United States	Pomerene Hospital	1
+5538/7318	ok	Japan	Gifu Heart Center	1
+5542/7318	ok	United States	St. Mary's Hospital	1
+5548/7318	ok	Finland	Tyks Vakka-Suomi Hospital	3
+5550/7318	no_quote	Mexico	Hospital Universitario de Puebla BUAP	0
+5572/7318	ok	Germany	Diakonie-Krankenhaus Wehrda	1
+5575/7318	no_quote	Argentina	Q93141527	0
+5582/7318	ok	United States	Gottlieb Memorial Hospital	6
+5590/7318	ok	Japan	Honma Hospital	2
+5591/7318	ok	Japan	Q97279642	1
+5594/7318	ok	Japan	Kokubu Seikyo Hospital	3
+5595/7318	ok	Japan	Turuoka Kyoritu Hospital	10
+5596/7318	ok	United States	Sharp Coronado Hospital	3
+5600/7318	no_quote	Romania	Cluj-Napoca Infectious Diseases Clinical Hospital	0
+5602/7318	ok	Japan	Toyama Nishi General Hospital	3
+5603/7318	ok	Japan	Tatara rehabilitation facilities	2
+5606/7318	ok	Japan	Kashihara Rehabilitation Hospital	5
+5609/7318	ok	Japan	Takamatsu Heiwa Hospital	1
+5612/7318	ok	Japan	Tachikawa Sogo Hospital	4
+5613/7318	ok	Japan	Hanyu General Hospital	9
+5614/7318	ok	United States	Christus Good Shepherd Hospital	4
+5615/7318	ok	Japan	IUHW Narita Hospital	4
+5616/7318	ok	Japan	Nagano Prefectural General Rehabilitation Center	1
+5620/7318	ok	Japan	Iwate Prefectual Iwai Hospital	4
+5622/7318	ok	Japan	Iwate Prefectual Iwai Hospital	4
+5625/7318	home_failed	People's Republic of China	Hubei Provincial Hospital of Integrated Chinese & Western Medicine	0
+5636/7318	ok	Japan	Murakami General Hospital	1
+5642/7318	ok	United States	Socorro General Hospital	13
+5645/7318	ok	United States	Wernersville State Hospital	1
+5650/7318	ok	Czech Republic	Nemocnice Měšiče	3
+5654/7318	ok	Switzerland	Zug Cantonal Hospital	1
+5655/7318	ok	Czech Republic	Nemocnice Přerov	2
+5663/7318	ok	Czech Republic	Léčebna tuberkulózy a respiračních nemocí Janov	4
+5669/7318	ok	United States	Neurodiagnostic Hospital	4
+5670/7318	ok	United States	Beacon Granger Hospital	7
+5671/7318	ok	United States	Witham Memorial Hospital	2
+5673/7318	ok	United States	Ascension St. Vincent Stress Center	6
+5675/7318	home_failed	Nigeria	Faith specialist hospital	0
+5685/7318	ok	United States	Ascension St. Vincent Evansville	4
+5686/7318	ok	United States	Parkview Behavioral Health Institute	2
+5700/7318	no_quote	Nigeria	Berith Specialist Hospital	0
+5709/7318	ok	Canada	Q102780125	1
+5716/7318	ok	Germany	St. Ansgar Hospital	1
+5725/7318	home_failed	Indonesia	Rumah Sakit Umum Daerah Gunungsitoli	0
+5736/7318	ok	Germany	Klinikum Hochsauerland	1
+5748/7318	ok	Japan	Yokohama Hodogaya Central Hospital	5
+5750/7318	no_quote	Czech Republic	Nemocnice Sv. Kříže Žižkov, s.r.o.	0
+5754/7318	ok	Czech Republic	Ostrov hospital	4
+5756/7318	ok	Japan	Gunma Prefectural Cancer Center	4
+5766/7318	ok	Japan	Aino Hospital	2
+5768/7318	ok	Japan	Aino Hospital	2
+5775/7318	home_failed	Thailand	Samut Sakhon Hospital	0
+5782/7318	ok	New Zealand	Ashburton Hospital	2
+5784/7318	ok	Japan	Q108710204	3
+5798/7318	ok	United States	HSHS St. Elizabeth's Hospital	5
+5800/7318	no_quote	United States	Perry County Memorial Hospital	0
+5802/7318	ok	Canada	Brockville General Hospital	3
+5803/7318	ok	Japan	Fujita General Hospital	3
+5807/7318	ok	Japan	Hannan Hospital	3
+5810/7318	ok	United States	Christus Coushatta Health Care Center	4
+5812/7318	ok	Japan	International University of Health and Welfare Hospital	3
+5814/7318	ok	Japan	Q109364305	4
+5816/7318	ok	Japan	Chiba Tokushukai Hospital	2
+5825/7318	home_failed	Indonesia	Azra Hospital Bogor	0
+5834/7318	ok	United States	Providence St. Joseph Hospital Orange	3
+5836/7318	ok	Japan	Kochi Memorial Hospital	1
+5850/7318	no_quote	Indonesia	Dr. Moedjito Dwidjosiswojo Hospital	0
+5862/7318	ok	Turkey	Hacettepe University Children's Hospital	9
+5863/7318	ok	Turkey	Hacettepe Adult Hospital	9
+5875/7318	home_failed	United States	Saint Francis Hospital-Bartlett	0
+5880/7318	ok	Ghana	Achimota Hospital	1
+5896/7318	ok	Japan	Sensōji Hospital	4
+5900/7318	no_quote	Germany	Q111355200	0
+5904/7318	ok	United Kingdom	Atherleigh Park Hospital	1
+5905/7318	ok	Turkey	Kayseri City Hospital	8
+5909/7318	ok	Turkey	Isparta City Hospital	17
+5922/7318	ok	Japan	Iwate Prefectural Ofunato Hospital	3
+5925/7318	ok	South Africa	Roseacres hospital	5
+5926/7318	ok	Germany	Krankenhaus Küchwald	1
+5937/7318	ok	Greece	Vouvaleio Health Center of Kalymnos	1
+5941/7318	ok	Germany	Q112278366	2
+5943/7318	ok	Greece	Santorini Hospital	1
+5944/7318	ok	Greece	Naxos Health Center	1
+5950/7318	home_failed	Taiwan	Kaohsiung Municipal United Hospital	0
+5951/7318	ok	Japan	Q114992956	1
+5955/7318	ok	Japan	Q115051594	5
+5968/7318	ok	United States	Wood County Hospital	2
+5971/7318	ok	Czech Republic	Hamzova léčebna	4
+5975/7318	no_quote	Japan	Ukai Rehabilitation Hospital	0
+5977/7318	ok		West Hills Hospital	3
+5987/7318	ok	Japan	Minamikawa Orthopaedic Hospital	1
+6000/7318	home_failed	Czech Republic	Jilemnice Hospital	0
+6004/7318	ok	Canada	St. Mary’s Memorial Hospital	6
+6007/7318	ok	Germany	St. Vinzenz-Hospital (Köln-Nippes)	2
+6014/7318	ok	Japan	Q117223858	1
+6015/7318	ok	Turkey	Adıyaman Education and Research Hospital	4
+6021/7318	ok	Malaysia	UM Specialist Centre	2
+6025/7318	no_quote	Canada	Brandon Regional Health Centre	0
+6026/7318	ok	Japan	Q117671821	3
+6028/7318	ok	Japan	Yokohama Shintoshi Neurosurgilcal Hospital	1
+6038/7318	ok	Japan	Asakura Medical Association Hospital	2
+6042/7318	ok	United States	Freeman Hospital West	9
+6050/7318	home_failed	Peru	Q122759590	0
+6051/7318	ok		Q122731232	1
+6053/7318	ok	Hungary	Merényi Gusztáv Hospital	1
+6057/7318	ok	Poland	Q122831402	2
+6058/7318	ok	Germany	German Red Cross Hospital Wiegmann	1
+6065/7318	ok	Germany	Klinik- und Rehabilitationszentrum Lippoldsberg	1
+6067/7318	ok	Japan	Kaizuka Hospital	1
+6072/7318	ok	Saudi Arabia	Dar Al Shifa Hospital	1
+6075/7318	no_quote	Russia	Q123472072	0
+6078/7318	ok		Q123012114	3
+6093/7318	ok	Czech Republic	Sedlčany Hospital	3
+6096/7318	ok	United States	Advocate Condell Medical Center	4
+6100/7318	no_quote	Nepal	Seti Provincial Hospital	0
+6109/7318	ok	Germany	Q124389338	1
+6124/7318	ok	Belgium	AZ Oostende	1
+6125/7318	home_failed	United States	Arizona Spine & Joint Hospital	0
+6126/7318	ok	Japan	Yonemori Hospital	4
+6132/7318	ok	United States	Arizona General Hospital	1
+6150/7318	home_failed	Philippines	Zamboanga Regional Medical Center	0
+6175/7318	no_quote	United States	Philadelphia Veteran Affairs Medical Center	0
+6182/7318	ok	United States	Corry Memorial Hospital	1
+6186/7318	ok	Northern Cyprus	Dr. Burhan Nalbantoğlu State Hospital	2
+6195/7318	ok	Japan	International University of Health and Welfare SHIOYA Hospital	2
+6197/7318	ok	Japan	Yamashita Thyroid Hospital	1
+6199/7318	ok	Germany	Frankfurt (Oder) Hospital	3
+6200/7318	no_quote	Japan	Meishun Chuo Hospital	0
+6204/7318	ok	Japan	Kumamoto Kenhoku Hospital	1
+6223/7318	ok	United States	St. Anthony Hospital	2
+6225/7318	no_quote	Greece	General Hospital of Lamia	0
+6227/7318	ok	Greece	Thebes General Hospital	2
+6229/7318	ok	Germany	Krankenhaus Land Hadeln	1
+6233/7318	ok	Japan	Nippon Koukan Hospital	3
+6234/7318	ok	Greece	Chalkida General Hospital	1
+6236/7318	ok	Greece	Giannitsa General Hospital	3
+6240/7318	ok	Greece	General Hospital of Chalkidiki	1
+6246/7318	ok	Greece	Sitia Health Center	5
+6247/7318	ok	Japan	Iwate Prefectural Isawa Hospital	6
+6250/7318	no_quote	Nigeria	Federal Medical Centre, Asaba	0
+6263/7318	ok	Nigeria	Federal Neuro-Psychiatric Hospital, Calabar	1
+6268/7318	ok	Austria	Enns General Hospital	1
+6275/7318	home_failed	Nigeria	County Hospital	0
+6278/7318	ok	Poland	Q113027177	4
+6279/7318	ok	Nigeria	Havana Specialist Hospital	1
+6300/7318	home_failed	Egypt	Andalusia group	0
+6313/7318	ok	Japan	Tamano Hospital	1
+6315/7318	ok	Australia	Portland District Health	3
+6318/7318	ok	Japan	Q131625444	3
+6320/7318	ok	Germany	Q131716944	2
+6325/7318	no_quote	Mongolia	Khövsgöl Province General Hospital	0
+6329/7318	ok	Japan	Musashino Central Hospital	12
+6330/7318	ok	Japan	Atago Hospital	1
+6332/7318	ok	Japan	Eisei Hospital	3
+6333/7318	ok	Japan	Niigata Prefecture Yoshida Hospital	2
+6336/7318	ok	Japan	Kumamoto Regional Medical Center	1
+6337/7318	ok	Japan	KKR Hokuriku Hospital	1
+6339/7318	ok	Japan	Iwaki City Medical Center	17
+6348/7318	ok	Japan	Munakata Suikokai General Hospital	1
+6349/7318	ok	Japan	Tsudanuma Central General Hospital	8
+6350/7318	ok	Japan	Meijibashi Hospital	10
+6351/7318	ok	Japan	Yokohama General Hospital	1
+6352/7318	ok	Japan	Cardiovascular Hospital of Central Japan	2
+6355/7318	ok	Japan	Suzuka Kaisei Hospital	4
+6357/7318	ok	Japan	Shiraniwa Hospital	3
+6362/7318	ok	Japan	Inokashira Hospital	2
+6363/7318	ok	Japan	Masuda Medical Association Hospital	4
+6365/7318	ok	Japan	Shioda Hospital	1
+6366/7318	ok	Japan	Isehara Kyodo Hospital	3
+6367/7318	ok	Japan	Hayama Heart Center	4
+6369/7318	ok	Japan	NIIZASHIKI Central General Hospital	1
+6370/7318	ok	Japan	Miyamoto Hospital	1
+6372/7318	ok	Japan	Morioka Yuai Hospital	2
+6373/7318	ok	Japan	Kurihara Central Hospital	10
+6375/7318	ok	Japan	Sainokuni Higashiomiya Medical Center	6
+6376/7318	ok	Japan	Mito Kyodo General Hospital	1
+6377/7318	ok	Japan	Sakura General Hospital	5
+6379/7318	ok	Japan	Tsuchiya General Hospital	1
+6382/7318	ok	Japan	Kawasaki Rinko General Hospital	1
+6383/7318	ok	Japan	Sanokousei General Hospital	1
+6388/7318	ok	Japan	Ishinkai Yao General Hospital	7
+6389/7318	ok	Japan	Tsurugaya Hospital	3
+6393/7318	ok	Japan	Aisei Hospital	7
+6394/7318	ok	Japan	Nagasaki Memorial Hospital	2
+6395/7318	ok	Japan	Nanpuh Hospital	3
+6396/7318	ok	Japan	Aiseikai Yamashina Hospital	5
+6399/7318	ok	Japan	Katsuragi Hospital	3
+6400/7318	ok	Japan	Nagasaki Rehabilitation	2
+6401/7318	ok	Japan	Kumamoto Kinoh Hospital	2
+6402/7318	ok	Japan	Nozaki Hospital	1
+6404/7318	ok	Japan	Sanshikai Toho Hospital	2
+6406/7318	ok	Japan	Hakuhokai Central Hospital	1
+6415/7318	ok	Japan	Amagasaki Chuo Hospital	1
+6420/7318	ok	Japan	Soseikai General Hospital	1
+6425/7318	home_failed	Indonesia	RS Umum Daerah Dr. Pirngadi	0
+6450/7318	home_failed	Indonesia	Q104883580	0
+6467/7318	ok	Belarus	Q109813146	2
+6475/7318	no_quote	Indonesia	Siloam Hospitals Surabaya	0
+6491/7318	ok	United States	Newton Medical Center	13
+6493/7318	ok	Indonesia	Q110241377	1
+6500/7318	no_quote	Indonesia	Q110241494	0
+6511/7318	ok	Indonesia	RS. Naval Center dr. Ramelan	1
+6525/7318	no_quote	Germany	Q126391201	0
+6536/7318	ok	Japan	Tokiwadaira Central Hospital	1
+6537/7318	ok	Germany	Q126728410	1
+6547/7318	ok	Germany	St. Franziskus-Hospital Ahlen	1
+6548/7318	ok	United States	Butler Memorial Hospital	1
+6550/7318	home_failed	Japan	Fukuoka Wajiro Hospital	0
+6551/7318	ok	Japan	Miyazaki Medical Association Hospital	3
+6554/7318	ok	Japan	Tsukazaki Hospital	1
+6555/7318	ok	Japan	Nakagami Hospital	5
+6556/7318	ok	Japan	Chikugo City Hospital	6
+6557/7318	ok	Japan	Takamatsu Municipal Hospital	1
+6558/7318	ok	Japan	Fukuoka Shin Mizumaki Hospital	2
+6559/7318	ok	Japan	Shinseikai-Toyama Hospital	4
+6561/7318	ok	Japan	Sakuragawa Regional Medical Center	5
+6563/7318	ok	Japan	Hosogi Hospital	20
+6565/7318	ok	Japan	Yuuai Medical Center	5
+6569/7318	ok	United States	Ascension Borgess Hospital	5
+6574/7318	ok	Japan	Iwate Prefectural Kuji Hospital	11
+6575/7318	home_failed	Australia	Epworth Eastern	0
+6578/7318	ok	Turkey	Urla State Hospital	6
+6583/7318	ok	Turkey	Üsküdar State Hospital	14
+6585/7318	ok	Japan	Q131457218	1
+6586/7318	ok	Japan	Center Hospital of the National Center for Global Health and Medicine	3
+6591/7318	ok	United States	Gouverneur Health	1
+6594/7318	ok	Japan	Q131459995	5
+6596/7318	ok	Japan	Hirosaki General Medical Center	2
+6600/7318	no_quote	Japan	Nara Kasuga Hospital	0
+6602/7318	ok	Japan	Koto Memorial Hospital	2
+6603/7318	ok	Japan	Hirosaki Stroke and Rehabilitation Center	4
+6605/7318	ok	Japan	Ofuna Chuo Hospital	3
+6607/7318	ok	Japan	Sanmu Medical Center	3
+6611/7318	ok	Germany	Q131543519	1
+6619/7318	ok	Canada	Santa Cabrini Hospital	3
+6625/7318	home_failed	People's Republic of China	First People's Hospital of Foshan	0
+6642/7318	ok	Japan	Yokosuka General Medical Center	3
+6650/7318	no_quote	Nigeria	Dukes Neurosurgery and Specialist Hospital Ltd	0
+6658/7318	ok	Japan	Q133286477	1
+6675/7318	no_quote	Nigeria	Dover Hospital	0
+6679/7318	ok	Rwanda	Kirehe Hospital	1
+6680/7318	ok	Turkey	Manisa Mental Health and Diseases Hospital	1
+6694/7318	ok	Japan	Q135644259	3
+6698/7318	ok	Nigeria	Army Command and NAOWA Hospital	3
+6700/7318	no_quote	Ukraine	Lviv Medical Center branch in Stryi	0
+6702/7318	ok	Japan	Q135847887	1
+6703/7318	ok	Japan	Shizuoka Tokushukai Hospital	2
+6708/7318	ok	Philippines	Urdaneta Sacred Heart Hospital, Inc.	5
+6713/7318	ok	Mexico	Q135971433	2
+6715/7318	ok	Japan	Q135644271	7
+6716/7318	ok	Germany	Q135925943	1
+6725/7318	home_failed	Rwanda	BAHO International hospital.	0
+6744/7318	ok	Germany	Q136225751	1
+6748/7318	ok	Germany	Q136593671	2
+6750/7318	ok	United States	Doctors' Memorial Hospital	4
+6775/7318	no_quote	Nigeria	New Healing Stream Specialist Hospital	0
+6777/7318	ok	Japan	Esaka Hospital	1
+6778/7318	ok	Japan	Sousen Hospital	9
+6782/7318	ok	Japan	Hanawa Kousei Hospital	2
+6784/7318	ok	Japan	SOWA Hospital	11
+6790/7318	ok	Japan	Kouki Hospital	2
+6792/7318	ok	Japan	General Hanamaki Hospital	4
+6795/7318	ok	Japan	Hatsutomi Hoken Hospital	2
+6796/7318	ok	Japan	Medical Corporation Kyowakai Senri Chuo Hospital	12
+6800/7318	no_quote	Belgium	AZORG	0
+6801/7318	ok	Turkey	Quartz Surgical Hospital	3
+6803/7318	ok	Belgium	AZORG Wetteren	2
+6804/7318	ok	Japan	Chiba Aiyukai Kinen Hospital	1
+6809/7318	ok	Austria	Q133873138	3
+6816/7318	ok	Poland	Q134445952	2
+6818/7318	ok	Greece	Agios Nikolaos General Hospital	2
+6825/7318	home_failed	People's Republic of China	Linyi Third People's Hospital	0
+6827/7318	ok	Germany	Q134463347	1
+6839/7318	ok	Germany	Q134528602	3
+6847/7318	ok	Rwanda	Rutongo Hospital	1
+6850/7318	no_quote	Germany	Q135272146	0
+6851/7318	ok	India	Mar Sleeva Medicity Palai	1
+6861/7318	ok	Canada	Daysland Health Centre	1
+6870/7318	ok	Germany	Q137647127	1
+6875/7318	no_quote	Switzerland	Hospital of Visp	0
+6900/7318	ok	United States	Rock Creek Manor Nursing Center	1
+6907/7318	ok	South Korea	Gibbeum Hospital	1
+6908/7318	ok	Singapore	Kwong Wai Shiu Hospital	1
+6911/7318	ok	United States	Phoenix Children’s Hospital – Arrowhead Campus	10
+6919/7318	ok	United States	Baylor Scott & White Medical Center – Centennial	3
+6920/7318	ok	United States	Baylor Scott & White Medical Center – College Station	1
+6923/7318	ok	United States	Baylor Scott & White Medical Center – Hillcrest	5
+6925/7318	no_quote	United States	Baylor Scott & White Medical Center – Lake Pointe	0
+6926/7318	ok	Canada	Brantford General Hospital	13
+6927/7318	ok	United States	Baylor Scott & White Medical Center – Lakeway	2
+6928/7318	ok	United States	Baylor Scott & White Medical Center – Frisco	8
+6929/7318	ok	United States	Baylor Scott & White Medical Center – Marble Falls	2
+6934/7318	ok	United States	Baylor Scott & White Medical Center – Round Rock	1
+6936/7318	ok	United States	Baylor Scott & White Medical Center – Sunnyvale	2
+6947/7318	ok	Germany	Q126178094	1
+6950/7318	no_quote	Nigeria	Blue Cross Hospital	0
+6969/7318	ok	Japan	Fukuoka Sannō Hospital	1
+6975/7318	no_quote		Impulse Hospital	0
+6977/7318	ok	Nigeria	Xtracare Hospital	1
+6987/7318	ok	Czech Republic	Trutnov Regional Hospital	2
+6992/7318	ok	Germany	Q130211333	1
+7000/7318	no_quote	Kenya	Consolata Hospital Mathari	0
+7009/7318	ok	Turkey	Acıbadem Altunizade Hospital	1
+7010/7318	ok	Turkey	Acıbadem International Hospital	1
+7017/7318	ok	Turkey	Acıbadem Taksim Hospital	3
+7018/7318	ok	Turkey	Acıbadem Ataşehir Hospital	1
+7019/7318	ok	Turkey	Acıbadem Kozyatağı Hospital	1
+7020/7318	ok	Turkey	Acıbadem Kent Hospital	1
+7021/7318	ok	Turkey	Acıbadem Ankara Hospital	1
+7022/7318	ok	Turkey	Acıbadem Bakırköy Hospital	1
+7025/7318	no_quote	India	Healing Hands Clinic -  Mohali	0
+7030/7318	ok	Turkey	Acıbadem Bodrum Hospital	1
+7042/7318	ok	United States	Bayhealth Hospital, Kent Campus	7
+7044/7318	ok	United States	Bayhealth Hospital, Sussex Campus	7
+7047/7318	ok	Canada	Cornwall Community Hospital	3
+7049/7318	ok	Canada	Almonte General Hospital	1
+7050/7318	no_quote	Canada	Providence Care	0
+7051/7318	ok	Canada	Belleville General Hospital	4
+7056/7318	ok	United States	Copley Hospital	4
+7057/7318	ok	Canada	Lennox and Addington County General Hospital	4
+7075/7318	no_quote	Vietnam	Vinmec Da Nang Hospital	0
+7076/7318	ok	Canada	Pembroke Regional Hospital	1
+7081/7318	ok	United Kingdom	The Lister Hospital	1
+7082/7318	ok	Canada	Kemptville District Hospital	1
+7091/7318	ok	United States	Baylor Scott & White Hospital Medicine - Waxahachie	1
+7095/7318	ok	Germany	Q141134382	1
+7100/7318	home_failed	People's Republic of China	Chongqing General Hospital	0
+7103/7318	ok	Canada	Glen site	2
+7120/7318	ok	Australia	Maitland Private Hospital	1
+7125/7318	no_quote	Vietnam	SIAM Thailand Cosmetic Hospital	0
+7144/7318	ok		OakBend Medical Center	1
+7150/7318	home_failed	India	Kamala Nehru Memorial Hospital	0
+7170/7318	ok	Poland	Voivodeship Specialist Hospital No. 3 in Rybnik	2
+7173/7318	ok	Poland	Multi-Specialist Hospital in Jaworzno	1
+7175/7318	no_quote	Peru	Q141340206	0
+7200/7318	ok	Brazil	Q141453259	12
+7203/7318	ok	Japan	Omiya Chuo Sogo Hospital	5
+7204/7318	ok	Germany	Q141488414	1
+7207/7318	ok	Germany	Q141488357	1
+7212/7318	ok	Germany	Q141608798	1
+7216/7318	ok	People's Republic of China	United Family Shanghai Hospital	1
+7225/7318	home_failed	Pakistan	The Modern Hospital Hyderabad	0
+7241/7318	ok	India	Dhruva Hospitals	1
+7250/7318	home_failed	Pakistan	The Modern Hospital Sukkur	0
+7255/7318	ok	Germany	Q135439624	1
+7261/7318	ok	Mexico	Hospital CMQ Premiere	1
+7262/7318	ok	Mexico	Hospital CMQ City Center	1
+7263/7318	ok	Mexico	Hospital CMQ Premiere	1
+7264/7318	ok	Mexico	Hospital CMQ Riviera Nayarit	1
+7266/7318	ok	Mexico	Hospital CMQ City Center	1
+7270/7318	ok	Mexico	Hospital CMQ Riviera Nayarit	2
+7275/7318	home_failed	Nigeria	Omolola Hospital Ilorin	0
+7285/7318	ok	Germany	GFO Kliniken Rhein-Berg	2
+7288/7318	ok	Rwanda	Kibuye Referral Hospital	1
+7293/7318	ok	Nigeria	Modibbo Adama University Teaching Hospital, Yola	1
+7300/7318	no_quote	Germany	Q137171607	0
+7301/7318	ok	Germany	Q137164046	1
+7306/7318	ok	United States	Hackettstown Medical Center	13
+7316/7318	ok	Japan	Q137424900	1

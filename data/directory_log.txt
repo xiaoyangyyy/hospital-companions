@@ -1,0 +1,17 @@
+offset 0 HTTP 429, wait 70s, attempt 1
+offset 0 got 1500 added 1498 total 1498
+offset 1500 got 1500 added 1233 total 2731
+offset 3000 HTTP 429, wait 70s, attempt 1
+offset 3000 HTTP 429, wait 70s, attempt 2
+offset 3000 got 1500 added 724 total 3455
+offset 4500 got 1500 added 1213 total 4668
+offset 6000 got 1500 added 1046 total 5714
+offset 7500 HTTP 429, wait 70s, attempt 1
+offset 7500 got 1500 added 1157 total 6871
+offset 9000 got 1500 added 1041 total 7912
+offset 10500 HTTP 429, wait 70s, attempt 1
+offset 10500 HTTP 429, wait 70s, attempt 2
+offset 10500 got 1500 added 1371 total 9283
+offset 12000 HTTP 429, wait 70s, attempt 1
+offset 12000 got 885 added 767 total 10050
+directory rows: 10050

@@ -1,0 +1,1176 @@
+18/8273	ok	Argentina	Hospital Militar Central	1
+25/8273	no_quote	Argentina	Hospital Privado	0
+50/8273	no_quote	Argentina	Q94562142	0
+72/8273	ok	Austria	Barmherzige Schwestern Krankenhaus Wien	1
+73/8273	ok	Austria	Clinic of the Deaconesses Linz	4
+75/8273	no_quote	Argentina	Servicio Diabetología Hospital Córdoba	0
+80/8273	ok	Austria	Krankenhaus Oberndorf	9
+83/8273	ok	Austria	Karl Landsteiner University Hospital St. Pölten	2
+85/8273	ok	Austria	Krankenhaus der Barmherzigen Brüder, Salzburg	2
+87/8273	ok	Austria	Neuromed Campus	4
+89/8273	ok	Austria	Q104628280	3
+91/8273	ok	Austria	Q104628335	3
+3/8457	ok	Austria	Q2493167	2
+6/8457	ok	Austria	Q42420683	2
+7/8457	ok	Austria	Unfallkrankenhaus Linz	3
+8/8457	ok	Austria	UKH Salzburg	3
+13/8457	ok	Austria	Universitätsklinik für Kinder und Jugendpsychiatrie	1
+16/8457	ok	Austria	Krems University Hospital	3
+17/8457	ok	Belgium	AZ Klina	12
+22/8457	ok	Austria	Women's General Hospital	1
+25/8457	ok	Belgium	AZ Oostende	6
+26/8457	ok	Belgium	AZ Turnhout	12
+29/8457	ok	Belgium	AZ Sint-Maarten	10
+30/8457	ok	Belgium	AZ Sint-Lucas	4
+31/8457	ok	Belgium	AZ Voorkempen	6
+32/8457	ok	Belgium	AZORG	17
+33/8457	ok	Belgium	CHR Citadelle - Liège	3
+34/8457	ok	Belgium	AZORG Wetteren	18
+35/8457	ok	Belgium	AZ Zeno	1
+45/8457	ok	Belgium	Elisabeth Gasthuis	5
+47/8457	ok	Belgium	Ghent University Hospital	4
+50/8457	no_quote	Belgium	Psychiatrisch centrum Sint-Amandus, Beernem	0
+51/8457	ok	Belgium	Menen Psychiatric Center	2
+52/8457	ok	Belgium	Onze-Lieve-Vrouwhospitaal, Kortrijk	3
+53/8457	ok	Belgium	Mariaziekenhuis	10
+54/8457	ok	Belgium	Q15868327	6
+56/8457	ok	Belgium	Onze Lieve Vrouwziekenhuis	17
+57/8457	ok	Belgium	Maria Middelares General Hospital	9
+58/8457	ok	Belgium	Q2467543	3
+69/8457	ok	Belgium	Sint-Maartenziekenhuis	3
+70/8457	ok	Belgium	Stuivenberg hospital	5
+72/8457	ok	Belgium	Saint-Francis Hospital	2
+73/8457	ok	Belgium	Regional Hospital Center of Huy	1
+74/8457	ok	Belgium	ZAS Middelheim Hospital	5
+75/8457	no_quote	Belgium	St John Clinic	0
+76/8457	ok	Belgium	Sint-Niklaasziekenhuis	3
+78/8457	ok	Belgium	UZ Leuven	4
+79/8457	ok	Belgium	Saint-Pierre Hospital	1
+85/8457	ok	Belgium	ZOL Hospital	15
+89/8457	ok	Brazil	Beneficência Portuguesa de Campinas	1
+100/8457	home_failed	Brazil	Clinical Hospital of the Federal University of Paraná	0
+116/8457	ok	Brazil	Hospital Haroldo Juaçaba	1
+125/8457	home_failed	Brazil	Hospital Ana Nery	0
+145/8457	ok	Brazil	Hospital Santa Lucinda	10
+150/8457	home_failed	Brazil	Hospital Pró-Cardíaco	0
+167/8457	ok	Brazil	Hospital de Câncer de Pernambuco	6
+175/8457	no_quote	Brazil	Hospital das Clínicas de Ribeirão Preto	0
+187/8457	ok	Brazil	Hospital do Coração	10
+189/8457	ok	Brazil	Institute of Cancer of São Paulo	3
+198/8457	ok	Brazil	Márcio Cunha Hospital	12
+200/8457	no_quote	Brazil	Irmandade da Santa Casa de Misericórdia de São Carlos	0
+221/8457	ok	Brazil	Q10298531	4
+225/8457	home_failed	Brazil	Q30930248	0
+228/8457	ok	Brazil	Q135683684	4
+233/8457	ok	Brazil	Q113548123	9
+237/8457	ok	Brazil	Q56351484	1
+250/8457	no_quote	Brazil	Q61002457	0
+263/8457	ok	Brazil	São Paulo Hospital	1
+275/8457	home_failed	Chile	Hospital Dr. Eduardo Pereira	0
+300/8457	no_quote	Chile	Hospital San Pablo de Coquimbo	0
+325/8457	no_quote	Chile	Q5902844	0
+350/8457	home_failed	Colombia	Q16491008	0
+369/8457	ok	Czech Republic	Blansko Hospital	2
+375/8457	home_failed	Czech Republic	Jilemnice Hospital	0
+377/8457	ok	Czech Republic	Karvinská hornická nemocnice a.s.	3
+379/8457	ok	Czech Republic	Hamzova léčebna	3
+380/8457	ok	Czech Republic	Havlíčkův Brod Hospital	5
+384/8457	ok	Czech Republic	Hospital of the Merciful Brothers	1
+389/8457	ok	Czech Republic	Léčebna tuberkulózy a respiračních nemocí Janov	4
+390/8457	ok	Czech Republic	Military Hospital Brno	2
+392/8457	ok	Czech Republic	Military hospital Olomouc	2
+393/8457	ok	Czech Republic	Maternal hospital in Podolí	3
+396/8457	ok	Czech Republic	Městská Nemocnice Čáslav	2
+397/8457	ok	Czech Republic	Městská Nemocnice Ostrava	2
+398/8457	ok	Czech Republic	Na Homolce Hospital	2
+400/8457	home_failed	Czech Republic	Kolín Regional Hospital	0
+402/8457	ok	Czech Republic	Nemocnice Boskovice s.r.o.	1
+406/8457	ok	Czech Republic	Nemocnice Břeclav	2
+412/8457	ok	Czech Republic	Nemocnice Měšiče	3
+414/8457	ok	Czech Republic	Nemocnice Jihlava	1
+421/8457	ok	Czech Republic	Nemocnice Přerov	2
+422/8457	ok	Czech Republic	Nemocnice Tišnov	1
+423/8457	ok	Czech Republic	Nemocnice Strakonice, a.s.	1
+424/8457	ok	Czech Republic	Nemocnice TGM Hodonín, příspěvková organizace	2
+425/8457	no_quote	Czech Republic	Nemocnice s poliklinikou Karviná-Ráj	0
+426/8457	ok	Czech Republic	Nemocnice Vrchlabí	2
+427/8457	ok	Czech Republic	Nemocnice Tanvald, s.r.o.	2
+429/8457	ok	Czech Republic	Nemocnice Třinec, příspěvková organizace	2
+432/8457	ok	Czech Republic	Nemocnice Valtice s.r.o.	1
+434/8457	ok	Czech Republic	Nemocnice Vyškov	4
+437/8457	ok	Czech Republic	Nemocnice Rudolfa a Stefanie Benešov	6
+438/8457	ok	Czech Republic	Nemocnice Šternberk	5
+439/8457	ok	Czech Republic	Nemocnice Český Těšín	2
+441/8457	ok	Czech Republic	Oblastní nemocnice Kladno	1
+442/8457	ok	Czech Republic	Odborný léčebný ústav Paseka, příspěvková organizace	1
+443/8457	ok	Czech Republic	Ostrov hospital	4
+450/8457	no_quote	Czech Republic	Psychiatrická léčebna Bílá Voda	0
+453/8457	ok	Czech Republic	Q106783426	1
+454/8457	ok	Czech Republic	Psychiatrická léčebna Šternberk	1
+455/8457	ok	Czech Republic	Psychiatrická nemocnice Bohnice	3
+464/8457	ok	Czech Republic	Q99477034	1
+466/8457	ok	Czech Republic	Thomayer Hospital	3
+470/8457	ok	Czech Republic	Trauma Hospital of Brno	2
+474/8457	ok	Czech Republic	Trutnov Regional Hospital	2
+475/8457	ok	Czech Republic	Sedlčany Hospital	9
+476/8457	ok	Czech Republic	Uherskohradišťská nemocnice	1
+478/8457	ok	Czech Republic	University Hospital Olomouc	1
+479/8457	ok	Czech Republic	České Budějovice Hospital	1
+481/8457	ok	Czech Republic	Vítkovice hospital	5
+483/8457	ok	Czech Republic	Znojmo Hospital	1
+500/8457	home_failed	Denmark	Aalborg Hospital	0
+525/8457	no_quote	Denmark	Steno Diabetes Center	0
+546/8457	ok	Egypt	Town Hospital	1
+550/8457	home_failed	Finland	Helsinki University Hospital	0
+575/8457	home_failed	Finland	Satakunta Central Hospital	0
+580/8457	ok	France	CHU de Nantes	4
+581/8457	ok	France	Beaujon Hospital	5
+583/8457	ok	France	CHU Louise-Michel hospital	2
+600/8457	ok	France	Centre Hospitalier Universitaire de Nice	2
+608/8457	ok	France	Centre hospitalier d'Embrun	1
+611/8457	ok	France	Centre Hospitalier privé Saint Grégoire	1
+617/8457	ok	France	Centre hospitalier universitaire de Grenoble	1
+625/8457	no_quote	France	Gonesse Hospital	0
+627/8457	ok	France	Gabriel Montpied hospital in Clermont-Ferrand	2
+638/8457	ok	France	Georges Pompidou European Hospital	1
+640/8457	ok	France	Hôpital Bretonneau	1
+644/8457	ok	France	Hôpital Gatien de Clocheville	1
+650/8457	no_quote	France	Hôpital Antoine-Béclère	0
+656/8457	ok	France	Hôpital Paul-Brousse	2
+657/8457	ok	France	Hôpital Saint-Jacques	4
+667/8457	ok	France	Hôpital Saint-Louis	2
+671/8457	ok	France	Hôpital de la Miséricorde d'Ajaccio	7
+674/8457	ok	France	Hôpital Sainte-Périne AP-HP	1
+675/8457	no_quote	France	Institut Gustave Roussy	0
+676/8457	ok	France	Hôpital Vaugirard	1
+683/8457	ok	France	Hôpital privé des Peupliers	4
+691/8457	ok	France	Necker–Enfants Malades Hospital	1
+696/8457	ok	France	Hôtel-Dieu de Paris	1
+700/8457	ok	France	Q139785410	2
+702/8457	ok	France	Montpellier University Hospital	1
+711/8457	ok	France	Q3145161	4
+719/8457	ok	France	René Huguenin Hospital	1
+722/8457	ok	France	Saint-Antoine Hospital	1
+725/8457	no_quote	France	Trenel clinic	0
+729/8457	ok	France	Tenon Hospital	1
+735/8457	ok	France	centre hospitalier intercommunal de Créteil	1
+740/8457	ok	France	clinique Convert	1
+744/8457	ok	France	centre hospitalier de Bourg-en-Bresse	1
+745/8457	ok	France	hôpital Ambroise-Paré	1
+747/8457	ok	France	hôpital Corentin-Celton	1
+748/8457	ok	France	hôpital René-Muret-Bigottini	1
+750/8457	no_quote	Greece	Agios Panteleimon General Hospital of Samos	0
+775/8457	no_quote	Greece	Creta InterClinic	0
+800/8457	no_quote	Greece	General Hospital of Drama	0
+813/8457	ok	Greece	Hygeia Hospital	5
+825/8457	home_failed	Greece	Laiko General Hospital of Athens	0
+846/8457	ok	Greece	REA Maternity Hospital	5
+850/8457	no_quote	Greece	St. Luke's Hospital	0
+875/8457	no_quote	Greece	Xanthi General Hospital	0
+877/8457	ok	Hungary	Borsod-Abaúj-Zemplén County Hospital and University Hospital	7
+882/8457	ok	Hungary	Merényi Gusztáv Hospital	4
+887/8457	ok	Hungary	National Institute of Neurosurgery	2
+892/8457	ok	Hungary	Péterfy Sándor Utcai Hospital-Clinic and Trauma Centre	4
+893/8457	ok	Hungary	Saint Ladislaus Hospital	4
+894/8457	ok	Hungary	Semmelweis Hospital of Borsod-Abaúj-Zemplén County Central Hospital and University Teaching Hospital	5
+896/8457	ok	Hungary	National Institute for Pneumology	1
+899/8457	ok	Hungary	Saint Margaret Hospital	2
+900/8457	home_failed	India	A P Varkey Mission Hospital, Arakkunnam	0
+905/8457	ok	Hungary	South-Pest Central Hospital – National Institute of Hematology and Infectious Diseases	4
+906/8457	ok	Hungary	Szent Borbála Kórház	4
+925/8457	home_failed	India	Aware Global Hospital	0
+933/8457	ok	India	Asha Hospital	1
+950/8457	no_quote	India	Calcutta National Medical College	0
+951/8457	ok	India	Caspian Healthcare	3
+964/8457	ok	India	Christian Institute of Health Sciences and Research Hospital	1
+968/8457	ok	India	Caritas Hospital	1
+975/8457	no_quote	India	Daradia: The Pain Clinic	0
+997/8457	ok	India	Dr Shroff Charity Eye Hospital	1
+1000/8457	no_quote	India	Galaxy Care Hospital Pune	0
+1004/8457	ok	India	Guru Gobind Singh Medical College and Hospital	1
+1025/8457	no_quote	India	Government Medical College and Hospital, Chandigarh	0
+1050/8457	no_quote	India	Healing Hands Clinic - Undri, Pune	0
+1072/8457	ok	India	Institute of Liver and Biliary Sciences	1
+1075/8457	home_failed	India	Kalinga Hospital Limited, Bhubaneswar	0
+1077/8457	ok	India	K. J. Somaiya Hospital & Research Centre	4
+1096/8457	ok	India	Holy Spirit Hospital	2
+1097/8457	ok	India	Kokilaben Dhirubhai Ambani Hospital	2
+1100/8457	ok	India	Kovai Medical Center and Hospital	4
+1101/8457	ok	India	L. V. Prasad Eye Institute	10
+1106/8457	ok	India	Lilavati Hospital and Research Centre	1
+1125/8457	home_failed	India	Mamata General Hospital	0
+1126/8457	ok	India	Mar Augustine Memorial Lisie Hospital	1
+1150/8457	no_quote	India	NKP Salve Institute of Medical Sciences and Lata Mangeshkar Hospital	0
+1175/8457	no_quote	India	Raghudeep Eye Hospital	0
+1187/8457	ok	India	Q4959103	1
+1198/8457	ok	India	Satguru Partap Singh Hospital	3
+1200/8457	home_failed	India	Sher-i-Kashmir Institute of Medical Sciences	0
+1225/8457	no_quote	India	Sri Sai Hospital	0
+1238/8457	ok	India	St. Stephen’s Hospital	3
+1250/8457	no_quote	India	Vokkaligara Sangha Dental College & Hospital	0
+1275/8457	home_failed	Indonesia	Dr. M. Haulussy Ambon Hospital	0
+1300/8457	no_quote	Indonesia	Jakarta Medical Center General Hospital	0
+1325/8457	no_quote	Indonesia	Panti Nirmala Hospital	0
+1350/8457	no_quote	Indonesia	Q110240433	0
+1375/8457	home_failed	Indonesia	Q110242164	0
+1400/8457	home_failed	Indonesia	Q134881001	0
+1425/8457	no_quote	Indonesia	RS Umum Al-Irsyad Surabaya	0
+1450/8457	home_failed	Ireland	Bon Secours Hospital, Galway	0
+1475/8457	no_quote	Ireland	Merrion Fertility Clinic	0
+1490/8457	ok	Ireland	St. Vincent's University Hospital	3
+1494/8457	ok	Ireland	South Infirmary Victoria University Hospital	1
+1500/8457	no_quote	Italy	Azienda Ospedaliera Universitaria di Ferrara Arcispedale Sant'Anna	0
+1504/8457	ok	Italy	CTO Hospital	1
+1509/8457	ok	Italy	Campus Bio-Medico University Polyclinic	1
+1512/8457	ok	Italy	Casa Sollievo della Sofferenza	1
+1520/8457	ok	Italy	Clinica Mediterranea	1
+1525/8457	no_quote	Italy	Hospital San Bortolo	0
+1527/8457	ok	Italy	Ente Ospedaliero Ospedali Galliera	4
+1536/8457	ok	Italy	ISMETT	1
+1540/8457	ok	Italy	IRCCS Policlinico S. Matteo di Pavia	1
+1550/8457	no_quote	Italy	Moriggia Pelascini Hospital	0
+1564/8457	ok	Italy	Ospedale Niguarda Ca' Granda	1
+1575/8457	no_quote	Italy	Ospedale dell'Angelo	0
+1593/8457	ok	Italy	Policlinico Tor Vergata	2
+1600/8457	no_quote	Italy	Q120035558	0
+1603/8457	ok	Italy	Policlinico of Milan	5
+1625/8457	no_quote	Italy	Q55093684	0
+1633/8457	ok	Italy	Q87648925	3
+1650/8457	home_failed	Italy	Regional Hospital San Camillo Forlanini	0
+1675/8457	home_failed	Malaysia	Duchess of Kent Hospital	0
+1700/8457	no_quote	Malaysia	KPJ Bandar Dato' Onn Specialist Hospital	0
+1720/8457	ok	Malaysia	Pantai Hospital Batu Pahat	1
+1725/8457	home_failed	Malaysia	Tengku Ampuan Rahimah Hospital	0
+1738/8457	ok	Mexico	General Hospital of Mexico	2
+1750/8457	home_failed	Mexico	Hospitales Regionales de Alta Especialidad	0
+1775/8457	no_quote	Mexico	Q89298572	0
+1788/8457	ok	Netherlands	Albert Schweitzer Ziekenhuis Sliedrecht	10
+1789/8457	ok	Netherlands	Admiraal De Ruyter Ziekenhuis (Flushing)	1
+1790/8457	ok	Netherlands	Albert Schweitzer Ziekenhuis Zwijndrecht	10
+1792/8457	ok	Netherlands	Admiral De Ruyter Hospital	1
+1800/8457	ok	Netherlands	Alrijne Ziekenhuis Alphen aan den Rijn	10
+1801/8457	ok	Netherlands	Alrijne Ziekenhuis Leiden	10
+1802/8457	ok	Netherlands	Alrijne Ziekenhuis Leiderdorp	10
+1803/8457	ok	Netherlands	Amalia Kinderziekenhuis	2
+1804/8457	ok	Netherlands	Antonius Ziekenhuis (Sneek)	10
+1805/8457	ok	Netherlands	Anna hospital	9
+1806/8457	ok	Netherlands	Canisius-Wilhelmina Ziekenhuis	3
+1807/8457	ok	Netherlands	BovenIJ Ziekenhuis	4
+1808/8457	ok	Netherlands	Bronovo Hospital	4
+1809/8457	ok	Netherlands	Bravis hospital (Bergen op Zoom)	3
+1811/8457	ok	Netherlands	Amphia Ziekenhuis Langendijk	8
+1812/8457	ok	Netherlands	Amphia Ziekenhuis Molengracht	8
+1813/8457	ok	Netherlands	Amphia Ziekenhuis Oosterhout	8
+1816/8457	ok	Netherlands	Diaconessenhuis	4
+1817/8457	ok	Netherlands	Diakonessenhuis Zeist	4
+1818/8457	ok	Netherlands	Dijklander Ziekenhuis, Hoorn	8
+1819/8457	ok	Netherlands	Dijklander Ziekenhuis, Purmerend	8
+1820/8457	ok	Netherlands	Deventer Hospital	4
+1824/8457	ok	Netherlands	Catharina Ziekenhuis	11
+1825/8457	no_quote	Netherlands	Franciscus Vlietland	0
+1827/8457	ok	Netherlands	Flevoziekenhuis	12
+1828/8457	ok	Netherlands	ETZ Waalwijk	11
+1829/8457	ok	Netherlands	Erasmus MC	12
+1830/8457	ok	Netherlands	ETZ TweeSteden	11
+1835/8457	ok	Netherlands	Ikazia Hospital	8
+1836/8457	ok	Netherlands	Jeroen Bosch Ziekenhuis ('s Hertogenbosch)	12
+1837/8457	ok	Netherlands	Het Van Weel-Bethesda Ziekenhuis	3
+1839/8457	ok	Netherlands	HMC Antoniushove	4
+1840/8457	ok	Netherlands	Leiden University Medical Center	3
+1841/8457	ok	Netherlands	Green Heart Hospital	2
+1843/8457	ok	Netherlands	Laurentius Hospital	7
+1844/8457	ok	Netherlands	Maasstad Ziekenhuis	11
+1845/8457	ok	Netherlands	MC Ziekenhuis St. Jansdal Lelystad	10
+1846/8457	ok	Netherlands	Maasziekenhuis Pantein	5
+1848/8457	ok	Netherlands	Máxima Medisch Centrum	6
+1849/8457	ok	Netherlands	Medisch Spectrum Twente	10
+1850/8457	ok	Netherlands	Maastricht University Medical Centre	10
+1851/8457	ok	Netherlands	Máxima Medisch Centrum Eindhoven	6
+1860/8457	ok	Netherlands	Radboud University Medical Centre	2
+1862/8457	ok	Netherlands	Q2299669	9
+1866/8457	ok	Netherlands	Red Cross Hospital	9
+1867/8457	ok	Netherlands	Slotervaartziekenhuis	1
+1869/8457	ok	Netherlands	Röpcke-Zweers Ziekenhuis	9
+1870/8457	ok	Netherlands	Refaja Ziekenhuis	1
+1871/8457	ok	Netherlands	Rivas Beatrixziekenhuis	3
+1873/8457	ok	Netherlands	Ruwaard van Putten Ziekenhuis	10
+1875/8457	ok	Netherlands	St. Antonius Woerden	2
+1876/8457	ok	Netherlands	St. Antonius Ziekenhuis Nieuwegein	2
+1877/8457	ok	Netherlands	St. Antonius Ziekenhuis Utrecht	2
+1879/8457	ok	Netherlands	St Jansdal Ziekenhuis Harderwijk	9
+1881/8457	ok	Netherlands	St. Elisabeth Hospital	11
+1882/8457	ok	Netherlands	VU University Medical Center	1
+1883/8457	ok	Netherlands	St. Jans Gasthuis Weert	5
+1885/8457	ok	Netherlands	Tergooi Blaricum	5
+1886/8457	ok	Netherlands	VieCuri Medical Center	7
+1888/8457	ok	Netherlands	VieCuri Medical Center Venray	7
+1890/8457	ok	Netherlands	Tergooi Hilversum	5
+1891/8457	ok	Netherlands	Wilhelmina Ziekenhuis Assen	8
+1892/8457	ok	Netherlands	Willem-Alexander Kinderziekenhuis	5
+1893/8457	ok	Netherlands	Tjongerschans	9
+1897/8457	ok	Netherlands	Streekziekenhuis Koningin Beatrix	5
+1900/8457	home_failed	Nigeria	Adefemi Hospital, Lagos state	0
+1902/8457	ok	Netherlands	Ziekenhuis Rivierenland	12
+1916/8457	ok	Netherlands	Zaans Medisch Centrum	7
+1923/8457	ok	Netherlands	Zuyderland Medisch Centrum, Heerlen	6
+1924/8457	ok	Netherlands	Zuyderland Medisch Centrum, Sittard-Geleen	6
+1925/8457	no_quote	Nigeria	Beaconhealth Diagnostics	0
+1942/8457	ok	Nigeria	Coxwell Hospital	1
+1950/8457	no_quote	Nigeria	Avon Healthcare County Specialist Hospital	0
+1951/8457	ok	Nigeria	Chygor-Cole Specialist Hospitals Lagos	1
+1971/8457	ok	Nigeria	Federal Neuro-Psychiatric Hospital, Calabar	1
+1975/8457	no_quote	Nigeria	Federal Teaching Hospital Gombe	0
+2000/8457	home_failed	Nigeria	Ireti Olu Hospital	0
+2025/8457	no_quote	Nigeria	Mark Of Glory Specialist Hospital	0
+2050/8457	home_failed	Nigeria	Omolola Hospital Ilorin	0
+2075/8457	no_quote	Nigeria	Reliance Family Clinics, Abuja	0
+2088/8457	ok	Nigeria	Skipper Eye-Q Indian Eye Hospitals	1
+2096/8457	ok	Nigeria	St. Nicholas Hospital, Lagos	1
+2100/8457	no_quote	Nigeria	The Brighthope Specialist Hospitals Ltd.	0
+2125/8457	no_quote	Nigeria	Wesley Guild Hospital	0
+2135/8457	ok	Norway	Haugesund hospital	1
+2137/8457	ok	Norway	Diakonhjemmet	2
+2138/8457	ok	Norway	Levanger Hospital	1
+2139/8457	ok	Norway	Innlandet Hospital	1
+2150/8457	no_quote	People's Republic of China	Affiliated Cancer Hospital and Institute of Guangzhou Medical University	0
+2170/8457	ok	People's Republic of China	Alice Ho Miu Ling Nethersole Hospital	3
+2175/8457	no_quote	People's Republic of China	Beijing Aerospace General Hospital	0
+2200/8457	no_quote	People's Republic of China	Beijing Haidian Hospital	0
+2225/8457	home_failed	People's Republic of China	Chongqing Jiulongpo People's Hospital	0
+2250/8457	no_quote	People's Republic of China	Fifth Hospital In Wuhan	0
+2275/8457	home_failed	People's Republic of China	First Affiliated Hospital of Zhengzhou University	0
+2300/8457	home_failed	People's Republic of China	Fourth People's Hospital of Sichuan Province	0
+2325/8457	home_failed	People's Republic of China	Guangzhou Hui'ai Hospital	0
+2350/8457	no_quote	People's Republic of China	Henan Provincial People's Hospital	0
+2375/8457	home_failed	People's Republic of China	Heze Municipal Hospital	0
+2400/8457	home_failed	People's Republic of China	Jinan Stomatological Hospital	0
+2414/8457	ok	People's Republic of China	Kaifeng City Children's Hospital	1
+2425/8457	no_quote	People's Republic of China	Lianyungang Oriental Hospital	0
+2442/8457	ok	People's Republic of China	Jinan Central Hospital	3
+2450/8457	home_failed	People's Republic of China	Nanjing Municipal Hospital of Traditional Chinese Medicine	0
+2475/8457	no_quote	People's Republic of China	Peking University First Hospital	0
+2500/8457	no_quote	People's Republic of China	Q28410312	0
+2525/8457	no_quote	People's Republic of China	Second Affiliated Hospital of Harbin Medical University	0
+2539/8457	ok	People's Republic of China	Nanxi Mountain Hospital	1
+2550/8457	home_failed	People's Republic of China	Seventh People's Hospital of Dalian	0
+2575/8457	home_failed	People's Republic of China	Shanghai Public Health Clinical Center	0
+2600/8457	home_failed	People's Republic of China	Sheng Jing Hospital	0
+2625/8457	home_failed	People's Republic of China	Shandong Provincial QianFoShan Hospital	0
+2631/8457	ok	People's Republic of China	St. Paul's Hospital, Hong Kong	1
+2650/8457	home_failed	People's Republic of China	The Affiliated People's Hospital of Ningbo University Medical School, Ningbo University	0
+2664/8457	ok	People's Republic of China	The First Affiliated Hospital of Guangxi University of Science and Technology	1
+2675/8457	home_failed	People's Republic of China	The Third People's Hospital of Zhuhai	0
+2679/8457	ok	People's Republic of China	Third Affiliated Hospital of Sun Yat-sen University	3
+2700/8457	no_quote	People's Republic of China	The Third Peoples' Hospital of Lanzhou	0
+2725/8457	no_quote	People's Republic of China	West China Hospital	0
+2750/8457	home_failed	People's Republic of China	Xinjiang Uygur Autonomous Region Uygur Medicine Hospital	0
+2775/8457	home_failed	People's Republic of China	Xiangyang Central Hospital	0
+2800/8457	no_quote	Peru	Clínica Delgado	0
+2825/8457	no_quote	Peru	Q141340202	0
+2850/8457	home_failed	Peru	Q5902686	0
+2860/8457	ok	Philippines	Amang Rodriguez Memorial Medical Center	1
+2875/8457	home_failed	Philippines	Mother Teresa of Calcutta Medical Center	0
+2899/8457	ok	Poland	1 Zwycięstwa Street in Pionki	3
+2900/8457	ok	Poland	8 Harcerska Street in Pionki	3
+2904/8457	ok	Poland	Brothers Hospitallers Hospital in Katowice	1
+2905/8457	ok	Poland	Centralny Szpital Kliniczny MSWiA w Warszawie	2
+2906/8457	ok	Poland	Central Integrated Clinical Hospital in Poznań	1
+2907/8457	ok	Poland	Hospital in Prudnik	1
+2909/8457	ok	Poland	Hospital in Biała	1
+2910/8457	ok	Poland	Holy Family Specialist Hospital in Warsaw	1
+2915/8457	ok	Poland	Psychiatric hospital in Gniezno	1
+2917/8457	ok	Poland	Q113027177	5
+2919/8457	ok	Poland	Q122831402	2
+2920/8457	ok	Poland	Q134445952	3
+2925/8457	home_failed	Poland	Multi-Specialist Hospital in Jaworzno	0
+2930/8457	ok	Poland	Q135466411	3
+2947/8457	ok	Poland	Q65169849	1
+2950/8457	home_failed	Poland	Szpital MSWiA w Bydgoszczy	0
+2974/8457	ok	Poland	Zawiercie County Hospital	12
+2975/8457	home_failed	Portugal	Hospital Bernardino Lopes de Oliveira	0
+2993/8457	ok	Portugal	Hospital Pulido Valente	12
+3000/8457	home_failed	Portugal	Hospital de São João da Madeira	0
+3005/8457	ok	Portugal	Hospital de Jesus	1
+3016/8457	ok	Portugal	Hospital do Divino Espírito Santo	3
+3019/8457	ok	Portugal	Santa Maria Hospital	12
+3025/8457	no_quote	Romania	Clinical Hospital Prof. Dr. Theodor Burghele Bucharest	0
+3050/8457	no_quote	Romania	Oncological Institute Prof. Dr. Ion Chiricuță Cluj-Napoca	0
+3075/8457	no_quote	Romania	Spitalul Clinic Județean de Urgență Craiova	0
+3096/8457	ok	Russia	Central Clinical Hospital	1
+3100/8457	home_failed	Russia	Arkhangel'skiy Klinicheskiy Onkologicheskiy Dispanser	0
+3107/8457	ok	Russia	City Hospital 50 named after S.I. Spasokukotskogo	1
+3117/8457	ok	Russia	GKB1	1
+3125/8457	home_failed	Russia	Main Clinical Hospital of the Ministry of Internal Affairs	0
+3150/8457	home_failed	Russia	Murmansk Regional Clinical Hospital named after P.A. Bayandin	0
+3175/8457	home_failed	Russia	Q4145643	0
+3185/8457	ok	Russia	Q4145431	2
+3189/8457	ok	Russia	Q4382887	1
+3196/8457	ok	Russia	Regional Public Health Care Institution "City Hospital No. 5, Barnaul"	1
+3200/8457	no_quote	Russia	Q28948788	0
+3213/8457	ok	Russia	Research Institute for Fundamental and Clinical Immunology	1
+3225/8457	home_failed	Russia	Ulyanovsk Regional Clinical Hospital	0
+3238/8457	ok	Russia	Tula Regional Clinical Hospital	3
+3247/8457	ok	South Africa	Bedford Orthopedic Hospital	1
+3249/8457	ok	South Africa	Chris Hani Baragwanath Hospital	1
+3250/8457	home_failed	South Africa	Fort England Psychiatric Hospital	0
+3275/8457	home_failed	South Africa	Nkqubela Chest Hospital	0
+3287/8457	ok	South Africa	Little Company of Mary Hospital	1
+3300/8457	no_quote	South Korea	Ansan DanWon Hospital	0
+3313/8457	ok	South Korea	Bugok National Hospital	2
+3325/8457	no_quote	South Korea	Chungcheongbuk-do Cheongju Medical Center	0
+3335/8457	ok	South Korea	Daegu Catholic University Chilgok Catholic Hospital	3
+3337/8457	ok	South Korea	Daegu Catholic University Medical Center	3
+3350/8457	home_failed	South Korea	Daehang Hospital	0
+3373/8457	ok	South Korea	Gongju National Hospital	4
+3375/8457	home_failed	South Korea	Chosun University Dental Hospital	0
+3389/8457	ok	South Korea	Incheon Sejong Hospital	1
+3400/8457	no_quote	South Korea	Jeollanam-do Gangjin Medical Center	0
+3425/8457	home_failed	South Korea	Myeongji Chunhye Hospital	0
+3439/8457	ok	South Korea	National Traffic Injury Rehabilitation Hospital	3
+3450/8457	home_failed	South Korea	Q16183877	0
+3460/8457	ok	South Korea	Saint Carollo Hospital	1
+3475/8457	home_failed	South Korea	Leon Wiltse Memorial Hospital	0
+3478/8457	ok	South Korea	Seoul Municipal Chukryeong Mental Hospital	3
+3485/8457	ok	South Korea	Seoul Metropolitan Seobuk Hospital	1
+3490/8457	ok	South Korea	The Catholic University of Korea, Daejeon St. Mary's Hospital	2
+3497/8457	ok	South Korea	The Catholic University of Korea, Incheon St. Mary's Hospital	1
+3500/8457	no_quote	South Korea	Wooridul Hospital	0
+3525/8457	no_quote	Spain	Centro de Lenguas Modernas	0
+3550/8457	no_quote	Spain	Fundación Hospital Provincial de Castellón	0
+3575/8457	no_quote	Spain	Hospital General Universitario Reina Sofía	0
+3600/8457	no_quote	Spain	Hospital Plató	0
+3613/8457	ok	Spain	Hospital Quirónsalud Sagrado Corazón	1
+3619/8457	ok	Spain	Hospital Universitari Dexeus	1
+3621/8457	ok	Spain	Hospital Santiago Apóstol	1
+3625/8457	no_quote	Spain	Hospital Universitari i Politècnic La Fe	0
+3635/8457	ok	Spain	Hospital Universitario Fundación Jiménez Díaz	1
+3640/8457	ok	Spain	Hospital San Juan de la Cruz	7
+3650/8457	home_failed	Spain	Hospital Universitario de Getafe	0
+3658/8457	ok	Spain	Hospital Universitario Virgen del Rocío	8
+3667/8457	ok	Spain	Hospital de El Escorial	1
+3675/8457	no_quote	Spain	Hospital de Hellín	0
+3692/8457	ok	Spain	Hospital de Santiago	1
+3693/8457	ok	Spain	Hospital Valle de los Pedroches	7
+3700/8457	home_failed	Spain	Hospital de Sant Joan Despí Moisès Broggi	0
+3717/8457	ok	Spain	Povisa Hospital	5
+3725/8457	no_quote	Spain	Instituto Oncológico Dr. Rosell	0
+3749/8457	ok	Spain	Q87762057	1
+3750/8457	home_failed	Spain	Q87761477	0
+3751/8457	ok	Spain	Q87761927	1
+3753/8457	ok	Spain	Q87762118	1
+3757/8457	ok	Spain	Q87761912	7
+3758/8457	ok	Spain	Q87762187	2
+3771/8457	ok	Spain	Quirónsalud Palmaplanas Hospital	3
+3775/8457	no_quote	Spain	Q87762116	0
+3783/8457	ok	Spain	Q87762244	1
+3787/8457	ok	Spain	Universitary Hospital Virgen Macarena	2
+3793/8457	ok	Sweden	Helsingborgs lasarett	2
+3795/8457	ok	Sweden	Ersta sjukhus	3
+3798/8457	ok	Sweden	Karlskoga Hospital	2
+3800/8457	home_failed	Sweden	Ljungby hospital	0
+3801/8457	ok	Sweden	Kungälvs sjukhus	2
+3803/8457	ok	Sweden	Lindesbergs lasarett	1
+3812/8457	ok	Sweden	Q10411783	6
+3813/8457	ok	Sweden	Q10444910	1
+3816/8457	ok	Sweden	Höglandssjukhuset	6
+3825/8457	ok	Sweden	Skaraborgs sjukhus Skövde	2
+3831/8457	ok	Sweden	Skellefteå sjukhus	2
+3832/8457	ok	Sweden	Norrland's University Hospital	16
+3833/8457	ok	Sweden	Uppsala University Hospital	1
+3834/8457	ok	Sweden	Ryhov Hospital Jönköping	5
+3839/8457	ok	Sweden	Uddevalla sjukhus	1
+3845/8457	ok	Switzerland	Aarau cantonal Hospital	9
+3846/8457	ok	Switzerland	Clinica Luganese Moncucco	2
+3849/8457	ok	Switzerland	AarReha	4
+3850/8457	no_quote	Switzerland	Fribourg Hospital	0
+3857/8457	ok	Switzerland	Hospital Luzern	4
+3861/8457	ok	Switzerland	Hospital Nidwalden	3
+3865/8457	ok	Switzerland	Hospital Biel	2
+3869/8457	ok	Switzerland	Hospital Meiringen	1
+3872/8457	ok	Switzerland	Hospital de Sierre	1
+3875/8457	no_quote	Switzerland	Hospital Winterthur	0
+3876/8457	ok	Switzerland	Hospital of Visp	1
+3882/8457	ok	Switzerland	Istituto Cardiocentro Ticino	3
+3884/8457	ok	Switzerland	Inselspital	3
+3894/8457	ok	Switzerland	Regional Hospital of Lugano	5
+3897/8457	ok	Switzerland	Solothurner Spitäler AG	2
+3900/8457	home_failed	Taiwan	Chang Hua Hospital	0
+3909/8457	ok	Switzerland	hôpital de Martigny	1
+3911/8457	ok	Switzerland	hôpital de Sion	1
+3918/8457	ok	Taiwan	Hsiao Chung-Cheng Hospital	1
+3925/8457	home_failed	Taiwan	Jianan Mental Hospital	0
+3950/8457	home_failed	Taiwan	Minsheng Hospital	0
+3975/8457	no_quote	Taiwan	Ren'ai Hospital	0
+4000/8457	home_failed	Taiwan	Taipei Veterans General Hospital, Taoyuan Branch	0
+4025/8457	no_quote	Thailand	Bang Khun Thian Geriatric Hospital	0
+4050/8457	home_failed	Thailand	Buddhasothorn Hospital	0
+4052/8457	ok	Thailand	Bumrungrad Hospital	1
+4075/8457	no_quote	Thailand	Mae Fah Luang University Hospital	0
+4100/8457	home_failed	Thailand	Phra Nang Klao Hospital	0
+4125/8457	home_failed	Thailand	Maharat Nakhon Ratchasima Hospital	0
+4150/8457	home_failed	Thailand	Trang Hospital	0
+4162/8457	ok	Turkey	Atatürk University Research Hospital	12
+4165/8457	ok	Turkey	Aydın Adnan Menderes Üniversitesi Uygulama ve Araştırma Hastanesi	14
+4166/8457	ok	Turkey	COMU Hospital	3
+4170/8457	ok	Turkey	Ege University Hospital	12
+4175/8457	home_failed	Thailand	Vachira Phuket Hospital	0
+4176/8457	ok	Turkey	Gazi University Hospital	2
+4200/8457	home_failed	Turkey	Yedikule Teaching Hospital	0
+4215/8457	ok	Turkey	İzmir Bozyaka Training and Research Hospital	14
+4224/8457	ok	Turkey	İzmir Atatürk Training and Research Hospital	20
+4225/8457	home_failed	Ukraine	Q117087686	0
+4250/8457	home_failed	Ukraine	Ternopil Regional Clinical Oncology Center	0
+4253/8457	ok	Turkey	Çakırtepe Hospital	1
+4273/8457	ok	Vietnam	Hospital 199	2
+4275/8457	home_failed	Vietnam	Q133894990	0
+4298/8457	ok	Vietnam	FV Hospital	11
+4300/8457	home_failed		University Clinical Center of Kosovo	0
+4308/8457	ok		Q113687092	1
+4325/8457	home_failed	Australia	Bundaberg Base Hospital	0
+4350/8457	home_failed	Australia	Dubbo Hospital	0
+4353/8457	ok	Australia	Auburn Hospital	1
+4375/8457	home_failed	Australia	Mackay Base Hospital	0
+4377/8457	ok	Australia	Gold Coast University Hospital	1
+4400/8457	home_failed	Australia	Richmond Hospital	0
+4423/8457	ok	Australia	Port Macquarie Base Hospital	2
+4425/8457	ok	Australia	Northern Hospital Epping	3
+4447/8457	ok	Australia	Sydney Private Hospital	3
+4450/8457	home_failed	Australia	Liverpool Hospital	0
+4475/8457	no_quote	Bangladesh	National Center for Control of Rheumatic Fever & Heart Disease	0
+4478/8457	ok	Bangladesh	MH Samorita Hospital & Medical College	4
+4500/8457	no_quote	Belarus	Q118522752	0
+4525/8457	no_quote	Bosnia and Herzegovina	Fra Mihovil Sučić Hospital	0
+4550/8457	no_quote	Bulgaria	Q134892468	0
+4575/8457	home_failed	Cameroon	Q112943269	0
+4580/8457	ok	Cambodia	Children's Surgical Centre	1
+4589/8457	ok	Canada	Abbotsford Regional Hospital and Cancer Centre	1
+4592/8457	ok	Canada	Baycrest	1
+4593/8457	ok	Canada	Almonte General Hospital	2
+4597/8457	ok	Canada	Brandon Regional Health Centre	5
+4600/8457	no_quote	Cameroon	Baptist Hospital Banyo	0
+4615/8457	ok	Canada	Centre hospitalier universitaire de Sherbrooke	1
+4620/8457	ok	Canada	Chilliwack General Hospital	1
+4621/8457	ok	Canada	Enfant‑Jésus RHSJ Hospital	1
+4625/8457	ok	Canada	Grace Hospital	2
+4650/8457	home_failed	Canada	Jewish Rehabilitation Hospital	0
+4653/8457	ok	Canada	Hôpital Notre-Dame	1
+4654/8457	ok	Canada	Hôtel-Dieu de Montréal	1
+4657/8457	ok	Canada	G. F. Strong Centre	4
+4662/8457	ok	Canada	Jim Pattison Outpatient Care and Surgery Centre	1
+4665/8457	ok	Canada	Kelowna General Hospital	4
+4668/8457	ok	Canada	Lakeridge Health Whitby	2
+4669/8457	ok	Canada	Lakeridge Health Oshawa	2
+4670/8457	ok	Canada	Lakeridge Health Bowmanville	2
+4671/8457	ok	Canada	Langley Memorial Hospital	1
+4672/8457	ok	Canada	London Health Sciences Centre	1
+4675/8457	home_failed	Canada	McMaster University Medical Centre	0
+4681/8457	ok	Canada	McGill University Health Centre	13
+4690/8457	ok	Canada	Lions Gate Hospital	4
+4691/8457	ok	Canada	Mission Memorial Hospital	1
+4698/8457	ok	Canada	Peel Memorial Centre for Integrated Health and Wellness	1
+4700/8457	ok	Canada	North York General Hospital	1
+4702/8457	ok	Canada	Perth and Smiths Falls District Hospital	1
+4703/8457	ok	Canada	Montreal Chinese Hospital	1
+4710/8457	ok	Canada	Rimouski Regional Hospital	2
+4711/8457	ok	Canada	Ross Memorial Hospital	2
+4714/8457	ok	Canada	Ridge Meadows Hospital	1
+4725/8457	no_quote	Canada	The Children's Hospital of Winnipeg	0
+4732/8457	ok	Canada	St. Thomas Hospital	1
+4738/8457	ok	Canada	Surrey Memorial Hospital	1
+4739/8457	ok	Canada	University of Montreal Health Centre	1
+4743/8457	ok	Canada	Toronto Grace Health Centre	1
+4750/8457	no_quote	Chad	Q65158447	0
+4751/8457	ok	Canada	WestView Health Centre	1
+4752/8457	ok	Canada	Weeneebayko Area Health Authority	3
+4757/8457	ok	Canada	Thunder Bay Regional Health Sciences Centre	7
+4768/8457	ok	Canada	UBC Hospital	4
+4775/8457	no_quote	Democratic Republic of the Congo	Provincial General Reference Hospital of Bukavu	0
+4796/8457	ok	Ecuador	Hospital Vozandes	4
+4800/8457	no_quote	Estonia	Kadrina Health Centre	0
+4825/8457	no_quote	Germany	Agaplesion Krankenhaus Neu Bethlehem	0
+4826/8457	ok	Germany	Alice-Hospital Darmstadt	2
+4835/8457	ok	Germany	Alexianer St. Josef Hospital Potsdam-Sanssouci	2
+4847/8457	ok	Germany	Asklepios Klinik St. Georg	1
+4849/8457	ok	Germany	Asklepios Klinik Schaufling	8
+4850/8457	no_quote	Germany	Asklepios Klinikum Harburg	0
+4855/8457	ok	Germany	Asklepios Weserbergland-Klinik	1
+4856/8457	ok	Germany	BG Kliniken	3
+4857/8457	ok	Germany	Berufsgenossenschaftliche Kliniken Bergmannstrost Halle (Saale)	3
+4859/8457	ok	Germany	Berufsgenossenschaftliche Unfallklinik Frankfurt am Main	1
+4864/8457	ok	Germany	BDH-Klinik Greifswald	2
+4868/8457	ok	Germany	Bezirksklinikum Mainkofen	4
+4870/8457	ok	Germany	Berufsgenossenschaftliche Unfallklinik Ludwigshafen	2
+4873/8457	ok	Germany	Brandenburgklinik	3
+4875/8457	no_quote	Germany	Charité	0
+4877/8457	ok	Germany	Community health center Grevenbroich St. Elsizabeth	1
+4882/8457	ok	Germany	Carl-von-Basedow-Klinikum	1
+4883/8457	ok	Germany	Chirurgische Klinik	12
+4891/8457	ok	Germany	Diakonie-Klinikum Stuttgart	10
+4896/8457	ok	Germany	Christophsbad Göppingen	3
+4898/8457	ok	Germany	Elisabeth-Krankenhaus Essen	4
+4900/8457	no_quote	Germany	Dr. Lubos Kliniken Bogenhausen	0
+4903/8457	ok	Germany	Elisabeth-Klinik	1
+4904/8457	ok	Germany	Elblandkliniken Radebeul	2
+4910/8457	ok	Germany	Essen University Hospital	2
+4911/8457	ok	Germany	Fachklinik Aukrug	1
+4913/8457	ok	Germany	Erzgebirgsklinikum Annaberg	9
+4916/8457	ok	Germany	Evangelical Center for geriatric medicine	5
+4919/8457	ok	Germany	Evangelisches Krankenhaus Göttingen-Weende	1
+4920/8457	ok	Germany	Evangelisches Krankenhaus Witten	7
+4923/8457	ok	Germany	Florence-Nightingale-Krankenhaus	7
+4925/8457	home_failed	Germany	HELIOS Albert-Schweitzer-Klinik Northeim	0
+4929/8457	ok	Germany	Gemeinschaftsklinikum Mittelrhein	1
+4950/8457	home_failed	Germany	Helios Klinikum Erfurt	0
+4961/8457	ok	Germany	Heinrich Sengelmann Kliniken	2
+4964/8457	ok	Germany	Hospital zum heiligen Geist (Frankfurt am Main)	1
+4965/8457	ok	Germany	Heiligenfeld Kliniken	9
+4967/8457	ok	Germany	Heiligenfeld Klinik Berlin	10
+4972/8457	ok	Germany	International Neuroscience Institute	2
+4973/8457	ok	Germany	Herz-Jesu-Krankenhaus Münster-Hiltrup	4
+4974/8457	ok	Germany	Isar Amper Clinic, Munich-East	11
+4975/8457	no_quote	Germany	Johanna Etienne Hospital	0
+4982/8457	ok	Germany	Israelitisches Krankenhaus	6
+4983/8457	ok	Germany	Kamillushaus	1
+4987/8457	ok	Germany	Kaiserswerther Diakonie	6
+4988/8457	ok	Germany	Herz-Jesu hospital	9
+4991/8457	ok	Germany	Katholisches Krankenhaus Erfurt	2
+4994/8457	ok	Germany	Klinik Augustinum München	3
+4995/8457	ok	Germany	Klinik Bavaria Kreischa	18
+4996/8457	ok	Germany	Kemperhof Koblenz	1
+4998/8457	ok	Germany	Klinik Nette-Gut für Forensische Psychiatrie	2
+4999/8457	ok	Germany	Klinik Hohe Warte	4
+5000/8457	ok	Germany	Katholisches Klinikum Mainz	4
+5003/8457	ok	Germany	Klinik St. Marienstift Magdeburg	1
+5008/8457	ok	Germany	Klinik Langenfeld	6
+5014/8457	ok	Germany	Klinikum	3
+5016/8457	ok	Germany	Klinik für Frauenheilkunde und Geburtshilfe	5
+5017/8457	ok	Germany	Klinikum Aachen	5
+5021/8457	ok	Germany	Klinikum Bielefeld	12
+5022/8457	ok	Germany	Klinikum Erding	3
+5024/8457	ok	Germany	Klinikum Chemnitz	5
+5025/8457	no_quote	Germany	Klinikum Neuperlach	0
+5026/8457	ok	Germany	Klinikum Leverkusen	3
+5028/8457	ok	Germany	Klinikum Lüneburg	4
+5029/8457	ok	Germany	Klinikum Neumarkt in der Oberpfalz	6
+5030/8457	ok	Germany	Klinikum Itzehoe	1
+5031/8457	ok	Germany	Klinikum Magdeburg	5
+5035/8457	ok	Germany	Klinikum Oldenburg	1
+5040/8457	ok	Germany	Klinikum Peine	5
+5045/8457	ok	Germany	Klinikum Nordschwarzwald	12
+5047/8457	ok	Germany	Klinikum Wilhelmshaven	1
+5050/8457	home_failed	Germany	Klinikum Karlsburg	0
+5052/8457	ok	Germany	Klinikum der Stadt Ludwigshafen am Rhein	12
+5054/8457	ok	Germany	Krankenhaus Plettenberg	1
+5056/8457	ok	Germany	Krankenhaus Buchholz	2
+5058/8457	ok	Germany	Krankenhaus Hedwigshöhe	3
+5062/8457	ok	Germany	Krankenhaus Neu-Mariahilf	1
+5063/8457	ok	Germany	Kreisklinik Hofgeismar	1
+5064/8457	ok	Germany	Krankenhaus Reinbek	7
+5065/8457	ok	Germany	Klinikum Wolfsburg	3
+5070/8457	ok	Germany	LWL-Klinik Dortmund -Elisabeth-Klinik-	1
+5071/8457	ok	Germany	Krankenhaus Tauberbischofsheim	2
+5073/8457	ok	Germany	Lukaskrankenhaus Neuss	6
+5074/8457	ok	Germany	LVR-Klinik Bedburg-Hau	4
+5075/8457	ok	Germany	LVR-Klinik Düren	4
+5077/8457	ok	Germany	Malteser Krankenhaus St. Franziskus-Hospital	7
+5078/8457	ok	Germany	Malteser Waldkrankenhaus Erlangen	3
+5082/8457	ok	Germany	LWL-Klinikum Gütersloh	4
+5085/8457	ok	Germany	Marienhospital Stuttgart	16
+5086/8457	ok	Germany	Mannheim University Hospital	1
+5087/8457	ok	Germany	Martin-Luther-Hospital	1
+5088/8457	ok	Germany	Marienhospital Witten	3
+5090/8457	ok	Germany	LWL-Universitätsklinikum Bochum der Ruhr-Universität Bochum	4
+5093/8457	ok	Germany	Marienkrankenhaus Ludwigshafen	7
+5100/8457	no_quote	Germany	Orthopaedic University Hospital Friedrichsheim	0
+5106/8457	ok	Germany	Lungenklinik Köln-Merheim	1
+5112/8457	ok	Germany	Oberlin hospital	1
+5115/8457	ok	Germany	Psychiatrische Klinik Uelzen	1
+5116/8457	ok	Germany	Paulinen Krankenhaus	5
+5124/8457	ok	Germany	Psychiatrisches Zentrum Nordbaden	1
+5125/8457	no_quote	Germany	Q116446129	0
+5126/8457	ok	Germany	Psychiatrische Klinik Lüneburg	5
+5130/8457	ok	Germany	Q126192871	1
+5137/8457	ok	Germany	Q126483667	5
+5138/8457	ok	Germany	Q131406719	1
+5145/8457	ok	Germany	Q131406574	2
+5146/8457	ok	Germany	Q131747250	3
+5150/8457	no_quote	Germany	Q132853147	0
+5152/8457	ok	Germany	Q132680396	3
+5154/8457	ok	Germany	Q1352214	2
+5156/8457	ok	Germany	Q134463347	3
+5157/8457	ok	Germany	Q1359970	5
+5166/8457	ok	Germany	Q1271413	6
+5168/8457	ok	Germany	Q1381280	10
+5172/8457	ok	Germany	Q137647127	6
+5175/8457	no_quote	Germany	Q140367775	0
+5181/8457	ok	Germany	Q141604692	1
+5182/8457	ok	Germany	Q15110167	2
+5183/8457	ok	Germany	Q140757234	5
+5184/8457	ok	Germany	Q140757255	5
+5186/8457	ok	Germany	Q1391393	4
+5190/8457	ok	Germany	Q15117106	2
+5193/8457	ok	Germany	Q15130717	4
+5199/8457	ok	Germany	Q15117625	9
+5200/8457	no_quote	Germany	Q1774664	0
+5201/8457	ok	Germany	Q1774628	1
+5208/8457	ok	Germany	Q15507848	2
+5212/8457	ok	Germany	Q1736453	1
+5213/8457	ok	Germany	Q197110	1
+5215/8457	ok	Germany	Q1774661	7
+5225/8457	home_failed	Germany	Q45060250	0
+5227/8457	ok	Germany	Q41762262	3
+5228/8457	ok	Germany	Q1798470	1
+5229/8457	ok	Germany	Q30264419	1
+5234/8457	ok	Germany	Q27479421	2
+5236/8457	ok	Germany	Q30033213	2
+5238/8457	ok	Germany	Q60540281	1
+5239/8457	ok	Germany	Q58038821	2
+5240/8457	ok	Germany	Q854261	2
+5243/8457	ok	Germany	Q765362	1
+5244/8457	ok	Germany	Q28801074	8
+5245/8457	ok	Germany	Q831329	3
+5246/8457	ok	Germany	Q91452965	3
+5250/8457	ok	Germany	Q84495045	4
+5252/8457	ok	Germany	SRH Klinikum Karlsbad-Langensteinbach	1
+5253/8457	ok	Germany	RKU Ulm	3
+5255/8457	ok	Germany	Rotkreuzklinikum München	4
+5258/8457	ok	Germany	Sana Clinic Nuremberg	1
+5261/8457	ok	Germany	Rostock Medical Faculty	3
+5266/8457	ok	Germany	St. Anna Hospital	1
+5267/8457	ok	Germany	Saarland University Medical Center	3
+5271/8457	ok	Germany	St. Franziskus-Hospital Köln	1
+5275/8457	ok	Germany	St. Hedwig Kliniken Berlin	3
+5279/8457	ok	Germany	St. Elisabeth-Krankenhaus Volkmarsen	1
+5280/8457	ok	Germany	St. Hedwig hospital	1
+5282/8457	ok	Germany	St. Elisabeth-Krankenhaus Lahnstein	2
+5288/8457	ok	Germany	St. Josefs-Hospital Wiesbaden	3
+5289/8457	ok	Germany	St. Vincenz Hospital Limburg	2
+5294/8457	ok	Germany	St. Joseph-Stift	7
+5296/8457	ok	Germany	St.-Josef-Stift Sendenhorst	5
+5297/8457	ok	Germany	St. Vinzenz-Krankenhaus Hanau	15
+5300/8457	home_failed	Germany	Thüringen-Kliniken „Georgius Agricola“	0
+5302/8457	ok	Germany	University Clinic for Nephrology and Hypertension, Diabetology and Endocrinology	1
+5303/8457	ok	Germany	Unfallkrankenhaus Berlin	2
+5305/8457	ok	Germany	St. Marien-Hospital Düren	1
+5306/8457	ok	Germany	St.-Barbara-Klinik	5
+5307/8457	ok	Germany	University Hospital Dresden	6
+5309/8457	ok	Germany	Tübingen University Hospital	6
+5313/8457	ok	Germany	University Hospital Muenster	2
+5316/8457	ok	Germany	University Hospital Heidelberg	12
+5319/8457	ok	Germany	University Hospital Ulm	3
+5321/8457	ok	Germany	University Hospital in Halle	4
+5322/8457	ok	Germany	University Hospital Würzburg	1
+5325/8457	home_failed	Germany	University Hospital Erlangen	0
+5326/8457	ok	Germany	Universitätsklinik Marien Hospital Herne	1
+5328/8457	ok	Germany	University and Rehabilitation Clinics Ulm	3
+5334/8457	ok	Germany	Universitäts Frauenklinik	6
+5335/8457	ok	Germany	Universitätsklinikum Heidelberg Department Orthopädie Unfallchirurgie und Paraplegiologie	12
+5338/8457	ok	Germany	University hospital Giessen und Marburg	1
+5339/8457	ok	Germany	Universitätsmedizin Göttingen	5
+5348/8457	ok	Germany	Vulpius Klinik	2
+5350/8457	no_quote	Ghana	Asafo-Agyei Hospital	0
+5353/8457	ok	Germany	Zentrum für Psychiatrie Winnenden	2
+5354/8457	ok	Germany	Zentralklinik Bad Berka	1
+5356/8457	ok	Germany	medbo district hospital Regensburg	6
+5357/8457	ok	Germany	Ökumenisches Hainich-Klinikum Mühlhausen	3
+5375/8457	no_quote	Ghana	Our Lady of Grace Hospital	0
+5400/8457	home_failed	Guernsey	Mignot Memorial Hospital	0
+5425/8457	no_quote	Iran	Imam Reza Hospital	0
+5450/8457	home_failed	Iran	Valiasr Hospital	0
+5475/8457	no_quote	Israel	Geha Mental Health Center	0
+5500/8457	no_quote	Israel	Herzog Hospital	0
+5511/8457	ok	Israel	Q16608787	1
+5525/8457	no_quote	Japan	Agano City Hospital	0
+5543/8457	ok	Japan	Asahi municipal hospital	1
+5549/8457	ok	Japan	Aiiku Hospital	2
+5550/8457	ok	Japan	Aizawa Hospital	3
+5554/8457	ok	Japan	Asahikawa Medical University Hospital	6
+5555/8457	ok	Japan	Asakayama General Hospital	4
+5558/8457	ok	Japan	Chihaya Hospital	1
+5561/8457	ok	Japan	Dohgo Spa Hospital	2
+5564/8457	ok	Japan	Esashi Hospital	1
+5569/8457	ok	Japan	Dongo Hospital	1
+5572/8457	ok	Jamaica	Heart Institute of the Caribbean	1
+5575/8457	home_failed	Japan	Fukui-ken Saiseikai Hospital	0
+5586/8457	ok	Japan	Fukuoka Sannō Hospital	1
+5593/8457	ok	Japan	Gifu Seiryu Hospital	1
+5594/8457	ok	Japan	Gunma Prefectural Psychiatric Medical Center	1
+5595/8457	ok	Japan	Gihoku Kousei Hospital	2
+5600/8457	no_quote	Japan	Hakodate Goryoukaku Hospital	0
+5605/8457	ok	Japan	Hakuhokai Osaka Central Hospital	1
+5616/8457	ok	Japan	Hayashi Michitomo Psychiatric Neurology Hospital	1
+5619/8457	ok	Japan	Hikawa Seikyo Hospital	1
+5625/8457	no_quote	Japan	Heisei Memorial Hospital	0
+5626/8457	ok	Japan	Hirosaki General Medical Center	2
+5635/8457	ok	Japan	Hiroshima University Hospital	1
+5640/8457	ok	Japan	Hokkaido University Hospital	1
+5648/8457	ok	Japan	IMSUT Hospital	3
+5650/8457	home_failed	Japan	Ise Municipal General Hospital	0
+5659/8457	ok	Japan	Itami City Hospital	1
+5660/8457	ok	Japan	Iwate Prefectural Ichinohe Hospital	1
+5661/8457	ok	Japan	Iwaki Kyoritsu General Hospital	17
+5675/8457	ok	Japan	JCHO Kani Tohno Hospital	2
+5678/8457	ok	Japan	Japanese Red Cross Kobe Hospital	1
+5680/8457	ok	Japan	Japanese Red Cross Gifu Hospital	3
+5682/8457	ok	Japan	Japanese Red Cross Asahikawa Hospital	1
+5686/8457	ok	Japan	Japan Community Healthcare Organization Osaka Hospital	1
+5700/8457	no_quote	Japan	Jyuzen General Hospital	0
+5704/8457	ok	Japan	Kameda Daiichi Hospital	1
+5706/8457	ok	Japan	Kaizuka Hospital	1
+5707/8457	ok	Japan	Kaminoyama Hospital	1
+5712/8457	ok	Japan	Kamitomachi Hospital	4
+5717/8457	ok	Japan	Kanetsu Hospital	1
+5725/8457	no_quote	Japan	Kawasaki Saiwai Hospital	0
+5733/8457	ok	Japan	Kinan Hospital	1
+5734/8457	ok	Japan	Himeji Red Cross Hospital	4
+5749/8457	ok	Japan	Kokuho Nokami Kousei Sougou Hospital	1
+5750/8457	no_quote	Japan	Konan Kosei Hospital	0
+5751/8457	ok	Japan	Kouseiren Takaoka Hospital	1
+5754/8457	ok	Japan	Kudanzaka Hospital	1
+5758/8457	ok	Japan	Kurashiki Sweet Hospital	2
+5759/8457	ok	Japan	Kumamoto Red Cross Hospital	2
+5768/8457	ok	Japan	Kyoritsu Hospital	1
+5769/8457	ok	Japan	Kuwana City Medical Center	1
+5770/8457	ok	Japan	Kyoto Kujo Hospital	2
+5771/8457	ok	Japan	Kyorin University Hospital	3
+5775/8457	no_quote	Japan	Kuwana Hospital	0
+5779/8457	ok	Japan	Maebashi Kyouritsu Hospital	1
+5782/8457	ok	Japan	Matsuyama Daiichi Hospital	1
+5783/8457	ok	Japan	Megumino Hospital	1
+5790/8457	ok	Japan	Mikawa Hospital	1
+5800/8457	ok	Japan	Miyamoto Hospital	2
+5803/8457	ok	Japan	Miyazaki Prefectural Nobeoka Hospital	1
+5804/8457	ok	Japan	Miyanomori Memorial Hospital	1
+5806/8457	ok	Japan	Mizushima Kyodo Hospital	1
+5807/8457	ok	Japan	Miyoshi Municipal Hospital	2
+5812/8457	ok	Japan	Muroran City General Hospital	1
+5813/8457	ok	Japan	Musashino RedCross Hospital	2
+5819/8457	ok	Japan	Nagashima Hospital	1
+5820/8457	ok	Japan	Nagasaki University Hospital	3
+5825/8457	home_failed	Japan	Nagoya City West Medical Center	0
+5826/8457	ok	Japan	Nagaoka Chuo General hospital	1
+5829/8457	ok	Japan	Nagoya Memorial Hospital	1
+5837/8457	ok	Japan	Nara Kasuga Hospital	1
+5846/8457	ok	Japan	National Hospital Organization Iwaki National Hospital	1
+5850/8457	home_failed	Japan	National Hospital Organization Kyushu Cancer Center	0
+5856/8457	ok	Japan	National Hospital Organization Takasaki General Medical Center	3
+5863/8457	ok	Japan	Niigata Medical Center	1
+5865/8457	ok	Japan	Nihon University Itabashi Hospital	3
+5875/8457	home_failed	Japan	Nishi Eye Hospital	0
+5894/8457	ok	Japan	Nissay Hospital	1
+5899/8457	ok	Japan	Ogori Daiichi General Hospital	2
+5900/8457	home_failed	Japan	Okayama Central Hospital	0
+5901/8457	ok	Japan	Oita Kensei Hospital	3
+5922/8457	ok	Japan	Omura Municipal Hospital	1
+5925/8457	no_quote	Japan	Osaka Habikino Medical Center	0
+5926/8457	ok	Japan	Osaka Keisatsu Hospital	2
+5931/8457	ok	Japan	Osaka Women's and Children's Hospital	1
+5946/8457	ok	Japan	Public Tomioka General Hospital	2
+5950/8457	home_failed	Japan	Q113015143	0
+5958/8457	ok	Japan	Osaka Orthopedic Hospital	3
+5961/8457	ok	Japan	Q131731035	4
+5974/8457	ok	Japan	Q30924512	1
+5975/8457	ok	Japan	Q138565115	1
+5993/8457	ok	Japan	Q97178819	2
+5995/8457	ok	Japan	Q97191710	1
+6000/8457	no_quote	Japan	Saiseikai Chuwa Hospital	0
+6011/8457	ok	Japan	Saiseikai Yokohama Eastern Hospital	6
+6013/8457	ok	Japan	Saiseikai Yahata General Hospital	2
+6017/8457	ok	Japan	Sakakibara Onsen hospital	2
+6025/8457	no_quote	Japan	Sapporo Shiroishi Memorial Hospital	0
+6037/8457	ok	Japan	Seiwa Hospital	1
+6050/8457	no_quote	Japan	Shirai Hospital	0
+6051/8457	ok	Japan	Shinrakuen Hospital	2
+6054/8457	ok	Japan	Shobara Redcross Hospital	1
+6075/8457	no_quote	Japan	Tamashima Hospital	0
+6076/8457	ok	Japan	Tamano City Hospital	1
+6078/8457	ok	Japan	Tamano Hospital	1
+6091/8457	ok	Japan	Toho University Ohashi Medical Center	1
+6092/8457	ok	Japan	The University of Tokyo Hospital	8
+6100/8457	home_failed	Japan	Tokyo Bay Rehabilitation Hospital	0
+6104/8457	ok	Japan	Tohoku University Hospital	3
+6117/8457	ok	Japan	Tokyo Metropolitan Police Hospital	1
+6121/8457	ok	Japan	Tokyu Hospital	2
+6125/8457	no_quote	Japan	Toukatsu Hospital	0
+6126/8457	ok	Japan	Tottori University Hospital	14
+6130/8457	ok	Japan	Toyota Regional Medical Center	1
+6132/8457	ok	Japan	Toyama Prefectural Central Hospital	1
+6134/8457	ok	Japan	Tsuchiya General Hospital	1
+6136/8457	ok	Japan	Tsukushino Hospital	1
+6147/8457	ok	Japan	Wakayama Coop Hospital	1
+6149/8457	ok	Japan	Yabuki Hospital	3
+6150/8457	no_quote	Japan	Utsunomiya Hospital	0
+6151/8457	ok	Japan	Uwajima Tokushukai Hospital	1
+6159/8457	ok	Japan	Yamamoto Hospital	3
+6163/8457	ok	Japan	Yamashita Thyroid Hospital	1
+6168/8457	ok	Japan	Urakawa Red Cross Hospital	1
+6172/8457	ok	Japan	Yokohama City University Hospital	3
+6175/8457	no_quote	Japan	Yokohama Chuo Hospital	0
+6176/8457	ok	Japan	Yokohama City University Medical Center	9
+6177/8457	ok	Japan	Yokohama City Minato Red Cross Hospital	2
+6192/8457	ok	Jordan	Q35544435	2
+6200/8457	home_failed	Kenya	Aga Khan Hospital, Mombasa	0
+6225/8457	ok	Kenya	MP Shah Hospital	10
+6250/8457	no_quote	Lebanon	Saint George Hospital University Medical Center	0
+6251/8457	ok	Lebanon	Mount Lebanon Hospital	3
+6259/8457	ok	Lebanon	Hôtel-Dieu de France	2
+6273/8457	ok	Luxembourg	Grand Duchess Charlotte Maternity Hospital	2
+6275/8457	no_quote	Lithuania	S. Kudirka District Hospital Alytus	0
+6296/8457	ok	Monaco	The Princess Grace Hospital Centre	1
+6299/8457	ok	Malta	St James Capua Hospital	1
+6300/8457	no_quote	Mongolia	Bayan-Ölgii Province General Hospital	0
+6325/8457	no_quote	Morocco	Ibn Sina hospital center	0
+6344/8457	ok	New Zealand	Burwood Hospital	2
+6346/8457	ok	New Zealand	Auckland City Hospital	2
+6347/8457	ok	New Zealand	Palmerston North Hospital	2
+6348/8457	ok	New Zealand	Greenlane Clinical Centre	2
+6349/8457	ok	New Zealand	North Shore Hospital	3
+6350/8457	ok	New Zealand	Rotorua Hospital	2
+6361/8457	ok	New Zealand	Whanganui Hospital	2
+6375/8457	home_failed	Pakistan	Lady Reading Hospital	0
+6400/8457	ok	Pakistan	The Modern Hospital	7
+6401/8457	ok	Pakistan	The Modern Hospital Gharo	6
+6404/8457	ok	Pakistan	The Modern Hospital Islamkot	6
+6405/8457	ok	Pakistan	The Modern Hospital Hyderabad	6
+6406/8457	ok	Pakistan	The Modern Hospital Mirpurkhas	6
+6407/8457	ok	Pakistan	The Modern Hospital Mithi	6
+6408/8457	ok	Pakistan	The Modern Hospital Sukkur	6
+6410/8457	ok	Pakistan	The Modern Hospital Trauma Centre DHA City	6
+6425/8457	home_failed	Palestine	Al Watani Government Hospital	0
+6431/8457	ok	Qatar	The Pearl International Hospital	1
+6444/8457	ok	Rwanda	Kinazi hospital	1
+6450/8457	no_quote	Qatar	Sidra Medical and Research Center	0
+6454/8457	ok	Rwanda	Muhororo Hospital	2
+6462/8457	ok	Saudi Arabia	International Medical Center	2
+6467/8457	ok	Rwanda	Ruhango Hospital	1
+6471/8457	ok	Rwanda	Rwamagana Hospital	1
+6475/8457	home_failed	Saudi Arabia	Q28714527	0
+6500/8457	home_failed	Sierra Leone	St John of God Hospital Sierra Leone	0
+6513/8457	ok	Singapore	Assisi Hospice	5
+6519/8457	ok	Singapore	National University Hospital	2
+6525/8457	no_quote	Singapore	Singapore National Eye Centre	0
+6543/8457	ok	Slovenia	University Clinic of Pulmonary and Allergic Diseases Golnik	1
+6550/8457	no_quote	Sri Lanka	Colombo North Teaching Hospital	0
+6575/8457	home_failed	Tanzania	Aga Khan Hospital	0
+6578/8457	ok	Suriname	Sint Vincentius Hospital	2
+6579/8457	ok	Suriname	Saint Vincent hospital	2
+6582/8457	ok	Tanzania	Haydom Lutheran Hospital	1
+6600/8457	home_failed	Uganda	Kagando Hospital	0
+6601/8457	ok	Uganda	Galilee Community General Jewish Hospital of Uganda	1
+6619/8457	ok	Uganda	St. Daniel Comboni Hospital Kyamuhunga	1
+6625/8457	no_quote	United Arab Emirates	Mafraq Hospital	0
+6638/8457	ok	United Kingdom	Alder Hey Children's Hospital	2
+6642/8457	ok	United Kingdom	Addenbrooke's Hospital	10
+6646/8457	ok	United Kingdom	Alnwick Infirmary	1
+6650/8457	no_quote	United Kingdom	Ashford Hospital	0
+6657/8457	ok	United Kingdom	Alston Community Hospital	1
+6662/8457	ok	United Kingdom	Altrincham Hospital	1
+6663/8457	ok	United Kingdom	Basildon University Hospital	3
+6675/8457	ok	United Kingdom	Berwick Infirmary	1
+6676/8457	ok	United Kingdom	Bedford Hospital	1
+6679/8457	ok	United Kingdom	Braintree Community Hospital	2
+6691/8457	ok	United Kingdom	Broomfield Hospital	3
+6693/8457	ok	United Kingdom	Bristol Eye Hospital	6
+6700/8457	ok	United Kingdom	Castle Craig Hospital	1
+6715/8457	ok	United Kingdom	Caterham Dene Hospital	3
+6721/8457	ok	United Kingdom	Dunston Hill Hospital	3
+6725/8457	home_failed	United Kingdom	Edington Cottage Hospital	0
+6730/8457	ok	United Kingdom	Epsom General Hospital	6
+6750/8457	ok	United Kingdom	Glenfield Hospital	3
+6768/8457	ok	United Kingdom	Glangwili General Hospital	1
+6775/8457	home_failed	United Kingdom	Inverurie Hospital	0
+6796/8457	ok	United Kingdom	Leicester Royal Infirmary	11
+6800/8457	home_failed	United Kingdom	Heatherwood Hospital	0
+6802/8457	ok	United Kingdom	Lincoln County Hospital	4
+6808/8457	ok	United Kingdom	King's College Hospital	8
+6825/8457	ok	United Kingdom	Manchester Royal Eye Hospital	2
+6826/8457	ok	United Kingdom	Manchester Royal Infirmary	1
+6850/8457	home_failed	United Kingdom	Ottery St Mary Hospital	0
+6856/8457	ok	United Kingdom	Norfolk and Norwich University Hospital	1
+6858/8457	ok	United Kingdom	Murray Royal Hospital	1
+6861/8457	ok	United Kingdom	Q6254080	4
+6875/8457	home_failed	United Kingdom	Seaton Hospital	0
+6896/8457	ok	United Kingdom	South Bristol Community Hospital	6
+6899/8457	ok	United Kingdom	Saint Mary's Hospital	2
+6900/8457	home_failed	United Kingdom	St James's University Hospital	0
+6907/8457	ok	United Kingdom	Royal Bolton Hospital	5
+6909/8457	ok	United Kingdom	St Albans City Hospital	5
+6910/8457	ok	United Kingdom	St Helier Hospital	8
+6925/8457	ok	United Kingdom	St Helens Hospital	8
+6930/8457	ok	United Kingdom	St. Mark's Hospital	2
+6950/8457	home_failed	United Kingdom	University Hospital Ayr	0
+6959/8457	ok	United Kingdom	University of Bristol Dental Hospital	6
+6960/8457	ok	United Kingdom	Tameside General Hospital	1
+6975/8457	home_failed	United States	Adolescent Health Clinic	0
+6977/8457	ok	United Kingdom	University Hospital of Wales	15
+6983/8457	ok	United States	Adventist Health Castle	1
+6993/8457	ok	United States	Adventist Health Howard Memorial Hospital	1
+7000/8457	home_failed	United States	Albert B. Chandler Hospital	0
+7005/8457	ok	United States	Angeles Clinic Foundation	1
+7007/8457	ok	United States	Angeles Clinic and Research Institute	1
+7025/8457	home_failed	United States	Ascension St. Vincent Randolph	0
+7050/8457	home_failed	United States	Bamberg County Hospital	0
+7059/8457	ok	United States	Austin Regional Clinic	1
+7075/8457	no_quote	United States	Aultman Hospital	0
+7083/8457	ok	United States	BasePoint Academy	3
+7088/8457	ok	United States	Bay Area Medical Center	3
+7092/8457	ok	United States	Bayfront Medical Center	1
+7097/8457	ok	United States	Baylor Scott & White Medical Center – Brenham	1
+7100/8457	home_failed	United States	Baptist Memorial Hospital-Memphis	0
+7105/8457	ok	United States	Baylor Scott & White Medical Center – Lake Pointe	1
+7125/8457	home_failed	United States	Bloomington Meadows Hospital	0
+7134/8457	ok	United States	Blythedale Children's Hospital	1
+7135/8457	ok	United States	Blanchard Valley Health System	1
+7136/8457	ok	United States	Blank Children's Hospital	2
+7150/8457	home_failed	United States	Brentwood Meadows	0
+7168/8457	ok	United States	Boone Hospital Center	2
+7175/8457	no_quote	United States	Butterworth Hospital	0
+7183/8457	ok	United States	Cabell Huntington Hospital	3
+7185/8457	ok	United States	Brigham and Women's Hospital	1
+7200/8457	home_failed	United States	Bravera Health Seven Rivers Hospital	0
+7225/8457	home_failed	United States	Centro Médico Episcopal San Lucas	0
+7250/8457	home_failed	United States	Claxton-Hepburn Medical Center	0
+7258/8457	ok	United States	Clinical Alliance for Research and Education-Infectious Diseases	1
+7260/8457	ok	United States	Children's Hospital of Illinois	1
+7267/8457	ok	United States	Columbus Regional Health	5
+7272/8457	ok	United States	Columbia University Irving Medical Center	2
+7275/8457	home_failed	United States	Community Howard Specialty Hospital	0
+7289/8457	ok	United States	Copley Hospital	17
+7300/8457	home_failed	United States	Daniel Drake Center	0
+7307/8457	ok	United States	Dana–Farber Cancer Institute	1
+7308/8457	ok	United States	Decatur County Memorial Hospital	1
+7317/8457	ok	United States	Denver Health Medical Center	1
+7325/8457	no_quote	United States	Douglas Gardens Hospital	0
+7327/8457	ok	United States	Dynamed Clinical Research	1
+7337/8457	ok	United States	Duke University Hospital	12
+7350/8457	home_failed	United States	Fairbanks	0
+7352/8457	ok	United States	Emory Rehabilitation Hospital	11
+7353/8457	ok	United States	Emory Johns Creek Hospital	11
+7354/8457	ok	United States	Evanston Regional Hospital	1
+7373/8457	ok	United States	Finley Hospital	2
+7375/8457	no_quote	United States	Franciscan Hammond Clinic	0
+7380/8457	ok	United States	Franciscan Health Crown Point	1
+7400/8457	no_quote	United States	Foothill Family Clinic	0
+7425/8457	home_failed	United States	Great River Medical Center	0
+7443/8457	ok	United States	Griffin Hospital	3
+7450/8457	home_failed	United States	Harborview Medical Center	0
+7475/8457	no_quote	United States	Helen Newberry Joy Hospital	0
+7493/8457	ok	United States	Henry Ford Hospital	1
+7494/8457	ok	United States	Henry Ford Macomb Hospital	12
+7500/8457	ok	United States	Holy Cross Hospital	6
+7501/8457	ok	United States	Hillside Hospital	11
+7503/8457	ok	United States	HonorHealth Deer Valley Medical Center	7
+7506/8457	ok	United States	HonorHealth Scottsdale Osborn Medical Center	7
+7511/8457	ok	United States	HonorHealth Tempe Medical Center	7
+7519/8457	ok	United States	Hospital for Special Surgery	1
+7525/8457	home_failed	United States	Hutzel Women's Hospital	0
+7526/8457	ok	United States	Hudson Valley Hospital	17
+7535/8457	ok	United States	Houston Methodist Hospital	1
+7540/8457	ok	United States	Huntsman Cancer Institute	3
+7550/8457	home_failed	United States	Indiana University Health Arnett Hospital	0
+7572/8457	ok	United States	Inova Fairfax Hospital	3
+7573/8457	ok	United States	Inspira Medical Center Woodbury	13
+7575/8457	no_quote	United States	Jefferson Frankford Hospital	0
+7594/8457	ok	United States	Kaiser Permanente Hospital	1
+7600/8457	home_failed	United States	Kansas City CARE Clinic	0
+7604/8457	ok	United States	Kaiser San Jose Medical Center	1
+7605/8457	ok	United States	Kaiser Sunnyside Medical Center	1
+7608/8457	ok	United States	Johnson Memorial Hospital	1
+7625/8457	home_failed	United States	Labette Health	0
+7640/8457	ok	United States	Lakeland Community Hospital	1
+7642/8457	ok	United States	Lahey Clinic	1
+7650/8457	home_failed	United States	Lenoir Memorial Hospital	0
+7653/8457	ok	United States	Kuakini Medical Center	17
+7661/8457	ok	United States	Le Bonheur Children's Hospital	4
+7667/8457	ok	United States	Lexington Medical Center	1
+7675/8457	home_failed	United States	Lowell General Hospital	0
+7679/8457	ok	United States	Lower Manhattan Hospital	17
+7684/8457	ok	United States	Lourdes Hospital	1
+7693/8457	ok	United States	Madison County Memorial Hospital	3
+7700/8457	home_failed	United States	Manchester Memorial Hospital	0
+7704/8457	ok	United States	MUSC Medical Center	5
+7705/8457	ok	United States	Maine Medical Center	1
+7719/8457	ok	United States	Marquette General Hospital	1
+7725/8457	home_failed	United States	Mayo Clinic Hospital — Rochester	0
+7750/8457	home_failed	United States	Memorial Hospital and Health Care Center	0
+7751/8457	ok	United States	MedStar Georgetown University Hospital	16
+7775/8457	no_quote	United States	Mercy Hospital	0
+7782/8457	ok	United States	Mercy Hospital	3
+7800/8457	home_failed	United States	MidMichigan Medical Center-Midland	0
+7801/8457	ok	United States	Mercy Medical Center (Baltimore, Maryland)	4
+7804/8457	ok	United States	Meriter Hospital	2
+7814/8457	ok	United States	Metropolitan Hospital Center	2
+7823/8457	ok	United States	Mid-Valley Hospital	1
+7825/8457	home_failed	United States	Montefiore New Rochelle Hospital	0
+7831/8457	ok	United States	Mission Hospital	5
+7833/8457	ok	United States	Morgan Stanley Children's Hospital	18
+7850/8457	no_quote	United States	Mount Vernon Clinical Research	0
+7875/8457	no_quote	United States	Neurological Institute of New York	0
+7880/8457	ok	United States	NewYork–Presbyterian Hospital	17
+7888/8457	ok	United States	North Central Bronx Hospital	2
+7893/8457	ok	United States	NorthBay Medical Center	2
+7900/8457	home_failed	United States	Novant Health Brunswick Medical Center	0
+7902/8457	ok	United States	Norton Clark Hospital	1
+7909/8457	ok	United States	Oklahoma Heart Hospital	2
+7913/8457	ok	United States	Northeastern Vermont Regional Hospital	1
+7914/8457	ok	United States	Nyack Hospital	14
+7925/8457	no_quote	United States	Oregon Clinic	0
+7928/8457	ok	United States	Palmetto General Hospital	10
+7946/8457	ok	United States	Perry County Memorial Hospital	1
+7950/8457	home_failed	United States	Piedmont Athens Regional	0
+7975/8457	no_quote	United States	Putnam County Hospital	0
+7979/8457	ok	United States	Providence Medford Medical Center	3
+7989/8457	ok	United States	River Bend Hospital	2
+8000/8457	home_failed	United States	Rockford Memorial Hospital	0
+8007/8457	ok	United States	Rock Creek Manor Nursing Center	1
+8025/8457	home_failed	United States	Saint Luke's South Hospital	0
+8030/8457	ok	United States	Rush Children's Hospital	15
+8033/8457	ok	United States	Rush University Medical Center	15
+8050/8457	home_failed	United States	Sentara CarePlex Hospital	0
+8060/8457	ok	United States	Scripps Clinic	7
+8062/8457	ok	United States	Scripps Green Hospital	8
+8073/8457	ok	United States	Sewickley Valley Hospital	1
+8075/8457	no_quote	United States	Shriners Hospital for Children	0
+8076/8457	ok	United States	Scottish Rite for Children	3
+8100/8457	home_failed	United States	Skagit Valley Hospital	0
+8110/8457	ok	United States	Silver Hill Hospital	2
+8114/8457	ok	United States	Simi Valley Hospital	1
+8115/8457	ok	United States	Sidney and Lois Eskenazi Hospital	8
+8125/8457	home_failed	United States	Southern Hills Hospital & Medical Center	0
+8127/8457	ok	United States	South Pointe Hospital	2
+8128/8457	ok	United States	South Central Regional Medical Center	3
+8150/8457	home_failed	United States	St. Elizabeth East	0
+8156/8457	ok	United States	Spaulding Rehabilitation Hospital	1
+8169/8457	ok	United States	St. Joseph Hospital	7
+8174/8457	ok	United States	St. Joseph Hospital	5
+8175/8457	home_failed	United States	St. Joseph's Children's Hospital	0
+8196/8457	ok	United States	St. Luke's Boise Medical Center	4
+8200/8457	home_failed	United States	St. Joseph Hospital	0
+8204/8457	ok	United States	St. Luke's Hospital	2
+8225/8457	no_quote	United States	St. Vincent Indianapolis Hospital	0
+8250/8457	home_failed	United States	Sutter Medical Center	0
+8259/8457	ok	United States	Sunrise Community, Inc.	1
+8261/8457	ok	United States	Tallahassee Orthopedic Clinic	1
+8271/8457	ok	United States	Tampa General Hospital	5
+8275/8457	no_quote	United States	Texas Medical Center	0
+8280/8457	ok	United States	Texas Health Harris Methodist Hospital Cleburne	1
+8288/8457	ok	United States	The Surgery Center at Doral	1
+8296/8457	ok	United States	The Institute of Living	1
+8300/8457	home_failed	United States	Toledo Clinic Cancer Center	0
+8302/8457	ok	United States	ThedaCare Regional Medical Center-Neenah	1
+8325/8457	no_quote	United States	Tuskegee Veterans Administration Medical Center	0
+8328/8457	ok	United States	Trinity Medical Center	2
+8329/8457	ok	United States	Trinity Regional Medical Center	2
+8350/8457	no_quote	United States	UT Health San Antonio	0
+8355/8457	ok	United States	United States Medical Center for Federal Prisoners	2
+8373/8457	ok	United States	University of Illinois Hospital	2
+8375/8457	home_failed	United States	Valley Baptist Medical Center	0
+8400/8457	home_failed	United States	Wellstone Regional Hospital	0
+8403/8457	ok	United States	Weill Cornell Medical Center	17
+8412/8457	ok	United States	Virtua Mount Holly Hospital	1
+8413/8457	ok	United States	Virtua Voorhees Hospital	1
+8414/8457	ok	United States	Wernersville State Hospital	1
+8424/8457	ok	United States	White Memorial Medical Center	1
+8425/8457	home_failed	United States	Women's Hospital	0
+8450/8457	no_quote	Zimbabwe	Karanda Mission Hospital	0
+8454/8457	ok	Zambia	Mpongwe Mission Hospital	1
